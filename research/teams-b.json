@@ -1,0 +1,609 @@
+{
+  "quarter": {
+    "start": "2026-07-01",
+    "end": "2026-09-30"
+  },
+  "checkedAt": "2026-11-25",
+  "methodology": "Event date governs quarter eligibility. Current undated metrics and Q4 releases are kept separate. 'Verified Q3' may use a dated original team post read in a public mirror; evidenceUrl and sourceAccess disclose that route. Missing evidence means not verified, not no progress.",
+  "teams": [
+    {
+      "team": "Lootgo",
+      "website": "https://lootgo.app/",
+      "x": "https://x.com/lootgo_official",
+      "description": "A location-based mobile treasure hunt with crypto rewards.",
+      "latestContext": "LootGO continues to operate its exploration app and partner reward campaigns. The $150K SafePal campaign began in April, so its launch is not a Q3 win.",
+      "latestContextSource": "https://play.google.com/store/apps/details?id=com.lootgo.app",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-08-03",
+          "publishedDate": "2026-08-11",
+          "datePrecision": "partner_recap",
+          "title": "Featured in Seeker Summer Round 3",
+          "summary": "Solana Mobile featured LootGO with two dedicated quests: opening loot boxes and deploying a Seeker booster. The official partner recap dates Round 3 to August 3.",
+          "sourceUrl": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "announcementUrl": "https://x.com/solanamobile/status/2084686710630400035",
+          "status": "verified_q3"
+        }
+      ],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-04-08",
+          "publishedDate": "2026-04-04",
+          "title": "SafePal treasure hunt campaign",
+          "summary": "The announced $150K rewards campaign started April 8, outside Q3; do not relabel the whole campaign as a quarterly launch.",
+          "sourceUrl": "https://x.com/lootgo_official",
+          "evidenceUrl": "https://nitter.gq/spohdreisweepy",
+          "status": "outside_quarter"
+        }
+      ],
+      "coverage": "Official app-store listing, X timeline and dated Solana Mobile partner recap reviewed. SafePal launch kept outside Q3; August Seeker distribution verified.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Melee Markets",
+      "website": "https://www.melee.markets/",
+      "x": "https://x.com/meleemarkets",
+      "description": "Creator prediction markets powered by Melee's Parimutuel Market Maker.",
+      "latestContext": "The public beta uses test money; homepage market-volume examples are not verified usage metrics.",
+      "latestContextSource": "https://beta.melee.markets/",
+      "status": "beta",
+      "q3Wins": [
+        {
+          "eventDate": "2026-07-21",
+          "publishedDate": "2026-07-21",
+          "title": "Published its PMM market engine",
+          "summary": "Melee introduced the Parimutuel Market Maker and its public litepaper for permissionless prediction markets. The product documentation is first-party; the announcement date is cross-referenced to the exact original X post.",
+          "sourceUrl": "https://x.com/meleemarkets/status/2079612449330749738",
+          "supportingUrl": "https://pmm.melee.markets/litepaper",
+          "evidenceUrl": "https://99airdrops.com/airdrops/melee/",
+          "status": "verified_q3",
+          "sourceAccess": "X returns 403. Original announcement URL/date traced through a source list; official PMM site and litepaper independently read."
+        }
+      ],
+      "otherUpdates": [],
+      "coverage": "Official beta and PMM/litepaper reviewed. Exact July 21 original announcement URL traced through referenced source list; date agrees with status ID timestamp. Product metrics shown as examples are not adopted as traction.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Neutral Trade",
+      "website": "https://www.neutral.trade/",
+      "x": "https://x.com/TradeNeutral",
+      "description": "A marketplace for professionally managed quantitative strategy vaults.",
+      "latestContext": "The October recap confirms new strategies, Ethereum access and Neutral Marketplace; these October launches stay outside the Q3 totals.",
+      "latestContextSource": "https://www.neutral.trade/blog/september-october-2026-update",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-07",
+          "publishedDate": "2026-10-23",
+          "title": "Launched referral revenue sharing",
+          "summary": "Referrers could earn a share of vault management fees from September 7. The official recap explicitly dates the change.",
+          "sourceUrl": "https://www.neutral.trade/blog/september-october-2026-update",
+          "announcementUrl": "https://x.com/TradeNeutral/status/2096913545619452334",
+          "status": "verified_q3"
+        },
+        {
+          "eventDate": "2026-09-30",
+          "publishedDate": "2026-10-23",
+          "title": "Options strategy closed three positive Q3 months",
+          "summary": "The Xanthas Options Market Making vault recorded three positive months in Q3, including a 3.1% net return in September; a strategy result, not guaranteed future yield.",
+          "sourceUrl": "https://www.neutral.trade/blog/september-october-2026-update",
+          "status": "verified_q3"
+        },
+        {
+          "eventDate": "2026-08-07",
+          "publishedDate": "2026-08-11",
+          "title": "Expanded Seeker distribution",
+          "summary": "Neutral Trade launched a two-month 20% NT Points boost for Seeker users depositing into Neutral Autopilot, beginning August 7.",
+          "sourceUrl": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "announcementUrl": "https://x.com/TradeNeutral/status/2085841583342317817",
+          "status": "verified_q3"
+        }
+      ],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-10-21",
+          "publishedDate": "2026-10-23",
+          "title": "SOL Yield Vault went live",
+          "summary": "The SOL-denominated strategy launched October 21, outside Q3.",
+          "sourceUrl": "https://www.neutral.trade/blog/september-october-2026-update",
+          "status": "outside_quarter"
+        }
+      ],
+      "coverage": "Official dated September/October retrospective reviewed; dates separated event-by-event.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Omnipair",
+      "website": "https://www.omnipair.fi/",
+      "x": "https://x.com/omnipair",
+      "description": "Permissionless swaps, borrowing and leveraged liquidity on Solana.",
+      "latestContext": "The official product is live on Solana mainnet and the public organization maintains Dusk V2 code. Loaded zero-value dashboard placeholders are not meaningful traction data.",
+      "latestContextSource": "https://www.omnipair.fi/",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-21",
+          "publishedDate": "2026-09-21",
+          "title": "Reached approximately $1M in daily volume",
+          "summary": "The team reported a new V1 daily-volume high near $1M; $936K+ came from the Jurassic TRCH1 market. This is a one-day, team-reported metric, not quarterly volume.",
+          "sourceUrl": "https://x.com/omnipair/status/2102047700254638412",
+          "evidenceUrl": "https://twiscan.com/en/x/omnipair/2102047700254638412",
+          "status": "verified_q3",
+          "sourceAccess": "Exact original team post read through a dated public mirror."
+        }
+      ],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-08-26",
+          "publishedDate": "2026-08-26",
+          "title": "Unveiled Dusk V2",
+          "summary": "Dusk V2 introduced a design for spot margin and one-sided leveraged LP positions. Announcement is visible as a pinned official-authored X article through a mirror; original post URL still needed.",
+          "sourceUrl": "https://x.com/omnipair",
+          "evidenceUrl": "https://www.teapaw.org/omnipair",
+          "supportingUrl": "https://github.com/omnipair/dusk",
+          "status": "undated"
+        }
+      ],
+      "coverage": "Official app and GitHub reviewed; exact September 21 team milestone post traced. Dusk V2 remains an announcement/preview during this quarter, not a confirmed production release.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "One Arena",
+      "website": "https://www.onearena.xyz/",
+      "x": "https://x.com/Rosentica",
+      "description": "A collectible-card app where tokenized physical cards can be opened, collected and played.",
+      "latestContext": "The live product offers card packs, games, events and Arena Silver rewards.",
+      "latestContextSource": "https://www.onearena.xyz/",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-25",
+          "publishedDate": "2026-09-25",
+          "title": "Pack Royale went live",
+          "summary": "Rosentica announced its multiplayer pack-battle mode. The September 25 team post is embedded with its date in a founder interview.",
+          "sourceUrl": "https://x.com/Rosentica/status/2103486370740355527",
+          "evidenceUrl": "https://genfinity.io/2026/10/15/rosentica-natsuki-one-arena-solana-rwa-collectibles-application-layer-interview/",
+          "status": "verified_q3",
+          "sourceAccess": "Original X returns 403; exact first-party post is quoted and dated in interview coverage."
+        }
+      ],
+      "otherUpdates": [],
+      "coverage": "Official live app reviewed; dated Pack Royale announcement traced to original post through embedded quote. August volume/Ascension claims not promoted without primary URL.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Oro",
+      "website": "https://www.oro.finance/",
+      "x": "https://x.com/orogoldapp",
+      "description": "Tokenized gold on Solana with gold-backed yield products.",
+      "latestContext": "Oro's official X profile identifies yield-generating digital gold. No dated Q3 milestone has been verified from a first-party source.",
+      "latestContextSource": "https://x.com/orogoldapp",
+      "status": "active",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-01-28",
+          "publishedDate": "2026-03-25",
+          "title": "USDv / GOLD liquidity partnership",
+          "summary": "The gold-and-productive-dollar liquidity announcement belongs to Q1, not Q3.",
+          "sourceUrl": "https://blog.solomonlabs.org/p/gold-liquidity-reimagined",
+          "status": "outside_quarter"
+        },
+        {
+          "eventDate": "2026-09-11",
+          "publishedDate": "2026-09-11",
+          "title": "Reported 10K+ token holders",
+          "summary": "A September 11 official-authored post reports 10K+ token holders. Exact post URL remains unresolved; do not feature until that source is recovered.",
+          "sourceUrl": "https://x.com/orogoldapp",
+          "evidenceUrl": "https://nitter.rdrama.net/orogoldapp/media",
+          "status": "inaccessible"
+        }
+      ],
+      "coverage": "Official website, X profile mirror and partner's original repost reviewed; no verified Q3 event.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Rekt",
+      "website": "https://rekt.money/",
+      "x": "https://x.com/GetRektApp",
+      "description": "A consumer trading arcade focused on short-duration leveraged crypto trades.",
+      "latestContext": "The rebuilt Rekt trading arcade launched November 13. That release is a current update, not a Q3 launch.",
+      "latestContextSource": "https://x.com/liamdig/status/2121306435422409052",
+      "status": "active",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-11-13",
+          "publishedDate": "2026-11-13",
+          "title": "Rebuilt trading arcade launched",
+          "summary": "The founder announced a new program and web app after rebuilding the product.",
+          "sourceUrl": "https://x.com/liamdig/status/2121306435422409052",
+          "evidenceUrl": "https://nitter.cf/liamdig/status/2121306435422409052",
+          "status": "outside_quarter"
+        },
+        {
+          "eventDate": "2026-06",
+          "publishedDate": "2026-07-14",
+          "title": "Seeker availability",
+          "summary": "Solana Mobile's July 14 recap reports what shipped in the previous month. Publication in July alone does not make the app's launch a Q3 event.",
+          "sourceUrl": "https://solanamobile.com/blog/1-000-dapps-smarter-discovery-and-a-bigger-seeker-season",
+          "status": "outside_quarter"
+        }
+      ],
+      "coverage": "Founder original announcement syndicated with exact November date; official Solana Mobile recap checked for event/publication-date distinction.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "SagaPad",
+      "website": "https://sagapad.com/",
+      "x": "https://x.com/sagapad_icm",
+      "description": "Launch infrastructure for early-stage projects and onchain fundraising.",
+      "latestContext": "The launchpad completed Byefun in September and announced Buildathon Raise on October 30; the latter is a current update outside Q3.",
+      "latestContextSource": "https://x.com/sagapad_icm/status/2116095873679769830",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-28",
+          "publishedDate": "2026-09-28",
+          "title": "Closed Byefun raise at $52.32K",
+          "summary": "SagaPad reported that Byefun completed its ICO with $52.32K raised. This is capital raised by a project on the launchpad, not funding raised by SagaPad itself.",
+          "sourceUrl": "https://x.com/sagapad_icm/status/2104498036231791082",
+          "evidenceUrl": "https://teapaw.org/sagapad_icm/status/2104498036231791082",
+          "status": "verified_q3",
+          "sourceAccess": "Original team-authored post read through a dated public mirror."
+        }
+      ],
+      "otherUpdates": [],
+      "coverage": "Official terms plus exact September 28 platform closing post verified through a public mirror. July Ship Talk activity reviewed. Q4 Buildathon and MER launches excluded.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "SendAI",
+      "website": "https://www.sendai.fun/",
+      "x": "https://x.com/sendaifun",
+      "description": "An applied AI lab building agent infrastructure and Suzi for financial markets.",
+      "latestContext": "The current official site presents Suzi and Solana Agent Kit; Suzi's site reports $25M+ total volume and 150K+ executed trades without an as-of date.",
+      "latestContextSource": "https://www.suzi.trade/",
+      "status": "active",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2025-12-13",
+          "publishedDate": "2025-12-13",
+          "title": "Suzi announcement",
+          "summary": "Suzi was announced in December 2025. Current product availability is not evidence of a Q3/2026 launch.",
+          "sourceUrl": "https://x.com/sendaifun",
+          "evidenceUrl": "https://www.nitter.gq/sendaifun",
+          "status": "outside_quarter"
+        }
+      ],
+      "coverage": "Official SendAI/Suzi pages and historical official-authored X posts checked; no dated Q3/2026 win verified.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Solomon Labs",
+      "website": "https://solomonlabs.org/",
+      "x": "https://x.com/solomon_labs",
+      "description": "The issuer of USDv, a fully reserved productive digital dollar on Solana.",
+      "latestContext": "USDv is publicly available, with continuous onchain monitoring by Blockaid. Avoid the older profile label 'synthetic dollar' for the reworked fully reserved product.",
+      "latestContextSource": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-23",
+          "publishedDate": "2026-09-23",
+          "title": "USDv opened to the public",
+          "summary": "The reworked USDv launched publicly on Solana. Blockaid's September 24 announcement confirms the public launch and monitoring partnership.",
+          "sourceUrl": "https://x.com/solomon_labs/status/2102807134433874418",
+          "supportingUrl": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+          "status": "verified_q3",
+          "sourceAccess": "Original X returns 403; launch is corroborated by first-party launch partner."
+        },
+        {
+          "eventDate": "2026-09-24",
+          "publishedDate": "2026-09-24",
+          "title": "Blockaid monitoring deployed",
+          "summary": "Blockaid announced continuous monitoring across USDv issuance, privileged controls and related domains.",
+          "sourceUrl": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+          "status": "verified_q3"
+        }
+      ],
+      "otherUpdates": [],
+      "coverage": "Dated primary partner announcement and exact original team launch post traced; old/new USDv versions distinguished.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Spout",
+      "website": "https://spout.finance/",
+      "x": "https://x.com/spoutfi",
+      "description": "Stock-backed borrowing and covered-call-funded lending on Solana.",
+      "latestContext": "Spout's beta runs on Solana Devnet. Its October strategic funding announcement is outside Q3 and does not establish a mainnet launch.",
+      "latestContextSource": "https://spout.finance/learn/october-monthly-roundup-rwa-defi-tradfi-solana/",
+      "status": "beta",
+      "q3Wins": [
+        {
+          "eventDate": "2026-08-29",
+          "publishedDate": "2026-08-29",
+          "title": "Testnet beta available",
+          "summary": "Spout's August 29 official roundup states that its beta is live on testnet, making stock-backed borrowing available for testing rather than real-money mainnet use.",
+          "sourceUrl": "https://spout.finance/learn/weekly-rwa-roundup-tokenized-finance-moves-into-the-next-phase/",
+          "status": "verified_q3",
+          "datePrecision": "available_by"
+        }
+      ],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-10-15",
+          "publishedDate": "2026-11",
+          "title": "Strategic funding announced",
+          "summary": "The team dates its strategic funding announcement October 15, outside Q3. The round amount is not stated.",
+          "sourceUrl": "https://spout.finance/learn/october-monthly-roundup-rwa-defi-tradfi-solana/",
+          "status": "outside_quarter"
+        }
+      ],
+      "coverage": "Official current product and August/October roundups checked. Kept beta/testnet status and excluded Q4 funding.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Stardotfun",
+      "website": "https://star.fun/",
+      "x": "https://x.com/stardotfun",
+      "description": "A live onchain fundraising platform for curated project raises.",
+      "latestContext": "Star completed the DualMint PLAY raise on October 8 with $284K committed from 134 participants. September precommitments do not make the closing total Q3 capital.",
+      "latestContextSource": "https://x.com/stardotfun/status/2108229784077840830",
+      "status": "active",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-09-22",
+          "publishedDate": null,
+          "title": "DualMint $PLAY precommitments",
+          "summary": "A team-authored post says precommitments open September 22; exact source post and completed-raise evidence still need verification.",
+          "sourceUrl": "https://x.com/stardotfun",
+          "evidenceUrl": "https://we.twstalker.com/adamcreates_",
+          "status": "undated"
+        },
+        {
+          "eventDate": "2026-10-08",
+          "publishedDate": "2026-10-08",
+          "title": "DualMint PLAY raise closed",
+          "summary": "Star reported $284K committed from 134 participants (125% of target). The completed raise belongs to October; do not count $284K as Q3 fundraising.",
+          "sourceUrl": "https://x.com/stardotfun/status/2108229784077840830",
+          "evidenceUrl": "https://we.twstalker.com/adamcreates_",
+          "status": "outside_quarter",
+          "sourceAccess": "Original team-authored post syndicated on team PM timeline; timestamp decoded from exact original status ID."
+        }
+      ],
+      "coverage": "Team PM's syndicated announcement and independent September 30 raise review checked. Do not use final fundraising totals without a primary closing source.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Titan Exchange",
+      "website": "https://titan.exchange/",
+      "x": "https://x.com/Titan_Exchange",
+      "description": "A Solana swap aggregator and professional trading interface.",
+      "latestContext": "Titan Pro is live. Use the Solana project at titan.exchange, not the unrelated Canton exchange at titanx.cc.",
+      "latestContextSource": "https://titan.exchange/pro",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-02",
+          "publishedDate": "2026-09-02",
+          "title": "Titan Pro introduced",
+          "summary": "Titan announced a professional interface with customizable layouts and take-profit, stop-loss and trailing stop-loss conditional orders.",
+          "sourceUrl": "https://x.com/Titan_Exchange/status/2095167528049971267",
+          "evidenceUrl": "https://www.reddit.com/r/solana/comments/1w6ak9z/titan_unveils_pro_platform_with_advanced/",
+          "status": "verified_q3",
+          "sourceAccess": "Original X returns 403; exact team announcement URL retained, live official product corroborates features."
+        },
+        {
+          "eventDate": "2026-08-03",
+          "publishedDate": "2026-08-11",
+          "datePrecision": "partner_recap",
+          "title": "Featured in Seeker Summer Round 3",
+          "summary": "Titan featured in Solana Mobile Round 3 with wallet-connect and swap quests, expanding its mobile distribution.",
+          "sourceUrl": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "status": "verified_q3"
+        }
+      ],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-09-23",
+          "publishedDate": "2026-09-23",
+          "title": "Argos V2 routing announced",
+          "summary": "Team-authored mirrored posts describe better execution on 76% of trades. Exact original post URL still needed before featuring the metric.",
+          "sourceUrl": "https://x.com/Titan_Exchange",
+          "evidenceUrl": "https://polymart.app/airdrop/titan-exchange",
+          "status": "undated"
+        },
+        {
+          "eventDate": "2026-09-24",
+          "publishedDate": "2026-09-24",
+          "title": "Public Swap API developer portal",
+          "summary": "Team-authored mirrored posts announce public API access; exact original post URL still needed.",
+          "sourceUrl": "https://developer.titan.exchange/",
+          "evidenceUrl": "https://polymart.app/airdrop/titan-exchange",
+          "status": "undated"
+        }
+      ],
+      "coverage": "Canonical official product checked; precise Titan Pro post traced; unrelated similarly named projects excluded.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Totalis",
+      "website": "https://www.totalis.trade/",
+      "x": "https://x.com/totalistrading",
+      "description": "Prediction-market trading and combo positions, now on Hyperliquid.",
+      "latestContext": "The current official product supports Hyperliquid HIP-4 markets. Treat that positioning as current context rather than a Q3 Solana milestone.",
+      "latestContextSource": "https://www.totalis.trade/",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-08-03",
+          "publishedDate": "2026-08-03",
+          "title": "Added early cashout and shareable trading cards",
+          "summary": "Totalis announced early cashout, shareable parlay cards and profiles, plus new crypto and sports sections.",
+          "sourceUrl": "https://x.com/totalistrading/status/2084323199580262791",
+          "evidenceUrl": "https://www.nitter.gq/totalistrading",
+          "status": "verified_q3",
+          "sourceAccess": "Original-authored post read through syndicated timeline; exact status URL traced."
+        },
+        {
+          "eventDate": "2026-07-07",
+          "publishedDate": "2026-07-07",
+          "title": "League of Legends MSI markets went live",
+          "summary": "Totalis opened parlay markets across the 2026 MSI tournament, including winner, winning region, finals MVP and playoff matchups.",
+          "sourceUrl": "https://x.com/totalistrading/status/2074631276699472061",
+          "evidenceUrl": "https://www.nitter.gq/totalistrading",
+          "status": "verified_q3",
+          "sourceAccess": "Original-authored post read through syndicated timeline; exact status URL traced."
+        }
+      ],
+      "otherUpdates": [],
+      "coverage": "Official current site and dated original-authored July/August posts reviewed; current Hyperliquid migration distinguished from Q3 events.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Trepa",
+      "website": "https://blog.trepa.io/",
+      "x": "https://x.com/trepa_io",
+      "description": "A precision-prediction app that ceased operations in Q3/2026.",
+      "latestContext": "Trepa announced its shutdown on 10 August. Its final playable round ran on 12 August, with the app and withdrawal window scheduled to close on 30 September 2026.",
+      "latestContextSource": "https://blog.trepa.io/p/trepa-is-shutting-down",
+      "status": "closed",
+      "statusSource": "https://blog.trepa.io/p/trepa-is-shutting-down",
+      "statusNote": "Shutdown announced 10 August; final round 12 August; app withdrawal window ended 30 September 2026.",
+      "statusEvidence": "Primary founder post reread on 25 November 2026: dated 10 August 2026, explicit final-round and withdrawal-window dates in the TL;DR. Exact post is readable even when the blog homepage is not.",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-08-10",
+          "publishedDate": "2026-08-10",
+          "title": "Operations wound down",
+          "summary": "The founders reported that they had not found product-market fit; no new rounds after August 12 and withdrawals until September 30.",
+          "sourceUrl": "https://blog.trepa.io/p/trepa-is-shutting-down",
+          "status": "verified_q3",
+          "kind": "status_change"
+        },
+        {
+          "eventDate": "2026-07-28",
+          "publishedDate": "2026-07-27",
+          "title": "V3 scheduled for July 28",
+          "summary": "Trepa scheduled V3 for July 28 with a redesigned interface and revised accuracy-based payout logic. The team announced closure less than two weeks later.",
+          "sourceUrl": "https://blog.trepa.io/p/reintroducing-trepa-v3",
+          "status": "scheduled",
+          "featured": false,
+          "kind": "product_announcement"
+        }
+      ],
+      "coverage": "Official V3 announcement and founder shutdown/postmortem read in full.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "watch.fun",
+      "website": "https://watch.fun/",
+      "x": "https://x.com/watchdotfun",
+      "description": "An IRL collectible-watch distribution app.",
+      "latestContext": "The current terms identify watch.fun as an authorized Collector Crypt distribution partner; older 'Wristcheck' positioning should be treated as historical unless reverified.",
+      "latestContextSource": "https://watch.fun/terms-of-service",
+      "status": "active",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-09-21",
+          "publishedDate": "2026-09-21",
+          "title": "Watch-only collectible boxes launched",
+          "summary": "The team announced watch-only collectible boxes on Solana, with physical shipment or buyback. The original-authored post appears in a public repost index; exact original URL remains unresolved.",
+          "sourceUrl": "https://x.com/watchdotfun",
+          "evidenceUrl": "https://teapawt.org/rarible/reposts?cursor=DAABCgABHXqySjo__-oKAAIdMC85SdexbwgAAwAAAAIAAA",
+          "status": "inaccessible"
+        }
+      ],
+      "coverage": "Official live site, privacy policy and October terms reviewed. September 21 watch-only-box launch found in an indexed team-authored repost, pending exact original post recovery. November 9 expansion is outside quarter.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Xitadel",
+      "website": "https://xitadel.fi/",
+      "x": "https://x.com/xitadel_fi",
+      "description": "A Solana protocol for collateralized Liquid Treasury Tokens and nondilutive debt financing.",
+      "latestContext": "Xitadel also maintains Reley, a source-available local Solana testing sandbox. The legacy Flash Trade LTT matured in May; it should not be presented as a new Q3 financing win.",
+      "latestContextSource": "https://github.com/xitadel-fi/reley",
+      "status": "active",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "eventDate": "2026-02-20",
+          "publishedDate": "2026-02-20",
+          "title": "First LTT with Flash Trade",
+          "summary": "The official docs archive dates this launch to February 20, outside Q3.",
+          "sourceUrl": "https://docs.xitadel.fi/author/xitadel/",
+          "status": "outside_quarter"
+        },
+        {
+          "eventDate": "2026-07-16",
+          "publishedDate": "2026-07-16",
+          "title": "Reley developer tool announced",
+          "summary": "The official-authored July 16 post describes cloning programs/accounts into LiteSVM, then replaying and simulating transactions locally. The repository is public; a stable exact announcement URL was not recovered.",
+          "sourceUrl": "https://github.com/xitadel-fi/reley",
+          "evidenceUrl": "https://www.teapawt.net/xitadel_fi",
+          "status": "inaccessible",
+          "sourceAccess": "Dated original-authored timeline visible in search index, but fetched mirror failed and exact status URL remains unresolved."
+        }
+      ],
+      "coverage": "Official docs/blog/roadmap checked, secondary Reley July lead identified but not yet promoted as verified.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    },
+    {
+      "team": "Zynta",
+      "website": "https://zynta.com/",
+      "x": "https://x.com/ZyntaFinance",
+      "description": "Stablecoin payment infrastructure connecting Africa and Europe.",
+      "latestContext": "The current official site reports $1B+ in processed trade volume via its ramps and partner infrastructure. No milestone date is supplied, so this is current cumulative context only.",
+      "latestContextSource": "https://zynta.com/",
+      "status": "active",
+      "q3Wins": [
+        {
+          "eventDate": "2026-09-01",
+          "publishedDate": "2026-09-01",
+          "title": "Joined Plexo founding cohort",
+          "summary": "Zynta joined a network of 25 licensed financial institutions for institutional stablecoin clearing, bringing its African settlement corridors to qualified counterparties.",
+          "sourceUrl": "https://zynta.com/2026/09/01/zynta-joins-plexos-founding-cohort/",
+          "status": "verified_q3"
+        },
+        {
+          "eventDate": "2026-07-21",
+          "publishedDate": "2026-07-21",
+          "title": "Reported $320M+ processed",
+          "summary": "The team reported over $320M processed across B2B clients using its multi-provider routing architecture. This is cumulative as of July 21, not Q3-only transaction volume.",
+          "sourceUrl": "https://zynta.com/2026/07/21/reliability-requires-options/",
+          "status": "verified_q3",
+          "datePrecision": "as_of"
+        }
+      ],
+      "otherUpdates": [],
+      "coverage": "Official current website, dated July architecture/volume article and September Plexo partnership announcement verified. Current $1B+ remains outside quarter totals.",
+      "observedDate": "2026-11-25",
+      "quarter": "Q3 2026"
+    }
+  ]
+}

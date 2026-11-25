@@ -1,0 +1,636 @@
+{
+  "quarter": "Q3 2026",
+  "periodStart": "2026-07-01",
+  "periodEnd": "2026-09-30",
+  "observedDate": "2026-11-25",
+  "researchStatus": "complete_with_explicit_gaps",
+  "methodology": "Every assigned team searched. Q3 eligibility follows event/reporting period, not retrieval time. Undated directory metrics and forward-looking targets are not quarterly achieved results. Direct X restrictions and mirror corroboration are recorded.",
+  "teams": [
+    {
+      "name": "All Perps",
+      "website": null,
+      "x": null,
+      "latestContext": "Building permissionless perpetual markets for long-tail Solana assets.",
+      "latestContextSource": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+      "coverageStatus": "no_evidence",
+      "q3Wins": [],
+      "notes": [
+        "No official website or X account is supplied in the public cohort directory; similarly named generic perps sites were excluded."
+      ],
+      "attemptedSources": [
+        "Search: \"All Perps\" Solana official",
+        "Search: \"allperps\" Solana"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Arbital",
+      "website": "https://arbital.xyz/",
+      "x": "https://x.com/arbital_xyz",
+      "latestContext": "A Solana trading terminal combining memecoins, tokenized stocks, perpetuals and market-making tools.",
+      "latestContextSource": "https://solanacompass.com/news/arbital-opens-to-the-public-on-solana-after-135b-in-private-volume",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Opened public access after seven months in private beta",
+          "summary": "Public launch on August 21 followed a private beta reporting $1.35B cumulative trading volume across 2,700 traders.",
+          "eventDate": "2026-08-21",
+          "publishedDate": "2026-08-21",
+          "status": "verified_q3",
+          "sourceUrl": "https://x.com/arbital_xyz/status/2090624792605130987",
+          "sourceType": "team_announcement",
+          "corroboratingUrl": "https://solanacompass.com/news/arbital-opens-to-the-public-on-solana-after-135b-in-private-volume",
+          "verification": "Official post URL and date extracted from linked launch coverage; direct X returned 403. Volume is cumulative private-beta volume, not Q3 volume."
+        }
+      ],
+      "notes": [
+        "Notion Raised value is 500; do not silently scale to $500K."
+      ],
+      "attemptedSources": [
+        "https://x.com/arbital_xyz",
+        "https://solanacompass.com/news/arbital-opens-to-the-public-on-solana-after-135b-in-private-volume"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Archer Exchange",
+      "website": "https://archer.exchange/",
+      "x": "https://x.com/ArcherExchange_",
+      "latestContext": "Fully onchain spot orderbooks connecting market makers to Solana application and aggregator order flow.",
+      "latestContextSource": "https://github.com/Archer-Exchange",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Joined Frontier Traders",
+          "summary": "Solana Foundation introduced Archer to Frontier Traders, giving market makers access to spot flow from Solana apps and aggregators.",
+          "eventDate": "2026-09-02",
+          "publishedDate": "2026-09-02",
+          "status": "verified_q3",
+          "sourceUrl": "https://x.com/solanafndn/status/2095197631823876503",
+          "sourceType": "ecosystem_partner_announcement",
+          "corroboratingUrl": "https://www.cryptointegrat.com/p/crypto-news-september-3-2026",
+          "verification": "Official Solana Foundation post is embedded verbatim with date in linked coverage. Direct X was inaccessible."
+        }
+      ],
+      "notes": [
+        "Search surfaced archer-exchange.com and archer-exchange.org lookalike domains. These were not accepted as canonical."
+      ],
+      "attemptedSources": [
+        "https://github.com/Archer-Exchange",
+        "https://solanacompass.com/projects/archer",
+        "https://www.cryptointegrat.com/p/crypto-news-september-3-2026"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Cesto",
+      "website": "https://cesto.co/",
+      "x": "https://x.com/cesto_co",
+      "latestContext": "Noncustodial themed baskets combine crypto, tokenized equities and yield strategies in one transaction.",
+      "latestContextSource": "https://cesto.co/",
+      "coverageStatus": "outside_quarter",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Themed investment baskets publicly introduced",
+          "summary": "The official pinned introduction is dated March 31, before Q3; the current site offers multiple live baskets.",
+          "eventDate": "2026-03-31",
+          "publishedDate": "2026-03-31",
+          "status": "outside_quarter",
+          "sourceUrl": "https://x.com/cesto_co",
+          "corroboratingUrl": "https://www.teapaw.org/cesto_co"
+        },
+        {
+          "title": "Co-hosted the Solana Cup with BONK",
+          "summary": "November tournament updates are current context and are excluded from Q3.",
+          "eventDate": "2026-11-15",
+          "publishedDate": "2026-11-15",
+          "status": "outside_quarter",
+          "sourceUrl": "https://x.com/cesto_co",
+          "corroboratingUrl": "https://www.teapaw.org/cesto_co"
+        }
+      ],
+      "notes": [
+        "No dated Q3 milestone verified after targeted searches and current website review."
+      ],
+      "attemptedSources": [
+        "https://cesto.co/",
+        "https://www.teapaw.org/cesto_co",
+        "Search: Cesto July 2026 Solana baskets"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Credible Finance",
+      "website": "https://credible.finance/",
+      "x": "https://x.com/crediblefin",
+      "latestContext": "Business payment infrastructure for local collections and cross-border payouts with stablecoin settlement.",
+      "latestContextSource": "https://credible.finance/",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Raised $4M for its payment infrastructure",
+          "summary": "The team reported a $4M capital raise to expand its Open Payment Stack and regional compliance.",
+          "eventDate": "2026-07-19",
+          "publishedDate": "2026-07-19",
+          "status": "verified_q3",
+          "sourceUrl": "https://blog.credible.finance/blog/four-million-dollar-raise-payment-infrastructure",
+          "sourceType": "team_blog",
+          "verification": "Direct first-party article; $4M accepted funding must be separated from approximately $32.8M commitments."
+        },
+        {
+          "title": "Processed $162M in July",
+          "summary": "July recap reports $162M in payment volume and $324K revenue, plus a business card spend pilot.",
+          "eventDate": "2026-07-31",
+          "publishedDate": "2026-08-04",
+          "status": "verified_q3",
+          "sourceUrl": "https://blog.credible.finance/blog/credible-july-2026-recap-record-volume",
+          "sourceType": "team_report",
+          "verification": "Direct first-party monthly report. July-only team-reported operating results; not total Q3."
+        }
+      ],
+      "notes": [
+        "A third-party project profile cites an Oct19 Q3 report with $533.2M payment volume and +50.8% QoQ, but the exact first-party report was not yet retrieved; do not promote those figures as verified.",
+        "Financial statements are holder/NDA-gated and were not accessed.",
+        "Public issuer-filed disclosure dated July27 corroborates MetaDAO launch: https://app.blockworks.com/projects/credible-finance/disclosures"
+      ],
+      "attemptedSources": [
+        "https://credible.finance/",
+        "https://blog.credible.finance/",
+        "https://credible.finance/financial-statements",
+        "https://app.blockworks.com/projects/credible-finance/disclosures"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Crypto Fantasy League (CFL)",
+      "website": "https://linktr.ee/cfldotfun",
+      "x": "https://x.com/cfldotfun",
+      "latestContext": "Multiplayer trading game available through Solana Mobile and World App.",
+      "latestContextSource": "https://linktr.ee/cfldotfun",
+      "coverageStatus": "outside_quarter",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "World App availability",
+          "summary": "The official pinned launch announcement is dated May 12, before Q3; the current official Linktree includes a World App link.",
+          "eventDate": "2026-05-12",
+          "publishedDate": "2026-05-12",
+          "status": "outside_quarter",
+          "sourceUrl": "https://x.com/cfldotfun",
+          "corroboratingUrl": "https://xitter.gq/cfldotfun"
+        }
+      ],
+      "notes": [
+        "Notion usage metrics are undated and were not turned into Q3 results."
+      ],
+      "attemptedSources": [
+        "https://linktr.ee/cfldotfun",
+        "https://xitter.gq/cfldotfun",
+        "Search: cfldotfun launch World App"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Dabba",
+      "website": "https://dabba.com/",
+      "x": "https://x.com/DabbaNetwork",
+      "latestContext": "Community-owned WiFi infrastructure in India, with DBT live on Solana since April 2026.",
+      "latestContextSource": "https://metrics.dabba.network/",
+      "coverageStatus": "outside_quarter",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Solana mainnet launch",
+          "summary": "First-party launch guide is dated April 15, before the reporting quarter.",
+          "eventDate": "2026-04-15",
+          "publishedDate": "2026-04-15",
+          "status": "outside_quarter",
+          "sourceUrl": "https://blog.dabba.com/how-to/getting-started-with-dabba-mainnet-complete-guide/"
+        }
+      ],
+      "notes": [
+        "Current metrics dashboard labels its data 2026-11-24; those live totals must not be backdated to September30.",
+        "Official townhall on July7 discusses network/revenue progress, but an exact attributable numeric Q3 milestone was not extracted."
+      ],
+      "attemptedSources": [
+        "https://blog.dabba.com/",
+        "https://metrics.dabba.network/",
+        "https://www.youtube.com/watch?v=caQr8xCsL3k",
+        "Search: DabbaNetwork 2026"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Decal",
+      "website": "https://usedecal.com/",
+      "x": "https://x.com/usedecal",
+      "latestContext": "Merchant software for payments, booking, stored value and customer loyalty.",
+      "latestContextSource": "https://usedecal.com/changelog",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Shipped online booking and payment",
+          "summary": "Customers can book multiple services across locations in one checkout, receive booking emails and get store-credit refunds.",
+          "eventDate": "2026-07-17",
+          "publishedDate": "2026-07-17",
+          "status": "verified_q3",
+          "sourceUrl": "https://usedecal.com/changelog/book-and-pay-online-booking-emails-and-store-credit-refunds",
+          "sourceType": "team_changelog",
+          "verification": "Direct first-party dated changelog."
+        },
+        {
+          "title": "Added customer self-serve rescheduling and cancellation",
+          "summary": "September releases let customers change appointment times and cancel eligible bookings with automated store-credit refunds.",
+          "eventDate": "2026-09-10",
+          "publishedDate": "2026-09-10",
+          "status": "verified_q3",
+          "sourceUrl": "https://usedecal.com/changelog",
+          "sourceType": "team_changelog",
+          "verification": "Direct first-party entries dated September7 and September10."
+        }
+      ],
+      "notes": [],
+      "attemptedSources": [
+        "https://usedecal.com/changelog",
+        "https://usedecal.com/changelog/book-and-pay-online-booking-emails-and-store-credit-refunds"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Decharge",
+      "website": "https://www.decharge.network/",
+      "x": "https://x.com/DeCharge",
+      "latestContext": "Community-owned EV charging infrastructure with chargers and funding pools.",
+      "latestContextSource": "https://docs.decharge.network/overview/about-decharge",
+      "coverageStatus": "undated",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Commercial expansion noted in cohort directory",
+          "summary": "Notion mentions an SEA-OEM deal and a projected December2026 MRR milestone; neither a public announcement date nor achieved Q3 revenue was verified.",
+          "eventDate": null,
+          "publishedDate": null,
+          "status": "undated",
+          "sourceUrl": "notion"
+        }
+      ],
+      "notes": [
+        "Do not label projected $500K MRR in December2026 as achieved Q3 revenue.",
+        "Search mostly returned older US expansion and December2025 Wallbox partnership. No dated Q3/2026 win verified."
+      ],
+      "attemptedSources": [
+        "https://www.decharge.network/",
+        "https://docs.decharge.network/overview/about-decharge",
+        "Search: DeCharge 2026 September",
+        "https://solanacompass.com/projects/decharge",
+        "https://x.com/DeCharge"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Derpetual",
+      "website": "https://www.derpetual.com/",
+      "x": "https://x.com/derpetual",
+      "latestContext": "Building infrastructure for abstract derivatives markets; its site says a partner deployment has processed $4M+ volume.",
+      "latestContextSource": "https://www.derpetual.com/",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Opened early access for abstract markets",
+          "summary": "The team published an early-access invitation for abstract markets on September16.",
+          "eventDate": "2026-09-16",
+          "publishedDate": "2026-09-16",
+          "status": "verified_q3",
+          "sourceUrl": "https://x.com/derpetual/status/2100238287856074966",
+          "sourceType": "team_announcement",
+          "corroboratingUrl": "https://xitter.cf/derpetual",
+          "verification": "Dated official post reproduced on public mirror; direct mirror detail failed. This is early access, not proof of general production launch."
+        }
+      ],
+      "otherUpdates": [
+        {
+          "title": "Abstract Market Launcher introduced",
+          "summary": "The separate November18 announcement belongs to Q4.",
+          "eventDate": "2026-11-18",
+          "publishedDate": "2026-11-18",
+          "status": "outside_quarter",
+          "sourceUrl": "https://x.com/derpetual/status/2123129147434185136",
+          "corroboratingUrl": "https://www.teapaw.org/derpetual/status/2123129147434185136"
+        }
+      ],
+      "notes": [
+        "July17 post displays $10,000,000 without a clear metric definition; excluded from financial totals.",
+        "Website $4M+ volume is undated cumulative context."
+      ],
+      "attemptedSources": [
+        "https://www.derpetual.com/",
+        "https://xitter.cf/derpetual",
+        "https://www.teapaw.org/derpetual/status/2123129147434185136"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Encifher",
+      "website": "https://encrypt.trade/",
+      "x": "https://x.com/Encifherio",
+      "latestContext": "Confidential swaps, transfers and bridging through a trusted-execution coprocessor on Solana.",
+      "latestContextSource": "https://eprint.iacr.org/2026/1504",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Published production results for its privacy engine",
+          "summary": "The team's July paper reports more than 5,000 users and 50,000 confidential operations across payments, swaps and a bridge.",
+          "eventDate": "2026-07-23",
+          "publishedDate": "2026-07-23",
+          "status": "verified_q3",
+          "sourceUrl": "https://eprint.iacr.org/2026/1504",
+          "sourceType": "team_authored_paper",
+          "verification": "Author paper received July23 and revised July25. Results are cumulative as of publication, not Q3-only new users or operations; paper is a preprint, not peer-reviewed."
+        }
+      ],
+      "notes": [
+        "Current ecosystem profile indicates migration from encifher.io to encrypt.trade; do not present older interface as current."
+      ],
+      "attemptedSources": [
+        "https://eprint.iacr.org/2026/1504",
+        "https://solanacompass.com/projects/encifher"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Flint/ Superis Labs",
+      "website": "https://flint.trade/",
+      "x": "https://x.com/flint_trade_",
+      "latestContext": "Flint Spot is live; a fully onchain perpetuals DEX is in development with closed mainnet alpha targeted for end2026.",
+      "latestContextSource": "https://flint.trade/",
+      "coverageStatus": "outside_quarter",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Published Flint architecture walkthrough",
+          "summary": "Official July29 video explains the deployed spot venue, managed landing server and quoting client library. Useful product evidence, not a dated launch result.",
+          "eventDate": "2026-07-29",
+          "publishedDate": "2026-07-29",
+          "status": "undated",
+          "sourceUrl": "https://www.youtube.com/watch?v=3ZDiigDb8b8"
+        },
+        {
+          "title": "Announced the perpetuals roadmap",
+          "summary": "October1 post announced fully onchain perps with closed alpha targeted for year-end.",
+          "eventDate": "2026-10-01",
+          "publishedDate": "2026-10-01",
+          "status": "outside_quarter",
+          "sourceUrl": "https://flint.trade/blog/flint-is-building-perps-on-solana"
+        },
+        {
+          "title": "Ran perpetuals devnet competition",
+          "summary": "November13–20 devnet competition offered 10,000USDC; this is Q4, not Q3.",
+          "eventDate": "2026-11-13",
+          "publishedDate": "2026-11-13",
+          "status": "outside_quarter",
+          "sourceUrl": "https://flint.trade/blog/devnet-trading-competition-guide"
+        }
+      ],
+      "notes": [
+        "Canonical current brand/domain identified as Flint Trade. Unrelated FLINT memecoins were excluded."
+      ],
+      "attemptedSources": [
+        "https://flint.trade/",
+        "https://flint.trade/blog/flint-is-building-perps-on-solana",
+        "https://www.youtube.com/watch?v=3ZDiigDb8b8",
+        "Search: Flint Superis Labs Solana"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "HawkFi",
+      "website": "https://hawkfi.ag/",
+      "x": "https://x.com/hawkfi_",
+      "latestContext": "Liquidity automation terminal for concentrated-liquidity positions, including Solana and a Robinhood Chain beta.",
+      "latestContextSource": "https://hawkfi.gitbook.io/whitepaper",
+      "coverageStatus": "undated",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Robinhood Chain beta",
+          "summary": "A third-party chain explorer dates beta activity to lateAugust; the first-party app/docs establish the product but a dated team launch announcement was not retrieved.",
+          "eventDate": "2026-08-28",
+          "publishedDate": null,
+          "status": "undated",
+          "sourceUrl": "https://hawkfi.ag/robinhood",
+          "corroboratingUrl": "https://hoodscan.co/project/hawkfi"
+        }
+      ],
+      "notes": [
+        "Do not count explorer-reported wallet and automation totals as team-announced Q3 metrics without verification."
+      ],
+      "attemptedSources": [
+        "https://hawkfi.ag/",
+        "https://hawkfi.gitbook.io/whitepaper",
+        "https://hoodscan.co/project/hawkfi",
+        "Search: HawkFi September2026",
+        "Search: HawkFi August Robinhood"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Joyride Exchange",
+      "website": "https://joyride.exchange/",
+      "x": "https://x.com/joyrideexchange",
+      "latestContext": "A Solana exchange for zero-day-to-expiry crypto options.",
+      "latestContextSource": "https://joyride.exchange/",
+      "coverageStatus": "undated",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Announced upcoming August closed alpha",
+          "summary": "August26 company post described a coming closed alpha. The accessible November founder interview was still inviting alpha applications, so delivery in Q3 was not established.",
+          "eventDate": "2026-08-26",
+          "publishedDate": "2026-08-26",
+          "status": "undated",
+          "sourceUrl": "https://x.com/JoyrideExchange",
+          "corroboratingUrl": "https://nitter.cf/micahalcorn"
+        }
+      ],
+      "notes": [
+        "Forward-looking alpha promotion is not counted as a completed launch.",
+        "July1 cohort membership announcement is useful program context but not an operating win."
+      ],
+      "attemptedSources": [
+        "https://joyride.exchange/",
+        "https://nitter.cf/micahalcorn",
+        "https://www.buzzsprout.com/2092514/episodes/19996675-micah-alcorn-the-3-5-trillion-market-missing-from-crypto"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Jurassic",
+      "website": "https://jurassic.finance/",
+      "x": "https://x.com/JurassicFi",
+      "latestContext": "Tokenizes museum-grade dinosaur fossils through asset-specific legal structures on Solana.",
+      "latestContextSource": "https://jurassic.finance/",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Announced Deaton tokenization",
+          "summary": "The team announced a museum-grade Triceratops skull offering on July28, with trading scheduled for August17 and a 660,000USDC target.",
+          "eventDate": "2026-07-28",
+          "publishedDate": "2026-07-28",
+          "status": "verified_q3",
+          "sourceUrl": "https://x.com/JurassicFi/status/2082149952260571197",
+          "sourceType": "team_announcement",
+          "corroboratingUrl": "https://solanacompass.com/news/jurassic-finance-tokenizes-museum-grade-triceratops-skull-on-solana-in-660000-usdc-raise",
+          "verification": "Official post linked and dated in coverage; direct X403. Wording deliberately says announced/scheduled/target, not closed raise or proven trading launch."
+        }
+      ],
+      "notes": [
+        "Media reports conflict on whether 660,000USDC was a target or already raised. Use target until primary completion evidence is available."
+      ],
+      "attemptedSources": [
+        "https://solanacompass.com/news/jurassic-finance-tokenizes-museum-grade-triceratops-skull-on-solana-in-660000-usdc-raise",
+        "https://x.com/JurassicFi/status/2082149952260571197",
+        "https://www.youtube.com/watch?v=9oKvB28HksU"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Kormos",
+      "website": null,
+      "x": "https://x.com/Kormos_fi",
+      "latestContext": "Structures stablecoin and RWA yield into tranches with different risk, duration and liquidity profiles.",
+      "latestContextSource": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+      "coverageStatus": "undated",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Closed beta listed in directory",
+          "summary": "The cohort directory says invite-only closed beta opened, but it does not provide an announcement date.",
+          "eventDate": null,
+          "publishedDate": null,
+          "status": "undated",
+          "sourceUrl": "notion"
+        }
+      ],
+      "notes": [
+        "Public X mirror shows audit-tool usage, but relative dates are not sufficient to establish Q3 completion. No exact first-party Q3 milestone verified."
+      ],
+      "attemptedSources": [
+        "https://mobile.twstalker.com/Kormos_fi",
+        "Search: Kormos_fi beta",
+        "Search: Kormos2026 beta"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Lavarage",
+      "website": "https://lavarage.xyz/",
+      "x": "https://x.com/Lavaragexyz",
+      "latestContext": "Spot margin infrastructure on Solana with a live V2 app and SDK; the website metrics are explicitly last updated June2026.",
+      "latestContextSource": "https://lavarage.xyz/",
+      "coverageStatus": "undated",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Lavarage V2 distribution campaign",
+          "summary": "A sponsor-authored Superteam Earn brief is scheduled July28 and promotes V2, but direct brief retrieval timed out.",
+          "eventDate": "2026-07-28",
+          "publishedDate": null,
+          "status": "undated",
+          "sourceUrl": "https://superteam.fun/earn/listing/make-a-short-video-on-lavarage-v2-leverage-frontier-assets-on-solana/"
+        },
+        {
+          "title": "July operating footprint",
+          "summary": "Syndicated July release reports $200M+ cumulative trading volume, 10K+ traders and 700+ live margin markets; the original team publication date has not been retrieved.",
+          "eventDate": "2026-07",
+          "publishedDate": null,
+          "status": "undated",
+          "sourceUrl": "https://www.thedigitaltrack.com/press-releases/lavarage-brings-spot-leverage-trading-to-any-solana-token-fr-209542-479307",
+          "corroboratingUrl": "https://solanacompass.com/projects/lavarage"
+        }
+      ],
+      "notes": [
+        "Notion says $300M+ cumulative volume but is undated. No attempt to infer Q3 delta from $200M and $300M.",
+        "Direct website metrics state Last updated: June2026. Its $200M volume/10K traders therefore cannot be counted as a new Q3 milestone merely because a syndicated release appeared in July."
+      ],
+      "attemptedSources": [
+        "https://solanacompass.com/projects/lavarage",
+        "https://superteam.fun/earn/listing/make-a-short-video-on-lavarage-v2-leverage-frontier-assets-on-solana/",
+        "https://www.thedigitaltrack.com/press-releases/lavarage-brings-spot-leverage-trading-to-any-solana-token-fr-209542-479307",
+        "https://lavarage.xyz/"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Leaps Finance",
+      "website": "https://www.leaps.finance/",
+      "x": "https://x.com/leaps_finance",
+      "latestContext": "Options strategies on Solana let users receive premiums upfront for covered calls and cash-secured puts.",
+      "latestContextSource": "https://www.leaps.finance/",
+      "coverageStatus": "outside_quarter",
+      "q3Wins": [],
+      "otherUpdates": [
+        {
+          "title": "Public launch announced November19",
+          "summary": "Current launch coverage dates the introduction to November19, outside Q3.",
+          "eventDate": "2026-11-19",
+          "publishedDate": "2026-11-19",
+          "status": "outside_quarter",
+          "sourceUrl": "https://x.com/leaps_finance",
+          "corroboratingUrl": "https://epta.co/directory/leaps-finance"
+        }
+      ],
+      "notes": [
+        "Official security docs state fixes complete as of June2026, before Q3.",
+        "Trailing comma was removed from Notion X URL."
+      ],
+      "attemptedSources": [
+        "https://www.leaps.finance/",
+        "https://docs.leaps.finance/security",
+        "https://epta.co/directory/leaps-finance",
+        "Search: Leaps Finance2026"
+      ],
+      "observedDate": "2026-11-25"
+    },
+    {
+      "name": "Legion",
+      "website": "https://legion.cc/",
+      "x": "https://x.com/legiondotcc",
+      "latestContext": "Merit-based token fundraising platform using investor reputation and curated sales.",
+      "latestContextSource": "https://legion.cc/",
+      "coverageStatus": "verified_q3",
+      "q3Wins": [
+        {
+          "title": "Hosted the Squid public sale",
+          "summary": "The official Squid sale window ran June30–July3, crossing into Q3; the live sale history records $1,121,800 raised and 3,507 participants on July9.",
+          "eventDate": "2026-07-03",
+          "publishedDate": "2026-06-24",
+          "status": "verified_q3",
+          "sourceUrl": "https://help.legion.cc/en/articles/15609626-how-to-participate-in-the-squid-quid-sale-on-legion",
+          "sourceType": "team_help_center",
+          "corroboratingUrl": "https://app.legion.cc/app/invest?homie=135F707B",
+          "verification": "First-party help center verifies sale dates. Totals observed in indexed first-party sale history; avoid counting this as Legion's own corporate fundraise."
+        },
+        {
+          "title": "Opened Jumper public sale",
+          "summary": "Jumper's sale opened September29 at13:00UTC with a $2M target and $3M hard cap; its October close belongs to Q4.",
+          "eventDate": "2026-09-29",
+          "publishedDate": null,
+          "status": "verified_q3",
+          "sourceUrl": "https://help.legion.cc/en/articles/17139928-jumper-jump-public-sale-on-legion-everything-you-need-to-know",
+          "sourceType": "team_help_center",
+          "verification": "First-party page supplies exact sale window; publication date is only shown as Updated today, so retained as null."
+        }
+      ],
+      "notes": [
+        "Jumper final $2.98M amount belongs to October close; do not add to Q3 closed-funding total."
+      ],
+      "attemptedSources": [
+        "https://help.legion.cc/en/articles/15609626-how-to-participate-in-the-squid-quid-sale-on-legion",
+        "https://help.legion.cc/en/articles/17139928-jumper-jump-public-sale-on-legion-everything-you-need-to-know",
+        "https://app.legion.cc/app/invest?homie=135F707B"
+      ],
+      "observedDate": "2026-11-25"
+    }
+  ]
+}

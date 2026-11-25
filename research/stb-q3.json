@@ -1,0 +1,350 @@
+{
+  "account": "https://x.com/SuperteamBlack",
+  "quarter": "Q3 2026",
+  "start": "2026-07-01",
+  "end": "2026-09-30",
+  "reviewed": "2026-11-25",
+  "coverage": "partial_public_timeline",
+  "limitations": [
+    "Direct X access is restricted. Authored post text was read through public mirrors and partner sources, retaining original status permalinks.",
+    "Timeline coverage is partial. The sixteen documented entries are not an exhaustive quarterly activity count.",
+    "Post timestamps are publication times. Program support availability does not prove completed redemptions, audits or office hours unless stated.",
+    "Summit Singapore/Consumer Day/Frontier Singapore took place October6 and are excluded as completed Q3 events even when promoted in September.",
+    "Official Helius, QuickNode and SuperteamTalent expansion posts found in October are excluded from Q3."
+  ],
+  "events": [
+    {
+      "id": "perks-redemption-1m",
+      "postId": "2103053858910113979",
+      "title": "$1M+ in perks redeemed",
+      "category": "Perks",
+      "claim": "STB reported cumulative perk redemptions above $1M by 24 September.",
+      "metric": {
+        "value": 1000000,
+        "operator": ">",
+        "unit": "USD",
+        "period": "cumulative_as_of_2026-09-24",
+        "isQuarterTotal": false
+      },
+      "entities": [
+        "Superteam Black",
+        "Perk providers"
+      ],
+      "programRole": "Reported actual redemptions; not unused catalog capacity.",
+      "evidence": "https://www.twstalker.com/saigonbutcher",
+      "extraEvidence": [
+        "https://xitter.gq/saigonbutcher"
+      ],
+      "evidenceStatus": "official_post_quoted_in_mirror",
+      "caveat": "No July1 baseline is supplied. This cannot be presented as $1M delivered during Q3 alone. No partner/team-level redemption breakdown accompanies this post.",
+      "date": "2026-09-24",
+      "publishedAt": "2026-09-24T09:28:07.472Z",
+      "source": "https://x.com/SuperteamBlack/status/2103053858910113979",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "orca-liquidity-support",
+      "postId": "2094315468316422409",
+      "title": "Direct Orca liquidity support",
+      "category": "Partner support",
+      "claim": "Black teams gained direct Orca contributor access for Whirlpools, liquidity strategy, integrations and office hours.",
+      "entities": [
+        "Orca",
+        "Superteam Black"
+      ],
+      "programRole": "Opened hands-on technical support to cohort teams.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Availability announced; no completed session or integration count disclosed.",
+      "date": "2026-08-31",
+      "publishedAt": "2026-08-31T06:44:52.803Z",
+      "source": "https://x.com/SuperteamBlack/status/2094315468316422409",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "vulsight-security-support",
+      "postId": "2095132969413538279",
+      "title": "VulSight security support",
+      "category": "Partner support",
+      "claim": "STB announced cohort access to VulSight reviews, audits and direct security-team support.",
+      "entities": [
+        "VulSight",
+        "Superteam Black"
+      ],
+      "programRole": "Opened security support to cohort teams.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "extraEvidence": [
+        "https://mobile.twstalker.com/VulsightSec"
+      ],
+      "evidenceStatus": "official_timeline_mirror_partner_corrob",
+      "caveat": "Partner says complimentary senior-led reviews and discounted full audits. No completed audit count disclosed.",
+      "date": "2026-09-02",
+      "publishedAt": "2026-09-02T12:53:20.253Z",
+      "source": "https://x.com/SuperteamBlack/status/2095132969413538279",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "elfa-perks",
+      "postId": "2090786317705814127",
+      "title": "Exclusive Elfa perks",
+      "category": "Partner support",
+      "claim": "Elfa's Q3 recap confirms exclusive perks made available to Superteam Black teams.",
+      "entities": [
+        "Elfa AI",
+        "Superteam Black"
+      ],
+      "programRole": "Extended cohort perk access.",
+      "evidence": "https://www.elfa.ai/blog/q3-at-elfa",
+      "evidenceStatus": "partner_primary_source_linking_official_post",
+      "caveat": "Perk availability, not utilization or redemption. Partner recap dated September29; linked STB post timestamp is August21.",
+      "date": "2026-08-21",
+      "publishedAt": "2026-08-21T13:01:17.729Z",
+      "source": "https://x.com/SuperteamBlack/status/2090786317705814127",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "blueshift-education",
+      "postId": "2100148059149865419",
+      "title": "Blueshift developer education",
+      "category": "Partner support",
+      "claim": "STB highlighted its Blueshift partnership around free Solana developer education.",
+      "entities": [
+        "Blueshift",
+        "Superteam Black"
+      ],
+      "programRole": "Partner education resource highlighted to founders.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "No completed courses, unique learners or saved engineering hours disclosed.",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T09:01:30.822Z",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "neutral-index-feature",
+      "postId": "2093302240077320375",
+      "title": "Neutral Trade founder feature",
+      "category": "Distribution",
+      "claim": "STB amplified Derek's Index feature on Neutral Trade's market-neutral strategies.",
+      "entities": [
+        "Neutral Trade",
+        "The Index",
+        "Derek"
+      ],
+      "programRole": "Published media amplification of a cohort founder.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "The post thanks The Index for production; no evidence that STB alone produced or financed the interview.",
+      "date": "2026-08-28",
+      "publishedAt": "2026-08-28T11:38:40.366Z",
+      "source": "https://x.com/SuperteamBlack/status/2093302240077320375",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "hawkfi-index-feature",
+      "postId": "2093607495864557930",
+      "title": "HawkFi founder feature",
+      "category": "Distribution",
+      "claim": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
+      "entities": [
+        "HawkFi",
+        "The Index",
+        "Brad"
+      ],
+      "programRole": "Published media amplification of a cohort founder.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "$8M+ TVL and $49M cumulative LP fees in the post are snapshots, not Q3-only figures.",
+      "date": "2026-08-29",
+      "publishedAt": "2026-08-29T07:51:39.017Z",
+      "source": "https://x.com/SuperteamBlack/status/2093607495864557930",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "titan-index-feature",
+      "postId": "2094669936220311941",
+      "title": "Titan founder feature",
+      "category": "Distribution",
+      "claim": "STB amplified Tim's Index feature explaining Titan's routing and meta-DEX thesis.",
+      "entities": [
+        "Titan Exchange",
+        "The Index",
+        "Tim"
+      ],
+      "programRole": "Published media amplification of a cohort founder.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "No audience reach, conversion or attribution numbers disclosed.",
+      "date": "2026-09-01",
+      "publishedAt": "2026-09-01T06:13:24.537Z",
+      "source": "https://x.com/SuperteamBlack/status/2094669936220311941",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "birdeye-partner-feature",
+      "postId": "2098772203491955177",
+      "title": "Birdeye partner story",
+      "category": "Distribution",
+      "claim": "STB published a partner story with Birdeye's Kha about building on Solana.",
+      "entities": [
+        "Birdeye",
+        "Kha"
+      ],
+      "programRole": "Published partner media/story.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Do not turn generic chain metrics in the interview into STB outcomes.",
+      "date": "2026-09-12",
+      "publishedAt": "2026-09-12T13:54:21.271Z",
+      "source": "https://x.com/SuperteamBlack/status/2098772203491955177",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "sendai-founder-story",
+      "postId": "2100971416669786540",
+      "title": "SendAI founder story",
+      "category": "Distribution",
+      "claim": "STB featured Yash's work rebuilding SendAI's thesis around AI-generated financial instruments.",
+      "entities": [
+        "SendAI",
+        "Yash"
+      ],
+      "programRole": "Published cohort founder media/story.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "No dated product release or new operating metric is established by this story alone.",
+      "date": "2026-09-18",
+      "publishedAt": "2026-09-18T15:33:14.552Z",
+      "source": "https://x.com/SuperteamBlack/status/2100971416669786540",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "titan-founder-story",
+      "postId": "2101702825537577333",
+      "title": "Titan founder story",
+      "category": "Distribution",
+      "claim": "STB and Titan's founder teamed up to tell the company's aggregation story.",
+      "entities": [
+        "Titan Exchange",
+        "defipancakes"
+      ],
+      "programRole": "Explicit media collaboration described by STB.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Collaboration is explicit; cost, production scope and resulting reach are not.",
+      "date": "2026-09-20",
+      "publishedAt": "2026-09-20T15:59:36.015Z",
+      "source": "https://x.com/SuperteamBlack/status/2101702825537577333",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "arbital-joined",
+      "postId": "2092154704021037097",
+      "title": "Arbital joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Arbital on 25 August.",
+      "entities": [
+        "Arbital"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://teapawt.org/arbital_xyz",
+      "evidenceStatus": "official_post_quoted_in_team_timeline",
+      "caveat": "Arbital's public product launch was August21, before this welcome. Do not attribute that launch or prior private-beta volume to STB.",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T07:38:46.450Z",
+      "source": "https://x.com/SuperteamBlack/status/2092154704021037097",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "hawkfi-joined",
+      "postId": "2092876542083035245",
+      "title": "HawkFi joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed HawkFi on 27 August.",
+      "entities": [
+        "HawkFi"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Previously raised $4.2M seed is historical context, not a Q3 funding announcement.",
+      "date": "2026-08-27",
+      "publishedAt": "2026-08-27T07:27:06.055Z",
+      "source": "https://x.com/SuperteamBlack/status/2092876542083035245",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "cesto-joined",
+      "postId": "2098073801246527850",
+      "title": "Cesto joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Cesto on 10 September.",
+      "entities": [
+        "Cesto"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "MiniPay's15M activations relate to the founders' previous work, not Cesto usage.",
+      "date": "2026-09-10",
+      "publishedAt": "2026-09-10T15:39:09.200Z",
+      "source": "https://x.com/SuperteamBlack/status/2098073801246527850",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "one-arena-joined",
+      "postId": "2099679091201126460",
+      "title": "One Arena joined the cohort",
+      "category": "Cohort",
+      "claim": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
+      "entities": [
+        "One Arena",
+        "Rosentica"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack/2099679091201126460",
+      "evidenceStatus": "official_post_read_through_mirror",
+      "caveat": "Three-month cumulative product metrics as of admission, not incremental STB-attributed growth.",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T01:58:00.150Z",
+      "source": "https://x.com/SuperteamBlack/status/2099679091201126460",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    },
+    {
+      "id": "derpetual-joined",
+      "postId": "2100248622868959659",
+      "title": "Derpetual joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Derpetual on 16 September.",
+      "entities": [
+        "Derpetual"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack/2100248622868959659",
+      "evidenceStatus": "official_post_read_through_mirror",
+      "caveat": "Concurrent team post invites early-access waitlist signups. Avoid implying the trading product was generally live.",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T15:41:07.081Z",
+      "source": "https://x.com/SuperteamBlack/status/2100248622868959659",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+    }
+  ],
+  "outsideQuarter": [
+    {
+      "title": "Solana Summit Singapore / Frontier Traders",
+      "announced": "2026-09-30",
+      "eventDate": "2026-10-06",
+      "source": "https://x.com/SuperteamBlack/status/2105284502088298614",
+      "reason": "September promotion for an October event; attendance figures are Q4."
+    }
+  ],
+  "unresolved": [
+    {
+      "title": "Trepa cohort welcome",
+      "date": "2026-07-31",
+      "evidence": "https://nitter.cf/_cmger",
+      "reason": "Dated original-authored text found, but exact STB status permalink not yet extracted; excluded from program count."
+    }
+  ]
+}

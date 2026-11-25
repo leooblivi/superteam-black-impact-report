@@ -1,0 +1,3 @@
+import './quarterly.css';
+export const metadata={title:'Q3 2026 Report — Superteam Black',description:'Dated Q3 team wins, current cohort profiles and the Superteam Black partner network. 1 July–30 September 2026.',icons:{icon:'/brand/superteam-black-mark.svg'}};
+export default function RootLayout({children}){return <html lang="en"><head><link rel="preload" href="/fonts/archivo-official.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/><link rel="preload" href="/fonts/inter-official.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/><link rel="preload" href="/materials/hero-knot.png" as="image"/></head><body>{children}</body></html>}

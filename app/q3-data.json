@@ -1,0 +1,2606 @@
+{
+  "quarter": "Q3 2026",
+  "start": "2026-07-01",
+  "end": "2026-09-30",
+  "updated": "2026-11-25",
+  "rosterSource": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+  "teams": [
+    {
+      "id": "all-perps",
+      "name": "All Perps",
+      "description": "Permissionless perpetual markets for long-tail assets on Solana.",
+      "country": "India",
+      "website": null,
+      "twitter": null,
+      "profileSource": "https://app.notion.com/3e31b9df1f2480a0a751e6f610531156",
+      "logo": null,
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Building permissionless perpetual markets for long-tail Solana assets.",
+        "source": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+        "label": "Public cohort profile"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://app.notion.com/3e31b9df1f2480a0a751e6f610531156",
+          "title": "app.notion.com"
+        }
+      ],
+      "wins": []
+    },
+    {
+      "id": "arbital",
+      "name": "Arbital",
+      "description": "A trading terminal for memecoins, tokenized stocks, perps and market making.",
+      "country": "Singapore",
+      "website": "https://arbital.xyz/",
+      "twitter": "https://x.com/arbital_xyz",
+      "profileSource": "https://app.notion.com/3f71b9df1f248062a677d8968c70b1ef",
+      "logo": "/logos/teams/arbital.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "A Solana trading terminal combining memecoins, tokenized stocks, perpetuals and market-making tools.",
+        "source": "https://solanacompass.com/news/arbital-opens-to-the-public-on-solana-after-135b-in-private-volume",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://arbital.xyz/",
+          "title": "arbital.xyz"
+        },
+        {
+          "url": "https://solanacompass.com/news/arbital-opens-to-the-public-on-solana-after-135b-in-private-volume",
+          "title": "solanacompass.com"
+        },
+        {
+          "url": "https://app.notion.com/3f71b9df1f248062a677d8968c70b1ef",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/arbital_xyz",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/arbital_xyz/status/2090624792605130987",
+          "title": "x.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "arbital-0",
+          "title": "Public trading launched.",
+          "category": "Product",
+          "featured": 89,
+          "summary": "Arbital opened on 21 August after reporting $1.35B cumulative private-beta volume and 2,700 traders.",
+          "date": "2026-08-21",
+          "publishedDate": "2026-08-21",
+          "dateLabel": null,
+          "source": "https://x.com/arbital_xyz/status/2090624792605130987",
+          "evidence": "https://solanacompass.com/news/arbital-opens-to-the-public-on-solana-after-135b-in-private-volume",
+          "sourceAccess": "Official post URL and date extracted from linked launch coverage; direct X returned 403. Volume is cumulative private-beta volume, not Q3 volume."
+        }
+      ],
+      "joined": "2026-08-25",
+      "logoDark": false
+    },
+    {
+      "id": "archer-exchange",
+      "name": "Archer Exchange",
+      "description": "Fully onchain spot orderbooks for Solana traders and market makers.",
+      "country": "India",
+      "website": "https://archer.exchange/",
+      "twitter": "https://x.com/ArcherExchange_",
+      "profileSource": "https://app.notion.com/3601b9df1f2480b989c8c02355b71d1c",
+      "logo": "/logos/teams/archer-exchange.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Fully onchain spot orderbooks connecting market makers to Solana application and aggregator order flow.",
+        "source": "https://github.com/Archer-Exchange",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://archer.exchange/",
+          "title": "archer.exchange"
+        },
+        {
+          "url": "https://github.com/Archer-Exchange",
+          "title": "github.com"
+        },
+        {
+          "url": "https://app.notion.com/3601b9df1f2480b989c8c02355b71d1c",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/ArcherExchange_",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanacompass.com/projects/archer",
+          "title": "solanacompass.com"
+        },
+        {
+          "url": "https://www.cryptointegrat.com/p/crypto-news-september-3-2026",
+          "title": "cryptointegrat.com"
+        },
+        {
+          "url": "https://x.com/solanafndn/status/2095197631823876503",
+          "title": "x.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "archer-exchange-0",
+          "title": "Joined Frontier Traders",
+          "category": "Partnership",
+          "featured": 0,
+          "summary": "Solana Foundation introduced Archer to Frontier Traders, giving market makers access to spot flow from Solana apps and aggregators.",
+          "date": "2026-09-02",
+          "publishedDate": "2026-09-02",
+          "dateLabel": null,
+          "source": "https://x.com/solanafndn/status/2095197631823876503",
+          "evidence": "https://www.cryptointegrat.com/p/crypto-news-september-3-2026",
+          "sourceAccess": "Official Solana Foundation post is embedded verbatim with date in linked coverage. Direct X was inaccessible."
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "cesto",
+      "name": "Cesto",
+      "description": "One-click investment baskets across crypto, tokenized equities and yield.",
+      "country": "UK",
+      "website": "https://cesto.co/",
+      "twitter": "https://x.com/cesto_co",
+      "profileSource": "https://app.notion.com/3d71b9df1f2480309a3bf358d592f1b3",
+      "logo": "/logos/teams/cesto.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Noncustodial themed baskets combine crypto, tokenized equities and yield strategies with one click.",
+        "source": "https://cesto.co/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://cesto.co/",
+          "title": "cesto.co"
+        },
+        {
+          "url": "https://app.notion.com/3d71b9df1f2480309a3bf358d592f1b3",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/cesto_co",
+          "title": "x.com"
+        },
+        {
+          "url": "https://www.teapaw.org/cesto_co",
+          "title": "teapaw.org"
+        }
+      ],
+      "wins": [],
+      "joined": "2026-09-10",
+      "logoDark": false
+    },
+    {
+      "id": "credible-finance",
+      "name": "Credible Finance",
+      "description": "Payment infrastructure for local collections and cross-border settlement.",
+      "country": "India",
+      "website": "https://credible.finance/",
+      "twitter": "https://x.com/crediblefin",
+      "profileSource": "https://app.notion.com/38e1b9df1f248093965fd638f99adf69",
+      "logo": "/logos/teams/credible-finance.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Business payment infrastructure for local collections and cross-border payouts with stablecoin settlement.",
+        "source": "https://credible.finance/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://credible.finance/",
+          "title": "credible.finance"
+        },
+        {
+          "url": "https://app.notion.com/38e1b9df1f248093965fd638f99adf69",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/crediblefin",
+          "title": "x.com"
+        },
+        {
+          "url": "https://blog.credible.finance/",
+          "title": "blog.credible.finance"
+        },
+        {
+          "url": "https://credible.finance/financial-statements",
+          "title": "credible.finance"
+        },
+        {
+          "url": "https://app.blockworks.com/projects/credible-finance/disclosures",
+          "title": "app.blockworks.com"
+        },
+        {
+          "url": "https://blog.credible.finance/blog/four-million-dollar-raise-payment-infrastructure",
+          "title": "blog.credible.finance"
+        },
+        {
+          "url": "https://blog.credible.finance/blog/credible-july-2026-recap-record-volume",
+          "title": "blog.credible.finance"
+        }
+      ],
+      "wins": [
+        {
+          "id": "credible-finance-0",
+          "title": "$4M raised.",
+          "category": "Funding",
+          "featured": 100,
+          "summary": "Capital to expand Credible’s payment infrastructure and regional compliance. Reported 19 July; accepted capital, not sale commitments.",
+          "date": "2026-07-19",
+          "publishedDate": "2026-07-19",
+          "dateLabel": null,
+          "source": "https://blog.credible.finance/blog/four-million-dollar-raise-payment-infrastructure",
+          "evidence": null,
+          "sourceAccess": null
+        },
+        {
+          "id": "credible-finance-1",
+          "title": "$162M processed in July.",
+          "category": "Traction",
+          "featured": 80,
+          "summary": "Credible reported $162M monthly payment volume and $324K gross revenue. July results only; not a full-quarter total.",
+          "date": "2026-07-31",
+          "publishedDate": "2026-08-04",
+          "dateLabel": null,
+          "source": "https://blog.credible.finance/blog/credible-july-2026-recap-record-volume",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "crypto-fantasy-league-cfl",
+      "name": "Crypto Fantasy League (CFL)",
+      "description": "A multiplayer trading game built around real-time market prices.",
+      "country": "Indonesia",
+      "website": "https://linktr.ee/cfldotfun",
+      "twitter": "https://x.com/cfldotfun",
+      "profileSource": "https://app.notion.com/a6da1ff8b4f04307a52f7df36e6e8a2c",
+      "logo": "/logos/teams/crypto-fantasy-league-cfl.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Multiplayer trading game available through Solana Mobile and World App.",
+        "source": "https://linktr.ee/cfldotfun",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://linktr.ee/cfldotfun",
+          "title": "linktr.ee"
+        },
+        {
+          "url": "https://app.notion.com/a6da1ff8b4f04307a52f7df36e6e8a2c",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/cfldotfun",
+          "title": "x.com"
+        },
+        {
+          "url": "https://xitter.gq/cfldotfun",
+          "title": "xitter.gq"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "dabba",
+      "name": "Dabba",
+      "description": "Community-owned WiFi infrastructure connecting underserved markets in India.",
+      "country": "India",
+      "website": "https://dabba.com/",
+      "twitter": "https://x.com/DabbaNetwork",
+      "profileSource": "https://app.notion.com/9a88626982a848c38bc3122fc83bcf8e",
+      "logo": "/logos/teams/dabba.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Community-owned WiFi infrastructure in India, with DBT live on Solana since April 2026.",
+        "source": "https://metrics.dabba.network/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://dabba.com/",
+          "title": "dabba.com"
+        },
+        {
+          "url": "https://metrics.dabba.network/",
+          "title": "metrics.dabba.network"
+        },
+        {
+          "url": "https://app.notion.com/9a88626982a848c38bc3122fc83bcf8e",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/DabbaNetwork",
+          "title": "x.com"
+        },
+        {
+          "url": "https://blog.dabba.com/",
+          "title": "blog.dabba.com"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=caQr8xCsL3k",
+          "title": "youtube.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "decal",
+      "name": "Decal",
+      "description": "Payments, online booking and customer loyalty software for merchants.",
+      "country": "USA",
+      "website": "https://usedecal.com/",
+      "twitter": "https://x.com/usedecal",
+      "profileSource": "https://app.notion.com/3601b9df1f2480798ea0e33846c933c1",
+      "logo": "/logos/teams/decal.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Merchant software for payments, booking, stored value and customer loyalty.",
+        "source": "https://usedecal.com/changelog",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://usedecal.com/",
+          "title": "usedecal.com"
+        },
+        {
+          "url": "https://usedecal.com/changelog",
+          "title": "usedecal.com"
+        },
+        {
+          "url": "https://app.notion.com/3601b9df1f2480798ea0e33846c933c1",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/usedecal",
+          "title": "x.com"
+        },
+        {
+          "url": "https://usedecal.com/changelog/book-and-pay-online-booking-emails-and-store-credit-refunds",
+          "title": "usedecal.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "decal-0",
+          "title": "Online booking shipped.",
+          "category": "Product",
+          "featured": 99,
+          "summary": "Decal added multi-service booking, online checkout, automated booking emails and store-credit refunds on 17 July.",
+          "date": "2026-07-17",
+          "publishedDate": "2026-07-17",
+          "dateLabel": null,
+          "source": "https://usedecal.com/changelog/book-and-pay-online-booking-emails-and-store-credit-refunds",
+          "evidence": null,
+          "sourceAccess": null
+        },
+        {
+          "id": "decal-1",
+          "title": "Added customer self-serve rescheduling and cancellation",
+          "category": "Product",
+          "featured": 0,
+          "summary": "September releases let customers change appointment times and cancel eligible bookings with automated store-credit refunds.",
+          "date": "2026-09-10",
+          "publishedDate": "2026-09-10",
+          "dateLabel": null,
+          "source": "https://usedecal.com/changelog",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "decharge",
+      "name": "Decharge",
+      "description": "Community-owned charging infrastructure for electric vehicles.",
+      "country": "India",
+      "website": "https://www.decharge.network/",
+      "twitter": "https://x.com/DeCharge",
+      "profileSource": "https://app.notion.com/b395e6c938a54578a2922bb1fc438dbf",
+      "logo": "/logos/teams/decharge.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Community-owned EV charging infrastructure with chargers and funding pools.",
+        "source": "https://docs.decharge.network/overview/about-decharge",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.decharge.network/",
+          "title": "decharge.network"
+        },
+        {
+          "url": "https://docs.decharge.network/overview/about-decharge",
+          "title": "docs.decharge.network"
+        },
+        {
+          "url": "https://app.notion.com/b395e6c938a54578a2922bb1fc438dbf",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/DeCharge",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanacompass.com/projects/decharge",
+          "title": "solanacompass.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "derpetual",
+      "name": "Derpetual",
+      "description": "Abstract perpetual markets based on real-world topics and events.",
+      "country": "Poland",
+      "website": "https://www.derpetual.com/",
+      "twitter": "https://x.com/derpetual",
+      "profileSource": "https://app.notion.com/3d91b9df1f24807ea821ddd1ad11b6f1",
+      "logo": "/logos/teams/derpetual.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Building infrastructure for abstract derivatives markets; its site says a partner deployment has processed $4M+ volume.",
+        "source": "https://www.derpetual.com/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.derpetual.com/",
+          "title": "derpetual.com"
+        },
+        {
+          "url": "https://app.notion.com/3d91b9df1f24807ea821ddd1ad11b6f1",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/derpetual",
+          "title": "x.com"
+        },
+        {
+          "url": "https://xitter.cf/derpetual",
+          "title": "xitter.cf"
+        },
+        {
+          "url": "https://www.teapaw.org/derpetual/status/2123129147434185136",
+          "title": "teapaw.org"
+        },
+        {
+          "url": "https://x.com/derpetual/status/2100238287856074966",
+          "title": "x.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "derpetual-0",
+          "title": "Abstract markets waitlist opened.",
+          "category": "Product",
+          "featured": 35,
+          "summary": "Derpetual invited users to its abstract-markets waitlist on 16 September. This is an access invitation, not a shipped trading product.",
+          "date": "2026-09-16",
+          "publishedDate": "2026-09-16",
+          "dateLabel": null,
+          "source": "https://x.com/derpetual/status/2100238287856074966",
+          "evidence": "https://early.derpetual.com/",
+          "sourceAccess": "Dated official post reproduced on public mirror; direct mirror detail failed. This is early access, not proof of general production launch."
+        }
+      ],
+      "joined": "2026-09-16",
+      "logoDark": false
+    },
+    {
+      "id": "encifher",
+      "name": "Encifher",
+      "description": "Privacy infrastructure for confidential swaps, payments and bridging.",
+      "country": "India",
+      "website": "https://encrypt.trade/",
+      "twitter": "https://x.com/Encifherio",
+      "profileSource": "https://app.notion.com/61c7ac71c66543edb520602ce79444f2",
+      "logo": "/logos/teams/encifher.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Confidential swaps, transfers and bridging through a trusted-execution coprocessor on Solana.",
+        "source": "https://eprint.iacr.org/2026/1504",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://encrypt.trade/",
+          "title": "encrypt.trade"
+        },
+        {
+          "url": "https://eprint.iacr.org/2026/1504",
+          "title": "eprint.iacr.org"
+        },
+        {
+          "url": "https://app.notion.com/61c7ac71c66543edb520602ce79444f2",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/Encifherio",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanacompass.com/projects/encifher",
+          "title": "solanacompass.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "encifher-0",
+          "title": "Privacy engine results published.",
+          "category": "Research",
+          "featured": 65,
+          "summary": "The team’s July preprint reported 5,000+ users and 50,000 confidential operations cumulatively. The paper is not peer-reviewed.",
+          "date": "2026-07-23",
+          "publishedDate": "2026-07-23",
+          "dateLabel": null,
+          "source": "https://eprint.iacr.org/2026/1504",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "flint-superis-labs",
+      "name": "Flint/ Superis Labs",
+      "description": "An onchain trading venue building spot and perpetual markets on Solana.",
+      "country": "Canada",
+      "website": "https://flint.trade/",
+      "twitter": "https://x.com/flint_trade_",
+      "profileSource": "https://app.notion.com/3761b9df1f2480e8a8dccd8363d3330c",
+      "logo": "/logos/teams/flint-superis-labs.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Flint Spot is live; a fully onchain perpetuals DEX is in development with closed mainnet alpha targeted for end2026.",
+        "source": "https://flint.trade/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://flint.trade/",
+          "title": "flint.trade"
+        },
+        {
+          "url": "https://app.notion.com/3761b9df1f2480e8a8dccd8363d3330c",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/flint_trade_",
+          "title": "x.com"
+        },
+        {
+          "url": "https://flint.trade/blog/flint-is-building-perps-on-solana",
+          "title": "flint.trade"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=3ZDiigDb8b8",
+          "title": "youtube.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "hawkfi",
+      "name": "HawkFi",
+      "description": "Automated liquidity and market-making strategies on Solana.",
+      "country": "Singapore",
+      "website": "https://hawkfi.ag/",
+      "twitter": "https://x.com/hawkfi_",
+      "profileSource": "https://app.notion.com/39e1b9df1f2480179469cad940513924",
+      "logo": "/logos/teams/hawkfi.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Liquidity automation for concentrated-liquidity positions on Solana.",
+        "source": "https://hawkfi.gitbook.io/whitepaper",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://hawkfi.ag/",
+          "title": "hawkfi.ag"
+        },
+        {
+          "url": "https://hawkfi.gitbook.io/whitepaper",
+          "title": "hawkfi.gitbook.io"
+        },
+        {
+          "url": "https://app.notion.com/39e1b9df1f2480179469cad940513924",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/hawkfi_",
+          "title": "x.com"
+        },
+        {
+          "url": "https://hoodscan.co/project/hawkfi",
+          "title": "hoodscan.co"
+        }
+      ],
+      "wins": [],
+      "joined": "2026-08-27",
+      "logoDark": false
+    },
+    {
+      "id": "joyride-exchange",
+      "name": "Joyride Exchange",
+      "description": "Zero-day-to-expiry crypto options on Solana.",
+      "country": "USA",
+      "website": "https://joyride.exchange/",
+      "twitter": "https://x.com/joyrideexchange",
+      "profileSource": "https://app.notion.com/38e1b9df1f248033a9abf1888101c65d",
+      "logo": "/logos/teams/joyride-exchange.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "A Solana exchange for zero-day-to-expiry crypto options.",
+        "source": "https://joyride.exchange/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://joyride.exchange/",
+          "title": "joyride.exchange"
+        },
+        {
+          "url": "https://app.notion.com/38e1b9df1f248033a9abf1888101c65d",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/joyrideexchange",
+          "title": "x.com"
+        },
+        {
+          "url": "https://nitter.cf/micahalcorn",
+          "title": "nitter.cf"
+        },
+        {
+          "url": "https://www.buzzsprout.com/2092514/episodes/19996675-micah-alcorn-the-3-5-trillion-market-missing-from-crypto",
+          "title": "buzzsprout.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "jurassic",
+      "name": "Jurassic",
+      "description": "Tokenized ownership of museum-grade dinosaur fossils.",
+      "country": "Balkans",
+      "website": "https://jurassic.finance/",
+      "twitter": "https://x.com/JurassicFi",
+      "profileSource": "https://app.notion.com/3731b9df1f24806fbb9ed30ecb3af1a7",
+      "logo": "/logos/teams/jurassic.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Tokenizes museum-grade dinosaur fossils through asset-specific legal structures on Solana.",
+        "source": "https://jurassic.finance/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://jurassic.finance/",
+          "title": "jurassic.finance"
+        },
+        {
+          "url": "https://app.notion.com/3731b9df1f24806fbb9ed30ecb3af1a7",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/JurassicFi",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanacompass.com/news/jurassic-finance-tokenizes-museum-grade-triceratops-skull-on-solana-in-660000-usdc-raise",
+          "title": "solanacompass.com"
+        },
+        {
+          "url": "https://x.com/JurassicFi/status/2082149952260571197",
+          "title": "x.com"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=9oKvB28HksU",
+          "title": "youtube.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "jurassic-0",
+          "title": "Deaton fossil offering announced.",
+          "category": "Product",
+          "featured": 25,
+          "summary": "Jurassic announced its Triceratops skull tokenization on 28 July. The proposed raise target is not treated as completed funding.",
+          "date": "2026-07-28",
+          "publishedDate": "2026-07-28",
+          "dateLabel": null,
+          "source": "https://x.com/JurassicFi/status/2082149952260571197",
+          "evidence": "https://solanacompass.com/news/jurassic-finance-tokenizes-museum-grade-triceratops-skull-on-solana-in-660000-usdc-raise",
+          "sourceAccess": "Official post linked and dated in coverage; direct X403. Wording deliberately says announced/scheduled/target, not closed raise or proven trading launch."
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "kormos",
+      "name": "Kormos",
+      "description": "Structured stablecoin yield with different risk and liquidity profiles.",
+      "country": "Portugal",
+      "website": null,
+      "twitter": "https://x.com/Kormos_fi",
+      "profileSource": "https://app.notion.com/d9cda915c4e541ec833424ed5453cc97",
+      "logo": "/logos/teams/kormos.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Structures stablecoin and RWA yield into tranches with different risk, duration and liquidity profiles.",
+        "source": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+        "label": "Public cohort profile"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://app.notion.com/d9cda915c4e541ec833424ed5453cc97",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/Kormos_fi",
+          "title": "x.com"
+        },
+        {
+          "url": "https://mobile.twstalker.com/Kormos_fi",
+          "title": "mobile.twstalker.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "lavarage",
+      "name": "Lavarage",
+      "description": "Spot margin trading infrastructure, lending and SDKs on Solana.",
+      "country": "Singapore",
+      "website": "https://lavarage.xyz/",
+      "twitter": "https://x.com/Lavaragexyz",
+      "profileSource": "https://app.notion.com/3c18c5cb12284602aac93456efaae814",
+      "logo": "/logos/teams/lavarage.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Spot margin infrastructure on Solana with a live V2 app and SDK; the website metrics are explicitly last updated June2026.",
+        "source": "https://lavarage.xyz/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://lavarage.xyz/",
+          "title": "lavarage.xyz"
+        },
+        {
+          "url": "https://app.notion.com/3c18c5cb12284602aac93456efaae814",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/Lavaragexyz",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanacompass.com/projects/lavarage",
+          "title": "solanacompass.com"
+        },
+        {
+          "url": "https://superteam.fun/earn/listing/make-a-short-video-on-lavarage-v2-leverage-frontier-assets-on-solana/",
+          "title": "superteam.fun"
+        },
+        {
+          "url": "https://www.thedigitaltrack.com/press-releases/lavarage-brings-spot-leverage-trading-to-any-solana-token-fr-209542-479307",
+          "title": "thedigitaltrack.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "leaps-finance",
+      "name": "Leaps Finance",
+      "description": "Options strategies with upfront premiums for covered calls and secured puts.",
+      "country": "Canada",
+      "website": "https://www.leaps.finance/",
+      "twitter": "https://x.com/leaps_finance",
+      "profileSource": "https://app.notion.com/3761b9df1f248003a7b4df91991a68ba",
+      "logo": "/logos/teams/leaps-finance.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Options strategies on Solana let users receive premiums upfront for covered calls and cash-secured puts.",
+        "source": "https://www.leaps.finance/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.leaps.finance/",
+          "title": "leaps.finance"
+        },
+        {
+          "url": "https://app.notion.com/3761b9df1f248003a7b4df91991a68ba",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/leaps_finance",
+          "title": "x.com"
+        },
+        {
+          "url": "https://docs.leaps.finance/security",
+          "title": "docs.leaps.finance"
+        },
+        {
+          "url": "https://epta.co/directory/leaps-finance",
+          "title": "epta.co"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "legion",
+      "name": "Legion",
+      "description": "Merit-based token fundraising and curated public sales.",
+      "country": "UK/ Australia",
+      "website": "https://legion.cc/",
+      "twitter": "https://x.com/legiondotcc",
+      "profileSource": "https://app.notion.com/3ae1b9df1f24806e8c45c213079d716b",
+      "logo": "/logos/teams/legion.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Merit-based token fundraising platform using investor reputation and curated sales.",
+        "source": "https://legion.cc/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://legion.cc/",
+          "title": "legion.cc"
+        },
+        {
+          "url": "https://app.notion.com/3ae1b9df1f24806e8c45c213079d716b",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/legiondotcc",
+          "title": "x.com"
+        },
+        {
+          "url": "https://help.legion.cc/en/articles/15609626-how-to-participate-in-the-squid-quid-sale-on-legion",
+          "title": "help.legion.cc"
+        },
+        {
+          "url": "https://help.legion.cc/en/articles/17139928-jumper-jump-public-sale-on-legion-everything-you-need-to-know",
+          "title": "help.legion.cc"
+        },
+        {
+          "url": "https://app.legion.cc/app/invest?homie=135F707B",
+          "title": "app.legion.cc"
+        }
+      ],
+      "wins": [
+        {
+          "id": "legion-0",
+          "title": "Squid sale completed.",
+          "category": "Product",
+          "featured": 60,
+          "summary": "Legion’s published sale window closed 3 July after opening 30 June. The offering crossed quarters; no quarterly proceeds are inferred.",
+          "date": "2026-07-03",
+          "publishedDate": "2026-06-24",
+          "dateLabel": null,
+          "source": "https://help.legion.cc/en/articles/15609626-how-to-participate-in-the-squid-quid-sale-on-legion",
+          "evidence": "https://app.legion.cc/app/invest?homie=135F707B",
+          "sourceAccess": null
+        },
+        {
+          "id": "legion-1",
+          "title": "Jumper sale opened.",
+          "category": "Product",
+          "featured": 58,
+          "summary": "Legion opened Jumper’s public sale on 29 September. Closing and final proceeds belong to October.",
+          "date": "2026-09-29",
+          "publishedDate": null,
+          "dateLabel": null,
+          "source": "https://help.legion.cc/en/articles/17139928-jumper-jump-public-sale-on-legion-everything-you-need-to-know",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "lootgo",
+      "name": "Lootgo",
+      "description": "A mobile exploration game with location-based crypto rewards.",
+      "country": "Japan",
+      "website": "https://lootgo.app/",
+      "twitter": "https://x.com/lootgo_official",
+      "profileSource": "https://app.notion.com/9850acbfa9d148d0a4385e2562f99b33",
+      "logo": "/logos/teams/lootgo.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "LootGO operates its exploration app and partner reward campaigns. Its SafePal campaign began in April 2026.",
+        "source": "https://play.google.com/store/apps/details?id=com.lootgo.app",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://lootgo.app/",
+          "title": "lootgo.app"
+        },
+        {
+          "url": "https://play.google.com/store/apps/details?id=com.lootgo.app",
+          "title": "play.google.com"
+        },
+        {
+          "url": "https://app.notion.com/9850acbfa9d148d0a4385e2562f99b33",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/lootgo_official",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "title": "solanamobile.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "lootgo-0",
+          "title": "Featured in Seeker Summer Round 3",
+          "category": "Partnership",
+          "featured": 0,
+          "summary": "Solana Mobile featured LootGO with two dedicated quests: opening loot boxes and deploying a Seeker booster. The official partner recap dates Round 3 to August 3.",
+          "date": "2026-08-03",
+          "publishedDate": "2026-08-11",
+          "dateLabel": null,
+          "source": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "melee-markets",
+      "name": "Melee Markets",
+      "description": "Permissionless prediction markets powered by a parimutuel market engine.",
+      "country": "USA",
+      "website": "https://www.melee.markets/",
+      "twitter": "https://x.com/meleemarkets",
+      "profileSource": "https://app.notion.com/18addfea050f40668077e89c98750cb0",
+      "logo": "/logos/teams/melee-markets.png",
+      "status": "beta",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The public beta runs with test money; the public litepaper explains its prediction-market engine.",
+        "source": "https://beta.melee.markets/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.melee.markets/",
+          "title": "melee.markets"
+        },
+        {
+          "url": "https://beta.melee.markets/",
+          "title": "beta.melee.markets"
+        },
+        {
+          "url": "https://app.notion.com/18addfea050f40668077e89c98750cb0",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/meleemarkets",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/meleemarkets/status/2079612449330749738",
+          "title": "x.com"
+        },
+        {
+          "url": "https://pmm.melee.markets/litepaper",
+          "title": "pmm.melee.markets"
+        },
+        {
+          "url": "https://99airdrops.com/airdrops/melee/",
+          "title": "99airdrops.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "melee-markets-0",
+          "title": "Prediction-market engine published.",
+          "category": "Product",
+          "featured": 52,
+          "summary": "Melee introduced its Parimutuel Market Maker on 21 July; its public litepaper documents the engine’s design.",
+          "date": "2026-07-21",
+          "publishedDate": "2026-07-21",
+          "dateLabel": null,
+          "source": "https://x.com/meleemarkets/status/2079612449330749738",
+          "evidence": "https://pmm.melee.markets/litepaper",
+          "sourceAccess": "X returns 403. Original announcement URL/date traced through a source list; official PMM site and litepaper independently read."
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "neutral-trade",
+      "name": "Neutral Trade",
+      "description": "A marketplace for managed quantitative strategies and vaults.",
+      "country": "Hong Kong",
+      "website": "https://www.neutral.trade/",
+      "twitter": "https://x.com/TradeNeutral",
+      "profileSource": "https://app.notion.com/3601b9df1f24807ca9f0dc7eeba24870",
+      "logo": "/logos/teams/neutral-trade.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "An October recap describes new strategies, Ethereum access and Neutral Marketplace, alongside its explicitly dated Q3 changes.",
+        "source": "https://www.neutral.trade/blog/september-october-2026-update",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.neutral.trade/",
+          "title": "neutral.trade"
+        },
+        {
+          "url": "https://www.neutral.trade/blog/september-october-2026-update",
+          "title": "neutral.trade"
+        },
+        {
+          "url": "https://app.notion.com/3601b9df1f24807ca9f0dc7eeba24870",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/TradeNeutral",
+          "title": "x.com"
+        },
+        {
+          "url": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "title": "solanamobile.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "neutral-trade-0",
+          "title": "Launched referral revenue sharing",
+          "category": "Traction",
+          "featured": 0,
+          "summary": "Referrers could earn a share of vault management fees from September 7. The official recap explicitly dates the change.",
+          "date": "2026-09-07",
+          "publishedDate": "2026-10-23",
+          "dateLabel": null,
+          "source": "https://www.neutral.trade/blog/september-october-2026-update",
+          "evidence": null,
+          "sourceAccess": null
+        },
+        {
+          "id": "neutral-trade-1",
+          "title": "Options strategy closed three positive Q3 months",
+          "category": "Traction",
+          "featured": 0,
+          "summary": "The Xanthas Options Market Making vault recorded three positive months in Q3, including a 3.1% net return in September; a strategy result, not guaranteed future yield.",
+          "date": "2026-09-30",
+          "publishedDate": "2026-10-23",
+          "dateLabel": null,
+          "source": "https://www.neutral.trade/blog/september-october-2026-update",
+          "evidence": null,
+          "sourceAccess": null
+        },
+        {
+          "id": "neutral-trade-2",
+          "title": "Expanded Seeker distribution",
+          "category": "Partnership",
+          "featured": 0,
+          "summary": "Neutral Trade launched a two-month 20% NT Points boost for Seeker users depositing into Neutral Autopilot, beginning August 7.",
+          "date": "2026-08-07",
+          "publishedDate": "2026-08-11",
+          "dateLabel": null,
+          "source": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "omnipair",
+      "name": "Omnipair",
+      "description": "Permissionless spot, lending and margin markets for long-tail assets.",
+      "country": "USA",
+      "website": "https://www.omnipair.fi/",
+      "twitter": "https://x.com/omnipair",
+      "profileSource": "https://app.notion.com/6b0eac6d38854220aed65ef4426bf667",
+      "logo": "/logos/teams/omnipair.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The product is live on Solana mainnet. The public development organization also maintains Dusk V2 code.",
+        "source": "https://www.omnipair.fi/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.omnipair.fi/",
+          "title": "omnipair.fi"
+        },
+        {
+          "url": "https://app.notion.com/6b0eac6d38854220aed65ef4426bf667",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/omnipair",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/omnipair/status/2102047700254638412",
+          "title": "x.com"
+        },
+        {
+          "url": "https://twiscan.com/en/x/omnipair/2102047700254638412",
+          "title": "twiscan.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "omnipair-0",
+          "title": "~$1M daily volume.",
+          "category": "Traction",
+          "featured": 96,
+          "summary": "Omnipair reported a new V1 daily-volume high, including $936K+ from the Jurassic market. A single-day metric, not Q3 volume.",
+          "date": "2026-09-21",
+          "publishedDate": "2026-09-21",
+          "dateLabel": null,
+          "source": "https://x.com/omnipair/status/2102047700254638412",
+          "evidence": "https://twiscan.com/en/x/omnipair/2102047700254638412",
+          "sourceAccess": "Exact original team post read through a dated public mirror."
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "one-arena",
+      "name": "One Arena",
+      "description": "Digital trading-card packs, collecting and multiplayer battles.",
+      "country": "Japan",
+      "website": "https://www.onearena.xyz/",
+      "twitter": "https://x.com/Rosentica",
+      "profileSource": "https://app.notion.com/3d71b9df1f24804da0c6fae124fff05c",
+      "logo": "/logos/teams/one-arena.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The live product offers card packs, games, events and Arena Silver rewards.",
+        "source": "https://www.onearena.xyz/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.onearena.xyz/",
+          "title": "onearena.xyz"
+        },
+        {
+          "url": "https://app.notion.com/3d71b9df1f24804da0c6fae124fff05c",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/Rosentica",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/Rosentica/status/2103486370740355527",
+          "title": "x.com"
+        },
+        {
+          "url": "https://genfinity.io/2026/10/15/rosentica-natsuki-one-arena-solana-rwa-collectibles-application-layer-interview/",
+          "title": "genfinity.io"
+        }
+      ],
+      "wins": [
+        {
+          "id": "one-arena-0",
+          "title": "Pack Royale went live.",
+          "category": "Product",
+          "featured": 75,
+          "summary": "One Arena / Rosentica announced multiplayer trading-card pack battles on 25 September.",
+          "date": "2026-09-25",
+          "publishedDate": "2026-09-25",
+          "dateLabel": null,
+          "source": "https://x.com/Rosentica/status/2103486370740355527",
+          "evidence": "https://genfinity.io/2026/10/15/rosentica-natsuki-one-arena-solana-rwa-collectibles-application-layer-interview/",
+          "sourceAccess": "Original X returns 403; exact first-party post is quoted and dated in interview coverage."
+        }
+      ],
+      "joined": "2026-09-15",
+      "logoDark": false
+    },
+    {
+      "id": "oro",
+      "name": "Oro",
+      "description": "Tokenized gold and onchain gold products.",
+      "country": "Dubai",
+      "website": "https://www.oro.finance/",
+      "twitter": "https://x.com/orogoldapp",
+      "profileSource": "https://app.notion.com/f0901be4ad5248bd8a7596a5dbde284b",
+      "logo": "/logos/teams/oro.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Oro’s official profile presents yield-generating digital gold.",
+        "source": "https://x.com/orogoldapp",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.oro.finance/",
+          "title": "oro.finance"
+        },
+        {
+          "url": "https://x.com/orogoldapp",
+          "title": "x.com"
+        },
+        {
+          "url": "https://app.notion.com/f0901be4ad5248bd8a7596a5dbde284b",
+          "title": "app.notion.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "rekt",
+      "name": "Rekt",
+      "description": "A trading arcade combining perps, prediction markets and social competition.",
+      "country": "USA",
+      "website": "https://rekt.money/",
+      "twitter": "https://x.com/GetRektApp",
+      "profileSource": "https://app.notion.com/8713e5bd89bb4b8da7cc8074ca4b8099",
+      "logo": "/logos/teams/rekt.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The rebuilt Rekt trading arcade launched on 13 November 2026.",
+        "source": "https://x.com/liamdig/status/2121306435422409052",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://rekt.money/",
+          "title": "rekt.money"
+        },
+        {
+          "url": "https://x.com/liamdig/status/2121306435422409052",
+          "title": "x.com"
+        },
+        {
+          "url": "https://app.notion.com/8713e5bd89bb4b8da7cc8074ca4b8099",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/GetRektApp",
+          "title": "x.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "sagapad",
+      "name": "SagaPad",
+      "description": "A launchpad for community fundraising and early-stage token sales.",
+      "country": "Vietnam",
+      "website": "https://sagapad.com/",
+      "twitter": "https://x.com/sagapad_icm",
+      "profileSource": "https://app.notion.com/346a6d64d5f34aa2a43f96a8f0012f1d",
+      "logo": "/logos/teams/sagapad.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Byefun completed its launchpad raise in September. Buildathon Raise was announced on 30 October.",
+        "source": "https://x.com/sagapad_icm/status/2116095873679769830",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://sagapad.com/",
+          "title": "sagapad.com"
+        },
+        {
+          "url": "https://x.com/sagapad_icm/status/2116095873679769830",
+          "title": "x.com"
+        },
+        {
+          "url": "https://app.notion.com/346a6d64d5f34aa2a43f96a8f0012f1d",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/sagapad_icm",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/sagapad_icm/status/2104498036231791082",
+          "title": "x.com"
+        },
+        {
+          "url": "https://teapaw.org/sagapad_icm/status/2104498036231791082",
+          "title": "teapaw.org"
+        }
+      ],
+      "wins": [
+        {
+          "id": "sagapad-0",
+          "title": "Byefun closed at $52.32K.",
+          "category": "Product",
+          "featured": 70,
+          "summary": "SagaPad reported the completed Byefun ICO on 28 September. These are launchpad project proceeds, not SagaPad corporate funding.",
+          "date": "2026-09-28",
+          "publishedDate": "2026-09-28",
+          "dateLabel": null,
+          "source": "https://x.com/sagapad_icm/status/2104498036231791082",
+          "evidence": "https://teapaw.org/sagapad_icm/status/2104498036231791082",
+          "sourceAccess": "Original team-authored post read through a dated public mirror."
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "sendai",
+      "name": "SendAI",
+      "description": "An applied AI lab behind Suzi and the Solana Agent Kit.",
+      "country": "India",
+      "website": "https://www.sendai.fun/",
+      "twitter": "https://x.com/sendaifun",
+      "profileSource": "https://app.notion.com/fd2b30ae78754366a4c82a910c3f5367",
+      "logo": "/logos/teams/sendai.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The official site presents Suzi and Solana Agent Kit. Suzi reports $25M+ cumulative volume and 150K+ trades, without an as-of date.",
+        "source": "https://www.suzi.trade/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.sendai.fun/",
+          "title": "sendai.fun"
+        },
+        {
+          "url": "https://www.suzi.trade/",
+          "title": "suzi.trade"
+        },
+        {
+          "url": "https://app.notion.com/fd2b30ae78754366a4c82a910c3f5367",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/sendaifun",
+          "title": "x.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "solomon-labs",
+      "name": "Solomon Labs",
+      "description": "USDv stablecoin and programmable monetary infrastructure on Solana.",
+      "country": "USA",
+      "website": "https://solomonlabs.org/",
+      "twitter": "https://x.com/solomon_labs",
+      "profileSource": "https://app.notion.com/3601b9df1f24808d861fddc757079c6d",
+      "logo": "/logos/teams/solomon-labs.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "USDv is publicly available with continuous monitoring by Blockaid. The reworked product is described as fully reserved.",
+        "source": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://solomonlabs.org/",
+          "title": "solomonlabs.org"
+        },
+        {
+          "url": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+          "title": "blockaid.io"
+        },
+        {
+          "url": "https://app.notion.com/3601b9df1f24808d861fddc757079c6d",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/solomon_labs",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/solomon_labs/status/2102807134433874418",
+          "title": "x.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "solomon-labs-0",
+          "title": "USDv went public.",
+          "category": "Product",
+          "featured": 97,
+          "summary": "Solomon opened its reworked dollar product on Solana, with Blockaid confirming the launch and monitoring coverage.",
+          "date": "2026-09-23",
+          "publishedDate": "2026-09-23",
+          "dateLabel": null,
+          "source": "https://x.com/solomon_labs/status/2102807134433874418",
+          "evidence": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+          "sourceAccess": "Original X returns 403; launch is corroborated by first-party launch partner."
+        },
+        {
+          "id": "solomon-labs-1",
+          "title": "Blockaid monitoring deployed",
+          "category": "Partnership",
+          "featured": 0,
+          "summary": "Blockaid announced continuous monitoring across USDv issuance, privileged controls and related domains.",
+          "date": "2026-09-24",
+          "publishedDate": "2026-09-24",
+          "dateLabel": null,
+          "source": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "spout",
+      "name": "Spout",
+      "description": "Stock-backed borrowing and lending, currently in testnet beta.",
+      "country": "USA",
+      "website": "https://spout.finance/",
+      "twitter": "https://x.com/spoutfi",
+      "profileSource": "https://app.notion.com/48bd1b4e38404df09a2f54356f508883",
+      "logo": "/logos/teams/spout.png",
+      "status": "beta",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Spout’s beta runs on Solana Devnet. The strategic funding announcement followed in October.",
+        "source": "https://spout.finance/learn/october-monthly-roundup-rwa-defi-tradfi-solana/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://spout.finance/",
+          "title": "spout.finance"
+        },
+        {
+          "url": "https://spout.finance/learn/october-monthly-roundup-rwa-defi-tradfi-solana/",
+          "title": "spout.finance"
+        },
+        {
+          "url": "https://app.notion.com/48bd1b4e38404df09a2f54356f508883",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/spoutfi",
+          "title": "x.com"
+        },
+        {
+          "url": "https://spout.finance/learn/weekly-rwa-roundup-tokenized-finance-moves-into-the-next-phase/",
+          "title": "spout.finance"
+        }
+      ],
+      "wins": [
+        {
+          "id": "spout-0",
+          "title": "Testnet beta available by August.",
+          "category": "Product",
+          "featured": 45,
+          "summary": "Spout’s 29 August update confirmed its stock-backed borrowing beta on testnet. This is not a real-money mainnet launch.",
+          "date": "2026-08-29",
+          "publishedDate": "2026-08-29",
+          "dateLabel": "By 29 Aug 2026",
+          "source": "https://spout.finance/learn/weekly-rwa-roundup-tokenized-finance-moves-into-the-next-phase/",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "stardotfun",
+      "name": "Stardotfun",
+      "description": "Live, onchain startup fundraising through community token sales.",
+      "country": "USA/ Netherlands",
+      "website": "https://star.fun/",
+      "twitter": "https://x.com/stardotfun",
+      "profileSource": "https://app.notion.com/cc58a4915f524a58a1e9b7d727479eda",
+      "logo": "/logos/teams/stardotfun.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Star reported the DualMint PLAY close on 8 October: $284K committed by 134 participants.",
+        "source": "https://x.com/stardotfun/status/2108229784077840830",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://star.fun/",
+          "title": "star.fun"
+        },
+        {
+          "url": "https://x.com/stardotfun/status/2108229784077840830",
+          "title": "x.com"
+        },
+        {
+          "url": "https://app.notion.com/cc58a4915f524a58a1e9b7d727479eda",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/stardotfun",
+          "title": "x.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "titan-exchange",
+      "name": "Titan Exchange",
+      "description": "Solana swap aggregation and professional trading tools.",
+      "country": "Canada",
+      "website": "https://titan.exchange/",
+      "twitter": "https://x.com/Titan_Exchange",
+      "profileSource": "https://app.notion.com/3641b9df1f24802b9dd9e9ca4bac3fbb",
+      "logo": "/logos/teams/titan-exchange.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Titan Pro is live with customizable layouts and conditional trading orders.",
+        "source": "https://titan.exchange/pro",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://titan.exchange/",
+          "title": "titan.exchange"
+        },
+        {
+          "url": "https://titan.exchange/pro",
+          "title": "titan.exchange"
+        },
+        {
+          "url": "https://app.notion.com/3641b9df1f24802b9dd9e9ca4bac3fbb",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/Titan_Exchange",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/Titan_Exchange/status/2095167528049971267",
+          "title": "x.com"
+        },
+        {
+          "url": "https://www.reddit.com/r/solana/comments/1w6ak9z/titan_unveils_pro_platform_with_advanced/",
+          "title": "reddit.com"
+        },
+        {
+          "url": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "title": "solanamobile.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "titan-exchange-0",
+          "title": "Titan Pro introduced.",
+          "category": "Product",
+          "featured": 98,
+          "summary": "Customizable trading layouts with take-profit, stop-loss and trailing stop-loss conditional orders. Announced 2 September.",
+          "date": "2026-09-02",
+          "publishedDate": "2026-09-02",
+          "dateLabel": null,
+          "source": "https://x.com/Titan_Exchange/status/2095167528049971267",
+          "evidence": "https://www.reddit.com/r/solana/comments/1w6ak9z/titan_unveils_pro_platform_with_advanced/",
+          "sourceAccess": "Original X returns 403; exact team announcement URL retained, live official product corroborates features."
+        },
+        {
+          "id": "titan-exchange-1",
+          "title": "Featured in Seeker Summer Round 3",
+          "category": "Partnership",
+          "featured": 0,
+          "summary": "Titan featured in Solana Mobile Round 3 with wallet-connect and swap quests, expanding its mobile distribution.",
+          "date": "2026-08-03",
+          "publishedDate": "2026-08-11",
+          "dateLabel": null,
+          "source": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "totalis",
+      "name": "Totalis",
+      "description": "A prediction-market trading platform, currently supporting Hyperliquid markets.",
+      "country": "Canada",
+      "website": "https://www.totalis.trade/",
+      "twitter": "https://x.com/totalistrading",
+      "profileSource": "https://app.notion.com/3641b9df1f2480e8b311c15224ed9187",
+      "logo": "/logos/teams/totalis.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The current official product supports Hyperliquid HIP-4 markets.",
+        "source": "https://www.totalis.trade/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://www.totalis.trade/",
+          "title": "totalis.trade"
+        },
+        {
+          "url": "https://app.notion.com/3641b9df1f2480e8b311c15224ed9187",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/totalistrading",
+          "title": "x.com"
+        },
+        {
+          "url": "https://x.com/totalistrading/status/2084323199580262791",
+          "title": "x.com"
+        },
+        {
+          "url": "https://www.nitter.gq/totalistrading",
+          "title": "nitter.gq"
+        },
+        {
+          "url": "https://x.com/totalistrading/status/2074631276699472061",
+          "title": "x.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "totalis-0",
+          "title": "Added early cashout and shareable trading cards",
+          "category": "Product",
+          "featured": 0,
+          "summary": "Totalis announced early cashout, shareable parlay cards and profiles, plus new crypto and sports sections.",
+          "date": "2026-08-03",
+          "publishedDate": "2026-08-03",
+          "dateLabel": null,
+          "source": "https://x.com/totalistrading/status/2084323199580262791",
+          "evidence": "https://www.nitter.gq/totalistrading",
+          "sourceAccess": "Original-authored post read through syndicated timeline; exact status URL traced."
+        },
+        {
+          "id": "totalis-1",
+          "title": "League of Legends MSI markets went live",
+          "category": "Product",
+          "featured": 0,
+          "summary": "Totalis opened parlay markets across the 2026 MSI tournament, including winner, winning region, finals MVP and playoff matchups.",
+          "date": "2026-07-07",
+          "publishedDate": "2026-07-07",
+          "dateLabel": null,
+          "source": "https://x.com/totalistrading/status/2074631276699472061",
+          "evidence": "https://www.nitter.gq/totalistrading",
+          "sourceAccess": "Original-authored post read through syndicated timeline; exact status URL traced."
+        }
+      ],
+      "logoDark": false
+    },
+    {
+      "id": "trepa",
+      "name": "Trepa",
+      "description": "A precision prediction game; service discontinued during Q3 2026.",
+      "country": "Germany",
+      "website": "https://blog.trepa.io/",
+      "twitter": "https://x.com/trepa_io",
+      "profileSource": "https://app.notion.com/3ad1b9df1f2480c4a2deee8579c79a61",
+      "logo": "/logos/teams/trepa.png",
+      "status": "closed",
+      "statusNote": "Shutdown announced 10 August; final playable round 12 August; the announced app and withdrawal window ended 30 September 2026.",
+      "statusSource": "https://blog.trepa.io/p/trepa-is-shutting-down",
+      "latest": {
+        "text": "Trepa announced its shutdown on 10 August. Its final playable round ran on 12 August, with the app and withdrawal window scheduled to close on 30 September 2026.",
+        "source": "https://blog.trepa.io/p/trepa-is-shutting-down",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://blog.trepa.io/",
+          "title": "blog.trepa.io"
+        },
+        {
+          "url": "https://blog.trepa.io/p/trepa-is-shutting-down",
+          "title": "blog.trepa.io"
+        },
+        {
+          "url": "https://app.notion.com/3ad1b9df1f2480c4a2deee8579c79a61",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/trepa_io",
+          "title": "x.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "watch-fun",
+      "name": "watch.fun",
+      "description": "Collectible watch drops and distribution on Solana.",
+      "country": "Costa Rica",
+      "website": "https://watch.fun/",
+      "twitter": "https://x.com/watchdotfun",
+      "profileSource": "https://app.notion.com/36c1b9df1f248053b1cecc5ae3cc8f35",
+      "logo": "/logos/teams/watch-fun.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The current terms identify watch.fun as an authorized Collector Crypt distribution partner.",
+        "source": "https://watch.fun/terms-of-service",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://watch.fun/",
+          "title": "watch.fun"
+        },
+        {
+          "url": "https://watch.fun/terms-of-service",
+          "title": "watch.fun"
+        },
+        {
+          "url": "https://app.notion.com/36c1b9df1f248053b1cecc5ae3cc8f35",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/watchdotfun",
+          "title": "x.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "xitadel",
+      "name": "Xitadel",
+      "description": "Onchain bonds and structured debt markets.",
+      "country": "Korea",
+      "website": "https://xitadel.fi/",
+      "twitter": "https://x.com/xitadel_fi",
+      "profileSource": "https://app.notion.com/2e2069dad6844f509409f47f0b1df724",
+      "logo": "/logos/teams/xitadel.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Xitadel also maintains Reley, a source-available local Solana testing sandbox. Its legacy Flash Trade LTT matured in May.",
+        "source": "https://github.com/xitadel-fi/reley",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://xitadel.fi/",
+          "title": "xitadel.fi"
+        },
+        {
+          "url": "https://github.com/xitadel-fi/reley",
+          "title": "github.com"
+        },
+        {
+          "url": "https://app.notion.com/2e2069dad6844f509409f47f0b1df724",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/xitadel_fi",
+          "title": "x.com"
+        }
+      ],
+      "wins": [],
+      "logoDark": false
+    },
+    {
+      "id": "zynta",
+      "name": "Zynta",
+      "description": "Stablecoin payment and settlement infrastructure for global trade.",
+      "country": "UK",
+      "website": "https://zynta.com/",
+      "twitter": "https://x.com/ZyntaFinance",
+      "profileSource": "https://app.notion.com/3791b9df1f248097aca7cde9007d13fd",
+      "logo": "/logos/teams/zynta.png",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "The current site reports $1B+ processed through its ramps and partner infrastructure. This undated figure is cumulative.",
+        "source": "https://zynta.com/",
+        "label": "Latest source"
+      },
+      "reviewedSources": [
+        {
+          "url": "https://zynta.com/",
+          "title": "zynta.com"
+        },
+        {
+          "url": "https://app.notion.com/3791b9df1f248097aca7cde9007d13fd",
+          "title": "app.notion.com"
+        },
+        {
+          "url": "https://x.com/ZyntaFinance",
+          "title": "x.com"
+        },
+        {
+          "url": "https://zynta.com/2026/09/01/zynta-joins-plexos-founding-cohort/",
+          "title": "zynta.com"
+        },
+        {
+          "url": "https://zynta.com/2026/07/21/reliability-requires-options/",
+          "title": "zynta.com"
+        }
+      ],
+      "wins": [
+        {
+          "id": "zynta-0",
+          "title": "Joined Plexo’s founding cohort.",
+          "category": "Partnership",
+          "featured": 55,
+          "summary": "Zynta joined a network of 25 licensed institutions for stablecoin clearing on 1 September.",
+          "date": "2026-09-01",
+          "publishedDate": "2026-09-01",
+          "dateLabel": null,
+          "source": "https://zynta.com/2026/09/01/zynta-joins-plexos-founding-cohort/",
+          "evidence": null,
+          "sourceAccess": null
+        },
+        {
+          "id": "zynta-1",
+          "title": "$320M+ processed to date.",
+          "category": "Traction",
+          "featured": 95,
+          "summary": "Zynta reported this cumulative payment milestone on 21 July. It is not volume generated only during Q3.",
+          "date": "2026-07-21",
+          "publishedDate": "2026-07-21",
+          "dateLabel": null,
+          "source": "https://zynta.com/2026/07/21/reliability-requires-options/",
+          "evidence": null,
+          "sourceAccess": null
+        }
+      ],
+      "logoDark": false
+    }
+  ],
+  "partners": [
+    {
+      "id": "uniblock",
+      "name": "Uniblock",
+      "category": "RPC, Data",
+      "logo": "/logos/partners/uniblock.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "exo-technologies",
+      "name": "Exo Technologies",
+      "category": "Dev Shop",
+      "logo": "/logos/partners/exo-technologies.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "para",
+      "name": "Para",
+      "category": "Dev Infra",
+      "logo": "/logos/partners/para.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "early-edge",
+      "name": "Early Edge",
+      "category": "Growth",
+      "logo": "/logos/partners/early-edge.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "helius",
+      "name": "Helius",
+      "category": "RPC, Data",
+      "logo": "/logos/partners/helius.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": false
+    },
+    {
+      "id": "redotpay",
+      "name": "RedotPay",
+      "category": "Payments",
+      "logo": "/logos/partners/redotpay.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "deel",
+      "name": "Deel",
+      "category": "Payments",
+      "logo": "/logos/partners/deel.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "v12",
+      "name": "v12",
+      "category": "Security",
+      "logo": "/logos/partners/v12.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "klipz",
+      "name": "Klipz",
+      "category": "Growth",
+      "logo": "/logos/partners/klipz.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "humandone",
+      "name": "Humandone",
+      "category": "UX, Devshop",
+      "logo": "/logos/partners/humandone.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "category": "RPC, Data",
+      "logo": "/logos/partners/alchemy.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "reap",
+      "name": "REAP",
+      "category": "Payments",
+      "logo": "/logos/partners/reap.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "adevar-labs",
+      "name": "Adevar Labs",
+      "category": "Security",
+      "logo": "/logos/partners/adevar-labs.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "birdeye-data-services",
+      "name": "Birdeye Data Services",
+      "category": "Data",
+      "logo": "/logos/partners/birdeye-data-services.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "pando-outsourcing",
+      "name": "Pando Outsourcing",
+      "category": "Dev Shop",
+      "logo": "/logos/partners/pando-outsourcing.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": false
+    },
+    {
+      "id": "circulox",
+      "name": "Circulox",
+      "category": "Legal",
+      "logo": "/logos/partners/circulox.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "squads",
+      "name": "Squads",
+      "category": "Dev Infra",
+      "logo": "/logos/partners/squads.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "magicblock",
+      "name": "MagicBlock",
+      "category": "Dev Infra",
+      "logo": "/logos/partners/magicblock.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "blueshift",
+      "name": "Blueshift",
+      "category": "Dev Shop",
+      "logo": "/logos/partners/blueshift.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "little-unusual",
+      "name": "Little Unusual",
+      "category": "Growth",
+      "logo": "/logos/partners/little-unusual.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "the-sense",
+      "name": "The Sense",
+      "category": "Growth",
+      "logo": "/logos/partners/the-sense.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "outlaw",
+      "name": "Outlaw",
+      "category": "Legal",
+      "logo": "/logos/partners/outlaw.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "airfoil",
+      "name": "Airfoil",
+      "category": "UX, Devshop",
+      "logo": "/logos/partners/airfoil.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "triton",
+      "name": "Triton",
+      "category": "RPC, Data",
+      "logo": "/logos/partners/triton.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "zellic",
+      "name": "Zellic",
+      "category": "Security",
+      "logo": "/logos/partners/zellic.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "aws",
+      "name": "AWS",
+      "category": "Cloud",
+      "logo": "/logos/partners/aws.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "category": "Data",
+      "logo": "/logos/partners/jupiter.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "solflare",
+      "name": "Solflare",
+      "category": "Growth",
+      "logo": "/logos/partners/solflare.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "meteora",
+      "name": "Meteora",
+      "category": "DeFI",
+      "logo": "/logos/partners/meteora.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "category": "DeFI",
+      "logo": "/logos/partners/raydium.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "elfa-ai",
+      "name": "Elfa AI",
+      "category": "AI",
+      "logo": "/logos/partners/elfa-ai.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "goatfish",
+      "name": "Goatfish",
+      "category": "Media",
+      "logo": "/logos/partners/goatfish.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "category": "Unspecified",
+      "logo": "/logos/partners/orca.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "vulsight",
+      "name": "Vulsight",
+      "category": "Security",
+      "logo": "/logos/partners/vulsight.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "quicknode",
+      "name": "QuickNode",
+      "category": "Unspecified",
+      "logo": "/logos/partners/quicknode.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "metaplex",
+      "name": "Metaplex",
+      "category": "Unspecified",
+      "logo": "/logos/partners/metaplex.svg",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    },
+    {
+      "id": "primary-labs",
+      "name": "Primary Labs",
+      "category": "Unspecified",
+      "logo": "/logos/partners/primary-labs.png",
+      "source": "https://www.superteamblack.com/",
+      "logoDark": true
+    }
+  ],
+  "program": {
+    "account": "https://x.com/SuperteamBlack",
+    "quarter": "Q3 2026",
+    "start": "2026-07-01",
+    "end": "2026-09-30",
+    "reviewed": "2026-11-25",
+    "coverage": "partial_public_timeline",
+    "limitations": [
+      "Direct X access is restricted. Authored post text was read through public mirrors and partner sources, retaining original status permalinks.",
+      "Timeline coverage is partial. The sixteen documented entries are not an exhaustive quarterly activity count.",
+      "Post timestamps are publication times. Program support availability does not prove completed redemptions, audits or office hours unless stated.",
+      "Summit Singapore/Consumer Day/Frontier Singapore took place October6 and are excluded as completed Q3 events even when promoted in September.",
+      "Official Helius, QuickNode and SuperteamTalent expansion posts found in October are excluded from Q3."
+    ],
+    "events": [
+      {
+        "id": "perks-redemption-1m",
+        "postId": "2103053858910113979",
+        "title": "$1M+ in perks redeemed",
+        "category": "Perks",
+        "claim": "STB reported cumulative perk redemptions above $1M by 24 September.",
+        "metric": {
+          "value": 1000000,
+          "operator": ">",
+          "unit": "USD",
+          "period": "cumulative_as_of_2026-09-24",
+          "isQuarterTotal": false
+        },
+        "entities": [
+          "Superteam Black",
+          "Perk providers"
+        ],
+        "programRole": "Reported actual redemptions; not unused catalog capacity.",
+        "evidence": "https://www.twstalker.com/saigonbutcher",
+        "extraEvidence": [
+          "https://xitter.gq/saigonbutcher"
+        ],
+        "evidenceStatus": "official_post_quoted_in_mirror",
+        "caveat": "No July1 baseline is supplied. This cannot be presented as $1M delivered during Q3 alone. No partner/team-level redemption breakdown accompanies this post.",
+        "date": "2026-09-24",
+        "publishedAt": "2026-09-24T09:28:07.472Z",
+        "source": "https://x.com/SuperteamBlack/status/2103053858910113979",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "orca-liquidity-support",
+        "postId": "2094315468316422409",
+        "title": "Direct Orca liquidity support",
+        "category": "Partner support",
+        "claim": "Black teams gained direct Orca contributor access for Whirlpools, liquidity strategy, integrations and office hours.",
+        "entities": [
+          "Orca",
+          "Superteam Black"
+        ],
+        "programRole": "Opened hands-on technical support to cohort teams.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "Availability announced; no completed session or integration count disclosed.",
+        "date": "2026-08-31",
+        "publishedAt": "2026-08-31T06:44:52.803Z",
+        "source": "https://x.com/SuperteamBlack/status/2094315468316422409",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "vulsight-security-support",
+        "postId": "2095132969413538279",
+        "title": "VulSight security support",
+        "category": "Partner support",
+        "claim": "STB announced cohort access to VulSight reviews, audits and direct security-team support.",
+        "entities": [
+          "VulSight",
+          "Superteam Black"
+        ],
+        "programRole": "Opened security support to cohort teams.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "extraEvidence": [
+          "https://mobile.twstalker.com/VulsightSec"
+        ],
+        "evidenceStatus": "official_timeline_mirror_partner_corrob",
+        "caveat": "Partner says complimentary senior-led reviews and discounted full audits. No completed audit count disclosed.",
+        "date": "2026-09-02",
+        "publishedAt": "2026-09-02T12:53:20.253Z",
+        "source": "https://x.com/SuperteamBlack/status/2095132969413538279",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "elfa-perks",
+        "postId": "2090786317705814127",
+        "title": "Exclusive Elfa perks",
+        "category": "Partner support",
+        "claim": "Elfa's Q3 recap confirms exclusive perks made available to Superteam Black teams.",
+        "entities": [
+          "Elfa AI",
+          "Superteam Black"
+        ],
+        "programRole": "Extended cohort perk access.",
+        "evidence": "https://www.elfa.ai/blog/q3-at-elfa",
+        "evidenceStatus": "partner_primary_source_linking_official_post",
+        "caveat": "Perk availability, not utilization or redemption. Partner recap dated September29; linked STB post timestamp is August21.",
+        "date": "2026-08-21",
+        "publishedAt": "2026-08-21T13:01:17.729Z",
+        "source": "https://x.com/SuperteamBlack/status/2090786317705814127",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "blueshift-education",
+        "postId": "2100148059149865419",
+        "title": "Blueshift developer education",
+        "category": "Partner support",
+        "claim": "STB highlighted its Blueshift partnership around free Solana developer education.",
+        "entities": [
+          "Blueshift",
+          "Superteam Black"
+        ],
+        "programRole": "Partner education resource highlighted to founders.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "No completed courses, unique learners or saved engineering hours disclosed.",
+        "date": "2026-09-16",
+        "publishedAt": "2026-09-16T09:01:30.822Z",
+        "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "neutral-index-feature",
+        "postId": "2093302240077320375",
+        "title": "Neutral Trade founder feature",
+        "category": "Distribution",
+        "claim": "STB amplified Derek's Index feature on Neutral Trade's market-neutral strategies.",
+        "entities": [
+          "Neutral Trade",
+          "The Index",
+          "Derek"
+        ],
+        "programRole": "Published media amplification of a cohort founder.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "The post thanks The Index for production; no evidence that STB alone produced or financed the interview.",
+        "date": "2026-08-28",
+        "publishedAt": "2026-08-28T11:38:40.366Z",
+        "source": "https://x.com/SuperteamBlack/status/2093302240077320375",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "hawkfi-index-feature",
+        "postId": "2093607495864557930",
+        "title": "HawkFi founder feature",
+        "category": "Distribution",
+        "claim": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
+        "entities": [
+          "HawkFi",
+          "The Index",
+          "Brad"
+        ],
+        "programRole": "Published media amplification of a cohort founder.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "$8M+ TVL and $49M cumulative LP fees in the post are snapshots, not Q3-only figures.",
+        "date": "2026-08-29",
+        "publishedAt": "2026-08-29T07:51:39.017Z",
+        "source": "https://x.com/SuperteamBlack/status/2093607495864557930",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "titan-index-feature",
+        "postId": "2094669936220311941",
+        "title": "Titan founder feature",
+        "category": "Distribution",
+        "claim": "STB amplified Tim's Index feature explaining Titan's routing and meta-DEX thesis.",
+        "entities": [
+          "Titan Exchange",
+          "The Index",
+          "Tim"
+        ],
+        "programRole": "Published media amplification of a cohort founder.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "No audience reach, conversion or attribution numbers disclosed.",
+        "date": "2026-09-01",
+        "publishedAt": "2026-09-01T06:13:24.537Z",
+        "source": "https://x.com/SuperteamBlack/status/2094669936220311941",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "birdeye-partner-feature",
+        "postId": "2098772203491955177",
+        "title": "Birdeye partner story",
+        "category": "Distribution",
+        "claim": "STB published a partner story with Birdeye's Kha about building on Solana.",
+        "entities": [
+          "Birdeye",
+          "Kha"
+        ],
+        "programRole": "Published partner media/story.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "Do not turn generic chain metrics in the interview into STB outcomes.",
+        "date": "2026-09-12",
+        "publishedAt": "2026-09-12T13:54:21.271Z",
+        "source": "https://x.com/SuperteamBlack/status/2098772203491955177",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "sendai-founder-story",
+        "postId": "2100971416669786540",
+        "title": "SendAI founder story",
+        "category": "Distribution",
+        "claim": "STB featured Yash's work rebuilding SendAI's thesis around AI-generated financial instruments.",
+        "entities": [
+          "SendAI",
+          "Yash"
+        ],
+        "programRole": "Published cohort founder media/story.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "No dated product release or new operating metric is established by this story alone.",
+        "date": "2026-09-18",
+        "publishedAt": "2026-09-18T15:33:14.552Z",
+        "source": "https://x.com/SuperteamBlack/status/2100971416669786540",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "titan-founder-story",
+        "postId": "2101702825537577333",
+        "title": "Titan founder story",
+        "category": "Distribution",
+        "claim": "STB and Titan's founder teamed up to tell the company's aggregation story.",
+        "entities": [
+          "Titan Exchange",
+          "defipancakes"
+        ],
+        "programRole": "Explicit media collaboration described by STB.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "Collaboration is explicit; cost, production scope and resulting reach are not.",
+        "date": "2026-09-20",
+        "publishedAt": "2026-09-20T15:59:36.015Z",
+        "source": "https://x.com/SuperteamBlack/status/2101702825537577333",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "arbital-joined",
+        "postId": "2092154704021037097",
+        "title": "Arbital joined the cohort",
+        "category": "Cohort",
+        "claim": "STB publicly welcomed Arbital on 25 August.",
+        "entities": [
+          "Arbital"
+        ],
+        "programRole": "Confirmed dated cohort admission announcement.",
+        "evidence": "https://teapawt.org/arbital_xyz",
+        "evidenceStatus": "official_post_quoted_in_team_timeline",
+        "caveat": "Arbital's public product launch was August21, before this welcome. Do not attribute that launch or prior private-beta volume to STB.",
+        "date": "2026-08-25",
+        "publishedAt": "2026-08-25T07:38:46.450Z",
+        "source": "https://x.com/SuperteamBlack/status/2092154704021037097",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "hawkfi-joined",
+        "postId": "2092876542083035245",
+        "title": "HawkFi joined the cohort",
+        "category": "Cohort",
+        "claim": "STB publicly welcomed HawkFi on 27 August.",
+        "entities": [
+          "HawkFi"
+        ],
+        "programRole": "Confirmed dated cohort admission announcement.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "Previously raised $4.2M seed is historical context, not a Q3 funding announcement.",
+        "date": "2026-08-27",
+        "publishedAt": "2026-08-27T07:27:06.055Z",
+        "source": "https://x.com/SuperteamBlack/status/2092876542083035245",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "cesto-joined",
+        "postId": "2098073801246527850",
+        "title": "Cesto joined the cohort",
+        "category": "Cohort",
+        "claim": "STB publicly welcomed Cesto on 10 September.",
+        "entities": [
+          "Cesto"
+        ],
+        "programRole": "Confirmed dated cohort admission announcement.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+        "evidenceStatus": "official_timeline_mirror",
+        "caveat": "MiniPay's15M activations relate to the founders' previous work, not Cesto usage.",
+        "date": "2026-09-10",
+        "publishedAt": "2026-09-10T15:39:09.200Z",
+        "source": "https://x.com/SuperteamBlack/status/2098073801246527850",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "one-arena-joined",
+        "postId": "2099679091201126460",
+        "title": "One Arena joined the cohort",
+        "category": "Cohort",
+        "claim": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
+        "entities": [
+          "One Arena",
+          "Rosentica"
+        ],
+        "programRole": "Confirmed dated cohort admission announcement.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack/2099679091201126460",
+        "evidenceStatus": "official_post_read_through_mirror",
+        "caveat": "Three-month cumulative product metrics as of admission, not incremental STB-attributed growth.",
+        "date": "2026-09-15",
+        "publishedAt": "2026-09-15T01:58:00.150Z",
+        "source": "https://x.com/SuperteamBlack/status/2099679091201126460",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      },
+      {
+        "id": "derpetual-joined",
+        "postId": "2100248622868959659",
+        "title": "Derpetual joined the cohort",
+        "category": "Cohort",
+        "claim": "STB publicly welcomed Derpetual on 16 September.",
+        "entities": [
+          "Derpetual"
+        ],
+        "programRole": "Confirmed dated cohort admission announcement.",
+        "evidence": "https://twiscan.com/en/x/SuperteamBlack/2100248622868959659",
+        "evidenceStatus": "official_post_read_through_mirror",
+        "caveat": "Concurrent team post invites early-access waitlist signups. Avoid implying the trading product was generally live.",
+        "date": "2026-09-16",
+        "publishedAt": "2026-09-16T15:41:07.081Z",
+        "source": "https://x.com/SuperteamBlack/status/2100248622868959659",
+        "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date."
+      }
+    ],
+    "outsideQuarter": [
+      {
+        "title": "Solana Summit Singapore / Frontier Traders",
+        "announced": "2026-09-30",
+        "eventDate": "2026-10-06",
+        "source": "https://x.com/SuperteamBlack/status/2105284502088298614",
+        "reason": "September promotion for an October event; attendance figures are Q4."
+      }
+    ],
+    "unresolved": [
+      {
+        "title": "Trepa cohort welcome",
+        "date": "2026-07-31",
+        "evidence": "https://nitter.cf/_cmger",
+        "reason": "Dated original-authored text found, but exact STB status permalink not yet extracted; excluded from program count."
+      }
+    ]
+  }
+}

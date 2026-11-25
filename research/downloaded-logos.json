@@ -1,0 +1,518 @@
+{
+  "teams": [
+    {
+      "name": "Crypto Fantasy League (CFL)",
+      "localPath": "/logos/teams/crypto-fantasy-league-cfl.png",
+      "sourceUrl": "https://app.notion.com/a6da1ff8b4f04307a52f7df36e6e8a2c",
+      "status": "downloaded",
+      "bytes": 5058
+    },
+    {
+      "name": "Xitadel",
+      "localPath": "/logos/teams/xitadel.png",
+      "sourceUrl": "https://app.notion.com/2e2069dad6844f509409f47f0b1df724",
+      "status": "downloaded",
+      "bytes": 12509
+    },
+    {
+      "name": "Oro",
+      "localPath": "/logos/teams/oro.png",
+      "sourceUrl": "https://app.notion.com/f0901be4ad5248bd8a7596a5dbde284b",
+      "status": "downloaded",
+      "bytes": 15697
+    },
+    {
+      "name": "Arbital",
+      "localPath": "/logos/teams/arbital.png",
+      "sourceUrl": "https://app.notion.com/3f71b9df1f248062a677d8968c70b1ef",
+      "status": "downloaded",
+      "bytes": 15396
+    },
+    {
+      "name": "Lootgo",
+      "localPath": "/logos/teams/lootgo.png",
+      "sourceUrl": "https://app.notion.com/9850acbfa9d148d0a4385e2562f99b33",
+      "status": "downloaded",
+      "bytes": 27897
+    },
+    {
+      "name": "Archer Exchange",
+      "localPath": "/logos/teams/archer-exchange.png",
+      "sourceUrl": "https://app.notion.com/3601b9df1f2480b989c8c02355b71d1c",
+      "status": "downloaded",
+      "bytes": 22699
+    },
+    {
+      "name": "Credible Finance",
+      "localPath": "/logos/teams/credible-finance.png",
+      "sourceUrl": "https://app.notion.com/38e1b9df1f248093965fd638f99adf69",
+      "status": "downloaded",
+      "bytes": 4892
+    },
+    {
+      "name": "Encifher",
+      "localPath": "/logos/teams/encifher.png",
+      "sourceUrl": "https://app.notion.com/61c7ac71c66543edb520602ce79444f2",
+      "status": "downloaded",
+      "bytes": 2103
+    },
+    {
+      "name": "Cesto",
+      "localPath": "/logos/teams/cesto.png",
+      "sourceUrl": "https://app.notion.com/3d71b9df1f2480309a3bf358d592f1b3",
+      "status": "downloaded",
+      "bytes": 5477
+    },
+    {
+      "name": "Decharge",
+      "localPath": "/logos/teams/decharge.png",
+      "sourceUrl": "https://app.notion.com/b395e6c938a54578a2922bb1fc438dbf",
+      "status": "downloaded",
+      "bytes": 84634
+    },
+    {
+      "name": "Dabba",
+      "localPath": "/logos/teams/dabba.png",
+      "sourceUrl": "https://app.notion.com/9a88626982a848c38bc3122fc83bcf8e",
+      "status": "downloaded",
+      "bytes": 5278
+    },
+    {
+      "name": "Decal",
+      "localPath": "/logos/teams/decal.png",
+      "sourceUrl": "https://app.notion.com/3601b9df1f2480798ea0e33846c933c1",
+      "status": "downloaded",
+      "bytes": 5140
+    },
+    {
+      "name": "Flint/ Superis Labs",
+      "localPath": "/logos/teams/flint-superis-labs.png",
+      "sourceUrl": "https://app.notion.com/3761b9df1f2480e8a8dccd8363d3330c",
+      "status": "downloaded",
+      "bytes": 1125
+    },
+    {
+      "name": "HawkFi",
+      "localPath": "/logos/teams/hawkfi.png",
+      "sourceUrl": "https://app.notion.com/39e1b9df1f2480179469cad940513924",
+      "status": "downloaded",
+      "bytes": 2225
+    },
+    {
+      "name": "Derpetual",
+      "localPath": "/logos/teams/derpetual.png",
+      "sourceUrl": "https://app.notion.com/3d91b9df1f24807ea821ddd1ad11b6f1",
+      "status": "downloaded",
+      "bytes": 9445
+    },
+    {
+      "name": "Jurassic",
+      "localPath": "/logos/teams/jurassic.png",
+      "sourceUrl": "https://app.notion.com/3731b9df1f24806fbb9ed30ecb3af1a7",
+      "status": "downloaded",
+      "bytes": 13332
+    },
+    {
+      "name": "Leaps Finance",
+      "localPath": "/logos/teams/leaps-finance.png",
+      "sourceUrl": "https://app.notion.com/3761b9df1f248003a7b4df91991a68ba",
+      "status": "downloaded",
+      "bytes": 24472
+    },
+    {
+      "name": "Lavarage",
+      "localPath": "/logos/teams/lavarage.png",
+      "sourceUrl": "https://app.notion.com/3c18c5cb12284602aac93456efaae814",
+      "status": "downloaded",
+      "bytes": 5171
+    },
+    {
+      "name": "Joyride Exchange",
+      "localPath": "/logos/teams/joyride-exchange.png",
+      "sourceUrl": "https://app.notion.com/38e1b9df1f248033a9abf1888101c65d",
+      "status": "downloaded",
+      "bytes": 6289
+    },
+    {
+      "name": "Kormos",
+      "localPath": "/logos/teams/kormos.png",
+      "sourceUrl": "https://app.notion.com/d9cda915c4e541ec833424ed5453cc97",
+      "status": "downloaded",
+      "bytes": 6900
+    },
+    {
+      "name": "Legion",
+      "localPath": "/logos/teams/legion.png",
+      "sourceUrl": "https://app.notion.com/3ae1b9df1f24806e8c45c213079d716b",
+      "status": "downloaded",
+      "bytes": 4544
+    },
+    {
+      "name": "Melee Markets",
+      "localPath": "/logos/teams/melee-markets.png",
+      "sourceUrl": "https://app.notion.com/18addfea050f40668077e89c98750cb0",
+      "status": "downloaded",
+      "bytes": 9634
+    },
+    {
+      "name": "Omnipair",
+      "localPath": "/logos/teams/omnipair.png",
+      "sourceUrl": "https://app.notion.com/6b0eac6d38854220aed65ef4426bf667",
+      "status": "downloaded",
+      "bytes": 15867
+    },
+    {
+      "name": "One Arena",
+      "localPath": "/logos/teams/one-arena.png",
+      "sourceUrl": "https://app.notion.com/3d71b9df1f24804da0c6fae124fff05c",
+      "status": "downloaded",
+      "bytes": 36378
+    },
+    {
+      "name": "Neutral Trade",
+      "localPath": "/logos/teams/neutral-trade.png",
+      "sourceUrl": "https://app.notion.com/3601b9df1f24807ca9f0dc7eeba24870",
+      "status": "downloaded",
+      "bytes": 69899
+    },
+    {
+      "name": "SendAI",
+      "localPath": "/logos/teams/sendai.png",
+      "sourceUrl": "https://app.notion.com/fd2b30ae78754366a4c82a910c3f5367",
+      "status": "downloaded",
+      "bytes": 31228
+    },
+    {
+      "name": "SagaPad",
+      "localPath": "/logos/teams/sagapad.png",
+      "sourceUrl": "https://app.notion.com/346a6d64d5f34aa2a43f96a8f0012f1d",
+      "status": "downloaded",
+      "bytes": 29293
+    },
+    {
+      "name": "Solomon Labs",
+      "localPath": "/logos/teams/solomon-labs.png",
+      "sourceUrl": "https://app.notion.com/3601b9df1f24808d861fddc757079c6d",
+      "status": "downloaded",
+      "bytes": 16799
+    },
+    {
+      "name": "Spout",
+      "localPath": "/logos/teams/spout.png",
+      "sourceUrl": "https://app.notion.com/48bd1b4e38404df09a2f54356f508883",
+      "status": "downloaded",
+      "bytes": 46105
+    },
+    {
+      "name": "Titan Exchange",
+      "localPath": "/logos/teams/titan-exchange.png",
+      "sourceUrl": "https://app.notion.com/3641b9df1f24802b9dd9e9ca4bac3fbb",
+      "status": "downloaded",
+      "bytes": 23376
+    },
+    {
+      "name": "Stardotfun",
+      "localPath": "/logos/teams/stardotfun.png",
+      "sourceUrl": "https://app.notion.com/cc58a4915f524a58a1e9b7d727479eda",
+      "status": "downloaded",
+      "bytes": 22391
+    },
+    {
+      "name": "Rekt",
+      "localPath": "/logos/teams/rekt.png",
+      "sourceUrl": "https://app.notion.com/8713e5bd89bb4b8da7cc8074ca4b8099",
+      "status": "downloaded",
+      "bytes": 186681
+    },
+    {
+      "name": "Totalis",
+      "localPath": "/logos/teams/totalis.png",
+      "sourceUrl": "https://app.notion.com/3641b9df1f2480e8b311c15224ed9187",
+      "status": "downloaded",
+      "bytes": 14348
+    },
+    {
+      "name": "Trepa",
+      "localPath": "/logos/teams/trepa.png",
+      "sourceUrl": "https://app.notion.com/3ad1b9df1f2480c4a2deee8579c79a61",
+      "status": "downloaded",
+      "bytes": 14096
+    },
+    {
+      "name": "watch.fun",
+      "localPath": "/logos/teams/watch-fun.png",
+      "sourceUrl": "https://app.notion.com/36c1b9df1f248053b1cecc5ae3cc8f35",
+      "status": "downloaded",
+      "bytes": 5587
+    },
+    {
+      "name": "Zynta",
+      "localPath": "/logos/teams/zynta.png",
+      "sourceUrl": "https://app.notion.com/3791b9df1f248097aca7cde9007d13fd",
+      "status": "downloaded",
+      "bytes": 22597
+    }
+  ],
+  "partners": [
+    {
+      "name": "Helius",
+      "localPath": "/logos/partners/helius.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5378
+    },
+    {
+      "name": "Early Edge",
+      "localPath": "/logos/partners/early-edge.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 13850
+    },
+    {
+      "name": "Para",
+      "localPath": "/logos/partners/para.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 15618
+    },
+    {
+      "name": "RedotPay",
+      "localPath": "/logos/partners/redotpay.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5998
+    },
+    {
+      "name": "Deel",
+      "localPath": "/logos/partners/deel.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 25891
+    },
+    {
+      "name": "Uniblock",
+      "localPath": "/logos/partners/uniblock.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 53623
+    },
+    {
+      "name": "v12",
+      "localPath": "/logos/partners/v12.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 12227
+    },
+    {
+      "name": "Humandone",
+      "localPath": "/logos/partners/humandone.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 3717
+    },
+    {
+      "name": "REAP",
+      "localPath": "/logos/partners/reap.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 2717
+    },
+    {
+      "name": "Adevar Labs",
+      "localPath": "/logos/partners/adevar-labs.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 21101
+    },
+    {
+      "name": "Circulox",
+      "localPath": "/logos/partners/circulox.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5582
+    },
+    {
+      "name": "Squads",
+      "localPath": "/logos/partners/squads.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 4746
+    },
+    {
+      "name": "Blueshift",
+      "localPath": "/logos/partners/blueshift.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 15348
+    },
+    {
+      "name": "Alchemy",
+      "localPath": "/logos/partners/alchemy.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 6021
+    },
+    {
+      "name": "Birdeye Data Services",
+      "localPath": "/logos/partners/birdeye-data-services.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5007
+    },
+    {
+      "name": "The Sense",
+      "localPath": "/logos/partners/the-sense.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 7587
+    },
+    {
+      "name": "Klipz",
+      "localPath": "/logos/partners/klipz.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 4767
+    },
+    {
+      "name": "Outlaw",
+      "localPath": "/logos/partners/outlaw.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5009
+    },
+    {
+      "name": "Airfoil",
+      "localPath": "/logos/partners/airfoil.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 6701
+    },
+    {
+      "name": "MagicBlock",
+      "localPath": "/logos/partners/magicblock.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5049
+    },
+    {
+      "name": "Triton",
+      "localPath": "/logos/partners/triton.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 17113
+    },
+    {
+      "name": "Zellic",
+      "localPath": "/logos/partners/zellic.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 9460
+    },
+    {
+      "name": "AWS",
+      "localPath": "/logos/partners/aws.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 3623
+    },
+    {
+      "name": "Jupiter",
+      "localPath": "/logos/partners/jupiter.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5408
+    },
+    {
+      "name": "Solflare",
+      "localPath": "/logos/partners/solflare.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 3831
+    },
+    {
+      "name": "Meteora",
+      "localPath": "/logos/partners/meteora.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 8988
+    },
+    {
+      "name": "Little Unusual",
+      "localPath": "/logos/partners/little-unusual.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 8665
+    },
+    {
+      "name": "Raydium",
+      "localPath": "/logos/partners/raydium.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 4732
+    },
+    {
+      "name": "Goatfish",
+      "localPath": "/logos/partners/goatfish.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 7037
+    },
+    {
+      "name": "Orca",
+      "localPath": "/logos/partners/orca.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 12838
+    },
+    {
+      "name": "QuickNode",
+      "localPath": "/logos/partners/quicknode.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5581
+    },
+    {
+      "name": "Metaplex",
+      "localPath": "/logos/partners/metaplex.svg",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 3144
+    },
+    {
+      "name": "Elfa AI",
+      "localPath": "/logos/partners/elfa-ai.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 5708
+    },
+    {
+      "name": "Vulsight",
+      "localPath": "/logos/partners/vulsight.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 92443
+    },
+    {
+      "name": "Primary Labs",
+      "localPath": "/logos/partners/primary-labs.png",
+      "sourceUrl": "https://www.superteamblack.com/",
+      "status": "downloaded",
+      "bytes": 46921
+    },
+    {
+      "name": "Exo Technologies",
+      "localPath": "/logos/partners/exo-technologies.svg",
+      "sourceUrl": "https://exotechnologies.xyz/brand-kit",
+      "status": "downloaded",
+      "bytes": 6704
+    },
+    {
+      "name": "Pando Outsourcing",
+      "localPath": "/logos/partners/pando-outsourcing.svg",
+      "sourceUrl": "https://www.pandoinfinity.com/",
+      "identity": "Pando Infinity; confirmed by report owner",
+      "status": "downloaded",
+      "bytes": 39253
+    }
+  ]
+}
