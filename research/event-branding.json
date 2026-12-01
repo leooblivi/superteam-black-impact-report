@@ -1,0 +1,50 @@
+{
+  "reviewed":"2026-11-25",
+  "status":"official_event_identity_art_and_date_verified",
+  "recommendedEvent":{
+    "name":"Superteam Black in London",
+    "lumaUrl":"https://luma.com/zpm2ei66",
+    "organizer":"Superteam Black",
+    "hosts":["Sunny @ Solana STB","Anh Tran","shek.dev"],
+    "city":"London, United Kingdom",
+    "date":"2026-11-14",
+    "time":"18:00–21:00 Europe/London",
+    "dateEvidenceStatus":"Primary visual confirmed by root: official Luma cover clearly reads NOVEMBER14 6:00PM. The Luma2026 event context establishes year2026. Three public event listings corroborate14November.",
+    "dateSources":["https://hashtagweb3.com/superteam","https://momentsapp.no/event/26f983da-1f11-4a8f-9877-5a52148bdf68","https://www.usepulse.club/conference/solana-breakpoint-2026"],
+    "venuePublicPrimary":"Register to See Address",
+    "venueSecondary":"The Broadcaster White City, 89 Wood Ln, London W12 7FX, UK (UsePulse listing; not exposed by primary Luma page)",
+    "relationshipToBreakpoint":"Official Luma explicitly describes a Superteam Black gathering as the ecosystem gathers in London for Breakpoint 2026. This establishes a Breakpoint-week side event, not photography from the main conference venue.",
+    "officialSourceEvidence":"Official Luma title is Superteam Black in London; presented by Superteam Black and hosted by Sunny, Anh and shek. Page says 150 Went, a platform counter rather than independently counted physical attendance.",
+    "eventArtUrl":"https://images.lumacdn.com/uploads/01/bea38c99-9c37-4f38-bc6a-3468bf65578c.jpg",
+    "eventArtTransformedUrl":"https://images.lumacdn.com/cdn-cgi/image/format%3Dauto%2Cfit%3Dcover%2Cdpr%3D2%2Cbackground%3Dwhite%2Cquality%3D75%2Cwidth%3D400%2Cheight%3D400/uploads/01/bea38c99-9c37-4f38-bc6a-3468bf65578c.jpg",
+    "eventArtSource":"Official Luma cover image link1, alt text Cover Image for Superteam Black in London",
+    "organizerAvatarUrl":"https://images.lumacdn.com/calendars/qe/25b9ebcd-e28c-497c-b748-003c52b19111.png",
+    "organizerAvatarSource":"Official Luma avatar link2, alt text Avatar for Superteam Black",
+    "artVisualInspectionStatus":"Root successfully downloaded and visually inspected the official cover; it reads NOVEMBER14 6:00PM. Event date confirmed from primary event artwork.",
+    "localArtPath":"/events/superteam-black-london.jpg",
+    "localArtFilesystemPath":"C:/Users/PC/OneDrive/Documents/ChatGPT/Superteam Black report/q3-2026-current-account/public/events/superteam-black-london.jpg",
+    "safeCaption":"Superteam Black in London · 14 November 2026 · Breakpoint week",
+    "publicationCaption":"Photos published 15 November 2026 by Superteam Black",
+    "photoSource":"https://x.com/SuperteamBlack/status/2121939747761271224",
+    "photoPublishedDate":"2026-11-15",
+    "photoPostEvidence":"Official STB caption thanks cohort teams, mentors and partners for the Superteam Black Gathering, describes kicking off Breakpoint week in London and says See you at Breakpoint 2026.",
+    "photos":[
+      {"imageUrl":"https://pbs.twimg.com/media/HXKk7cwWYAAeK0-.jpg?name=large&format=webp","existingLocalPath":"/media/photos/london-gathering-1.webp"},
+      {"imageUrl":"https://pbs.twimg.com/media/HXKk7cwWsAA2Epg.jpg?name=large&format=webp","existingLocalPath":"/media/photos/london-gathering-2.webp"},
+      {"imageUrl":"https://pbs.twimg.com/media/HXKk7cxWIAAzNFm.jpg?name=large&format=webp","existingLocalPath":"/media/photos/london-gathering-3.webp"},
+      {"imageUrl":"https://pbs.twimg.com/media/HXKk7cxXcAAVnrQ.jpg?name=large&format=webp","existingLocalPath":"/media/photos/london-gathering-4.webp"}
+    ]
+  },
+  "differentEvent":{
+    "name":"Solana Breakpoint 2026",
+    "lumaUrl":"https://luma.com/breakpoint2026",
+    "officialWebsite":"https://solana.com/breakpoint",
+    "dateStart":"2026-11-15",
+    "dateEnd":"2026-11-17",
+    "venue":"Olympia, Hammersmith Rd, London W14 8UX, UK",
+    "organizer":"Solana Foundation",
+    "evidence":"Official Luma text explicitly states November15–17 atOlympiaLondon.",
+    "differentiation":"Do not relabel the four STB gathering photos as main-conference Olympia photos or swap in the conference logo as if it were this side event's artwork. The official STB gathering Luma artwork is the most direct match."
+  },
+  "accessNotes":["Public Luma page and image link targets read successfully with web tool.","Direct X403; STB original post evidence already preserved in stb-jul-nov.json and local mirrorHTML.","ChildPowerShell rawLuma fetch failedDNS andescalatedreadwasinterrupted. Rootsubsequentlydownloadedofficialcover andvisuallyconfirmed14November6PM; localArtPath nowconfirmed."]
+}

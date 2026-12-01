@@ -1,0 +1,162 @@
+{
+  "directoryUrl": "https://ionized-aquarius-9d9.notion.site/stbindexpodcast?v=3db1b9df1f2480f196d0000cd4f9a2b0",
+  "playlistUrl": "https://www.youtube.com/watch?v=i-VuCneWrNQ&list=PLXL0EFnneOGE",
+  "episodes": [
+    {
+      "teamId": "titan-exchange",
+      "videoId": "i-VuCneWrNQ",
+      "date": "2026-08-31",
+      "duration": "34:12",
+      "guest": "Tim Lee",
+      "title": "Solana’s meta-DEX wars",
+      "topic": "DART routing · zero-fee swaps",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=i-VuCneWrNQ",
+      "poster": "/podcasts/i-VuCneWrNQ.jpg"
+    },
+    {
+      "teamId": "watch-fun",
+      "videoId": "_gtKrFj0yS0",
+      "date": "2026-10-20",
+      "duration": "59:37",
+      "guest": "watch.fun",
+      "title": "The next evolution of e-commerce",
+      "topic": "Gamified shopping · collectibles",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=_gtKrFj0yS0",
+      "poster": "/podcasts/_gtKrFj0yS0.jpg"
+    },
+    {
+      "teamId": "spout",
+      "videoId": "O12LjKwQuqI",
+      "date": "2026-10-14",
+      "duration": "35:47",
+      "guest": "Marc Ryan",
+      "title": "What’s behind a tokenized stock?",
+      "topic": "Tokenized equities · trust",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=O12LjKwQuqI",
+      "poster": "/podcasts/O12LjKwQuqI.jpg"
+    },
+    {
+      "teamId": "leaps-finance",
+      "videoId": "m29qWsYhSi4",
+      "date": "2026-09-24",
+      "duration": "45:10",
+      "guest": "Richard King",
+      "title": "Making Solana options accessible",
+      "topic": "Covered calls · upfront yield",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=m29qWsYhSi4",
+      "poster": "/podcasts/m29qWsYhSi4.jpg"
+    },
+    {
+      "teamId": "joyride-exchange",
+      "videoId": "NdNQf-o9KJU",
+      "date": "2026-09-21",
+      "duration": "37:57",
+      "guest": "Micah Alcorn",
+      "title": "The options market missing from crypto",
+      "topic": "Options · onchain markets",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=NdNQf-o9KJU",
+      "poster": "/podcasts/NdNQf-o9KJU.jpg"
+    },
+    {
+      "teamId": "hawkfi",
+      "videoId": "49SjUpx3SaA",
+      "date": "2026-08-28",
+      "duration": "29:39",
+      "guest": "Brad “Bradydonut”",
+      "title": "Agentic liquidity providing",
+      "topic": "AI agents · liquidity strategies",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=49SjUpx3SaA",
+      "poster": "/podcasts/49SjUpx3SaA.jpg"
+    },
+    {
+      "teamId": "neutral-trade",
+      "videoId": "IugjbpQNv04",
+      "date": "2026-08-27",
+      "duration": "42:57",
+      "guest": "Derek Lee",
+      "title": "Quant strategies for everyday wallets",
+      "topic": "Market-neutral strategies · vaults",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=IugjbpQNv04",
+      "poster": "/podcasts/IugjbpQNv04.jpg"
+    },
+    {
+      "teamId": "one-arena",
+      "videoId": "JMhoyWeOxMQ",
+      "date": "2026-08-12",
+      "duration": "42:48",
+      "guest": "Natsuki Freya · Rosentica",
+      "title": "Building a trading-card universe",
+      "topic": "One Arena · games · collectibles",
+      "inPeriod": true,
+      "url": "https://www.youtube.com/watch?v=JMhoyWeOxMQ",
+      "poster": "/podcasts/JMhoyWeOxMQ.jpg"
+    },
+    {
+      "teamId": "cesto",
+      "videoId": "QnxB-S6fT0A",
+      "date": "2026-06-16",
+      "duration": "39:46",
+      "guest": "Jason Rodrigues",
+      "title": "The trade is the new tweet",
+      "topic": "Thematic baskets · social investing",
+      "inPeriod": false,
+      "url": "https://www.youtube.com/watch?v=QnxB-S6fT0A",
+      "poster": "/podcasts/QnxB-S6fT0A.jpg"
+    },
+    {
+      "teamId": "archer-exchange",
+      "videoId": "BjRQYMC445M",
+      "date": "2026-06-09",
+      "duration": "33:32",
+      "guest": "Dhrumil",
+      "title": "Solana’s next-generation order book",
+      "topic": "Fully onchain markets",
+      "inPeriod": false,
+      "url": "https://www.youtube.com/watch?v=BjRQYMC445M",
+      "poster": "/podcasts/BjRQYMC445M.jpg"
+    },
+    {
+      "teamId": "sendai",
+      "videoId": "tZScKCTZ2w4",
+      "date": "2026-02-27",
+      "duration": "39:20",
+      "guest": "Yash Agarwal",
+      "title": "The future of autonomous finance",
+      "topic": "AI agents · Solana",
+      "inPeriod": false,
+      "url": "https://www.youtube.com/watch?v=tZScKCTZ2w4",
+      "poster": "/podcasts/tZScKCTZ2w4.jpg"
+    },
+    {
+      "teamId": "oro",
+      "videoId": "Mvhc7TYqq4k",
+      "date": "2026-02-24",
+      "duration": "41:57",
+      "guest": "Usman Saleem",
+      "title": "Solana’s digital gold revolution",
+      "topic": "Gold · yield · DeFi",
+      "inPeriod": false,
+      "url": "https://www.youtube.com/watch?v=Mvhc7TYqq4k",
+      "poster": "/podcasts/Mvhc7TYqq4k.jpg"
+    },
+    {
+      "teamId": "legion",
+      "videoId": "Q5RhrbFvhz4",
+      "date": "2026-02-17",
+      "duration": "30:01",
+      "guest": "Fabrizio Giabardo",
+      "title": "Fair launches and merit-based access",
+      "topic": "Token fundraising · allocation",
+      "inPeriod": false,
+      "url": "https://www.youtube.com/watch?v=Q5RhrbFvhz4",
+      "poster": "/podcasts/Q5RhrbFvhz4.jpg"
+    }
+  ]
+}

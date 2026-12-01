@@ -1,0 +1,31 @@
+{
+  "status": "Generated, visually inspected and saved as composition/logo treatment preview. Not integrated into live report.",
+  "method": "Built-in Imagegen editing/compositing",
+  "prompt": "Use case: architectural composition edit + precise logo compositing. Input image 1 is the previous miniature neighborhood, use its miniature materials/colors ONLY, substantially RECOMPOSE its overly symmetric layout. Input image 2 is the original portrait miniature city reference: preserve its organic street atmosphere, charming detailed shops and varied building orientation. Images 3–12 are ACTUAL supplied project logos, in this exact order: Credible, Dabba, ARCHER, TITAN, FLINT, HawkFi, omnipair, oro, cesto, Decal. Composite these actual shapes/wordmarks onto ten distinct buildings, one project per building. Crop away excessive margins and treat the black background as a matte or sign substrate, not a sticker outline. Preserve exact spelling, glyph shapes and logo proportions. Blend them into real building materials as raised white storefront lettering, subtle painted facade logos or roof-edge business signage. Match perspective, daylight, contact shadows and material reflections; they should look physically installed in this miniature neighborhood, not floating HTML labels or pasted rectangular overlays. Make the ten branded buildings prominent enough to read. A few dark charcoal awning/fascia surfaces are fine, but avoid repetitive identical billboard rectangles. City composition: horizontal 16:9, high three-quarter miniature photograph, around 30–35 varied buildings. ASYMMETRIC organic street scene, NOT a masterplan diagram, NOT four identical blocks, NO central circular park, NO bilateral symmetry or uniform orientation. One main street gently bends from lower left toward upper right, with two irregular narrower side streets at well-resolved T junctions; continuous realistic sidewalks and geometrically correct markings. Small irregular urban blocks of unequal sizes, staggered setbacks, different roof heights, clustered buildings, tiny courtyard glimpses and one off-center pocket park. Buildings orient to their own streets: corner shops wrapping corners, some long side facades visible, some backs/roof terraces, others facing a side street. Authentic inhabited neighborhood with people walking, bicycles, varied trees, colorful cars and one orange tram on a continuous coherent stretch. Road lanes remain consistent width around bends, no spaghetti lanes or impossible junctions. Preserve tactile white/warm-grey model buildings, lime and deep green trees, bright but tasteful orange/yellow/blue accents, warm daylight. Intricate high-quality architectural model photography with clear depth and natural pleasing asymmetrical composition, sharp architectural focus, slight blur only at distant edges. Avoid artificial order and copy-paste buildings. No extra text, fake logos or watermarks. Use only the ten provided brands. Do not use all the signs facing the camera as an excuse to rotate every building identically. Full-frame neighborhood with enough breathing room and no important branded building cropped. Highest practical native resolution.",
+  "references": [
+    "public/artwork/cohort-neighborhood-v6b.png",
+    "research/miniature-city-reference.png",
+    "research/notion-logo-contactsheet.jpg",
+    "public/logos/teams/credible-finance.png",
+    "public/logos/teams/dabba.png"
+  ],
+  "trialProjects": [
+    "Credible",
+    "Dabba",
+    "Archer",
+    "Titan",
+    "Flint",
+    "HawkFi",
+    "Omnipair",
+    "Oro",
+    "Cesto",
+    "Decal"
+  ],
+  "plannedAsset": "/artwork/cohort-neighborhood-v6c-logos.png",
+  "asset": "/artwork/cohort-neighborhood-v6c-logos.png",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "inspection": "Asymmetric curved main street with varied smaller buildings, off-center pocket park, ten readable project signs. Brands physically blended into facades by Imagegen. This raster compositing is a visual trial; do not claim pixel-exact original logo fidelity, especially Titan emblem. 31-team interactive mapping not implemented for this preview."
+}

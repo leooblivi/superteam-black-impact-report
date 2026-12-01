@@ -1,0 +1,3254 @@
+{
+  "account": "https://x.com/SuperteamBlack",
+  "start": "2026-07-01",
+  "end": "2026-11-25",
+  "period": "July 1–November 25, 2026",
+  "reviewed": "2026-11-25",
+  "coverage": "accessible_mirror_pagination_traversed_not_guaranteed_complete",
+  "status": "complete_accessible_public_research",
+  "events": [
+    {
+      "id": "perks-redemption-1m",
+      "postId": "2103053858910113979",
+      "title": "$1M+ in perks redeemed",
+      "category": "Perks",
+      "claim": "STB reported cumulative perk redemptions above $1M by 24 September.",
+      "metric": {
+        "value": 1000000,
+        "operator": ">",
+        "unit": "USD",
+        "period": "cumulative_as_of_2026-09-24",
+        "isQuarterTotal": false
+      },
+      "entities": [
+        "Superteam Black",
+        "Perk providers"
+      ],
+      "programRole": "Reported actual redemptions; not unused catalog capacity.",
+      "evidence": "https://www.twstalker.com/saigonbutcher",
+      "extraEvidence": [
+        "https://xitter.gq/saigonbutcher"
+      ],
+      "evidenceStatus": "official_post_quoted_in_mirror",
+      "caveat": "No July1 baseline is supplied. This cannot be presented as $1M delivered during Q3 alone. No partner/team-level redemption breakdown accompanies this post.",
+      "date": "2026-09-24",
+      "publishedAt": "2026-09-24T09:28:07.472Z",
+      "source": "https://x.com/SuperteamBlack/status/2103053858910113979",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "cumulative_snapshot",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "orca-liquidity-support",
+      "postId": "2094315468316422409",
+      "title": "Direct Orca liquidity support",
+      "category": "Partner support",
+      "claim": "Black teams gained direct Orca contributor access for Whirlpools, liquidity strategy, integrations and office hours.",
+      "entities": [
+        "Orca",
+        "Superteam Black"
+      ],
+      "programRole": "Opened hands-on technical support to cohort teams.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Availability announced; no completed session or integration count disclosed.",
+      "date": "2026-08-31",
+      "publishedAt": "2026-08-31T06:44:52.803Z",
+      "source": "https://x.com/SuperteamBlack/status/2094315468316422409",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "vulsight-security-support",
+      "postId": "2095132969413538279",
+      "title": "VulSight security support",
+      "category": "Partner support",
+      "claim": "STB announced cohort access to VulSight reviews, audits and direct security-team support.",
+      "entities": [
+        "VulSight",
+        "Superteam Black"
+      ],
+      "programRole": "Opened security support to cohort teams.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "extraEvidence": [
+        "https://mobile.twstalker.com/VulsightSec"
+      ],
+      "evidenceStatus": "official_timeline_mirror_partner_corrob",
+      "caveat": "Partner says complimentary senior-led reviews and discounted full audits. No completed audit count disclosed.",
+      "date": "2026-09-02",
+      "publishedAt": "2026-09-02T12:53:20.253Z",
+      "source": "https://x.com/SuperteamBlack/status/2095132969413538279",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "elfa-perks",
+      "postId": "2090786317705814127",
+      "title": "Exclusive Elfa perks",
+      "category": "Partner support",
+      "claim": "Elfa's Q3 recap confirms exclusive perks made available to Superteam Black teams.",
+      "entities": [
+        "Elfa AI",
+        "Superteam Black"
+      ],
+      "programRole": "Extended cohort perk access.",
+      "evidence": "https://www.elfa.ai/blog/q3-at-elfa",
+      "evidenceStatus": "partner_primary_source_linking_official_post",
+      "caveat": "Perk availability, not utilization or redemption. Partner recap dated September29; linked STB post timestamp is August21.",
+      "date": "2026-08-21",
+      "publishedAt": "2026-08-21T13:01:17.729Z",
+      "source": "https://x.com/SuperteamBlack/status/2090786317705814127",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "blueshift-education",
+      "postId": "2100148059149865419",
+      "title": "Blueshift developer education",
+      "category": "Partner support",
+      "claim": "STB highlighted its Blueshift partnership around free Solana developer education.",
+      "entities": [
+        "Blueshift",
+        "Superteam Black"
+      ],
+      "programRole": "Partner education resource highlighted to founders.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "No completed courses, unique learners or saved engineering hours disclosed.",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T09:01:30.822Z",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "neutral-index-feature",
+      "postId": "2093302240077320375",
+      "title": "Neutral Trade founder feature",
+      "category": "Distribution",
+      "claim": "STB amplified Derek's Index feature on Neutral Trade's market-neutral strategies.",
+      "entities": [
+        "Neutral Trade",
+        "The Index",
+        "Derek"
+      ],
+      "programRole": "Published media amplification of a cohort founder.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "The post thanks The Index for production; no evidence that STB alone produced or financed the interview.",
+      "date": "2026-08-28",
+      "publishedAt": "2026-08-28T11:38:40.366Z",
+      "source": "https://x.com/SuperteamBlack/status/2093302240077320375",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "hawkfi-index-feature",
+      "postId": "2093607495864557930",
+      "title": "HawkFi founder feature",
+      "category": "Distribution",
+      "claim": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
+      "entities": [
+        "HawkFi",
+        "The Index",
+        "Brad"
+      ],
+      "programRole": "Published media amplification of a cohort founder.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "$8M+ TVL and $49M cumulative LP fees in the post are snapshots, not Q3-only figures.",
+      "date": "2026-08-29",
+      "publishedAt": "2026-08-29T07:51:39.017Z",
+      "source": "https://x.com/SuperteamBlack/status/2093607495864557930",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "titan-index-feature",
+      "postId": "2094669936220311941",
+      "title": "Titan founder feature",
+      "category": "Distribution",
+      "claim": "STB amplified Tim's Index feature explaining Titan's routing and meta-DEX thesis.",
+      "entities": [
+        "Titan Exchange",
+        "The Index",
+        "Tim"
+      ],
+      "programRole": "Published media amplification of a cohort founder.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "No audience reach, conversion or attribution numbers disclosed.",
+      "date": "2026-09-01",
+      "publishedAt": "2026-09-01T06:13:24.537Z",
+      "source": "https://x.com/SuperteamBlack/status/2094669936220311941",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "birdeye-partner-feature",
+      "postId": "2098772203491955177",
+      "title": "Birdeye partner story",
+      "category": "Distribution",
+      "claim": "STB published a partner story with Birdeye's Kha about building on Solana.",
+      "entities": [
+        "Birdeye",
+        "Kha"
+      ],
+      "programRole": "Published partner media/story.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Do not turn generic chain metrics in the interview into STB outcomes.",
+      "date": "2026-09-12",
+      "publishedAt": "2026-09-12T13:54:21.271Z",
+      "source": "https://x.com/SuperteamBlack/status/2098772203491955177",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "sendai-founder-story",
+      "postId": "2100971416669786540",
+      "title": "SendAI founder story",
+      "category": "Distribution",
+      "claim": "STB featured Yash's work rebuilding SendAI's thesis around AI-generated financial instruments.",
+      "entities": [
+        "SendAI",
+        "Yash"
+      ],
+      "programRole": "Published cohort founder media/story.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "No dated product release or new operating metric is established by this story alone.",
+      "date": "2026-09-18",
+      "publishedAt": "2026-09-18T15:33:14.552Z",
+      "source": "https://x.com/SuperteamBlack/status/2100971416669786540",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "titan-founder-story",
+      "postId": "2101702825537577333",
+      "title": "Titan founder story",
+      "category": "Distribution",
+      "claim": "STB and Titan's founder teamed up to tell the company's aggregation story.",
+      "entities": [
+        "Titan Exchange",
+        "defipancakes"
+      ],
+      "programRole": "Explicit media collaboration described by STB.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Collaboration is explicit; cost, production scope and resulting reach are not.",
+      "date": "2026-09-20",
+      "publishedAt": "2026-09-20T15:59:36.015Z",
+      "source": "https://x.com/SuperteamBlack/status/2101702825537577333",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "arbital-joined",
+      "postId": "2092154704021037097",
+      "title": "Arbital joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Arbital on 25 August.",
+      "entities": [
+        "Arbital"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://teapawt.org/arbital_xyz",
+      "evidenceStatus": "official_post_quoted_in_team_timeline",
+      "caveat": "Arbital's public product launch was August21, before this welcome. Do not attribute that launch or prior private-beta volume to STB.",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T07:38:46.450Z",
+      "source": "https://x.com/SuperteamBlack/status/2092154704021037097",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "hawkfi-joined",
+      "postId": "2092876542083035245",
+      "title": "HawkFi joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed HawkFi on 27 August.",
+      "entities": [
+        "HawkFi"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "Previously raised $4.2M seed is historical context, not a Q3 funding announcement.",
+      "date": "2026-08-27",
+      "publishedAt": "2026-08-27T07:27:06.055Z",
+      "source": "https://x.com/SuperteamBlack/status/2092876542083035245",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "cesto-joined",
+      "postId": "2098073801246527850",
+      "title": "Cesto joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Cesto on 10 September.",
+      "entities": [
+        "Cesto"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack",
+      "evidenceStatus": "official_timeline_mirror",
+      "caveat": "MiniPay's15M activations relate to the founders' previous work, not Cesto usage.",
+      "date": "2026-09-10",
+      "publishedAt": "2026-09-10T15:39:09.200Z",
+      "source": "https://x.com/SuperteamBlack/status/2098073801246527850",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "one-arena-joined",
+      "postId": "2099679091201126460",
+      "title": "One Arena joined the cohort",
+      "category": "Cohort",
+      "claim": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
+      "entities": [
+        "One Arena",
+        "Rosentica"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack/2099679091201126460",
+      "evidenceStatus": "official_post_read_through_mirror",
+      "caveat": "Three-month cumulative product metrics as of admission, not incremental STB-attributed growth.",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T01:58:00.150Z",
+      "source": "https://x.com/SuperteamBlack/status/2099679091201126460",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "derpetual-joined",
+      "postId": "2100248622868959659",
+      "title": "Derpetual joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Derpetual on 16 September.",
+      "entities": [
+        "Derpetual"
+      ],
+      "programRole": "Confirmed dated cohort admission announcement.",
+      "evidence": "https://twiscan.com/en/x/SuperteamBlack/2100248622868959659",
+      "evidenceStatus": "official_post_read_through_mirror",
+      "caveat": "Concurrent team post invites early-access waitlist signups. Avoid implying the trading product was generally live.",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T15:41:07.081Z",
+      "source": "https://x.com/SuperteamBlack/status/2100248622868959659",
+      "timestampValidation": "X status snowflake timestamp decoded; agrees with readable mirror date.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "id": "quicknode-year-infra",
+      "postId": "2112486089135194548",
+      "title": "QuickNode infrastructure access",
+      "category": "Partner support",
+      "claim": "QuickNode partnership announced a year of infrastructure support for Black founders.",
+      "entities": [
+        "QuickNode"
+      ],
+      "caveat": "Availability announced, not measured redemption or cost saved.",
+      "source": "https://x.com/SuperteamBlack/status/2112486089135194548",
+      "date": "2026-10-20",
+      "publishedAt": "2026-10-20T10:08:26.400000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "talent-recruitment",
+      "postId": "2114673878198865987",
+      "title": "Superteam Talent recruitment access",
+      "category": "Partner support",
+      "claim": "Founders gained exclusive recruitment rates and access to ecosystem talent.",
+      "entities": [
+        "Superteam Talent"
+      ],
+      "caveat": "No hires or placements count was disclosed.",
+      "source": "https://x.com/SuperteamBlack/status/2114673878198865987",
+      "date": "2026-10-26",
+      "publishedAt": "2026-10-26T11:01:55.960000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "cd-security-web2",
+      "postId": "2123553428916097522",
+      "title": "CD Security adds Web2 penetration testing",
+      "category": "Partner support",
+      "claim": "STB extended CD Security support to discounted Web2 penetration testing by senior researchers.",
+      "entities": [
+        "CD Security"
+      ],
+      "caveat": "The announcement expands an existing partnership; no completed tests count disclosed.",
+      "source": "https://x.com/SuperteamBlack/status/2123553428916097522",
+      "date": "2026-11-19",
+      "publishedAt": "2026-11-19T23:06:05.825000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "altitude-founder-film",
+      "postId": "2110403974012731734",
+      "title": "Altitude founder film",
+      "category": "Distribution",
+      "claim": "A founder video featured Deni and onchain business banking from Squads and Altitude.",
+      "entities": [
+        "Altitude",
+        "Squads",
+        "Deni Ersht"
+      ],
+      "caveat": "Published partner story, not a measured new customer or funding outcome.",
+      "source": "https://x.com/SuperteamBlack/status/2110403974012731734",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T16:14:51.471000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "london-gathering",
+      "postId": "2121939747761271224",
+      "title": "Superteam Black Gathering in London",
+      "category": "Events",
+      "claim": "STB shared photographs of cohort teams, mentors and partners gathering ahead of Breakpoint.",
+      "entities": [
+        "Superteam Black",
+        "Cohort teams",
+        "Mentors",
+        "Perk providers"
+      ],
+      "caveat": "Published November15; the post describes a completed evening but does not state its exact event date or attendance.",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-15T12:13:54.257000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "london-recap-film",
+      "postId": "2124098979147427880",
+      "title": "London gathering recap film",
+      "category": "Distribution",
+      "claim": "STB published its London recap thanking cohort teams, mentors and partners.",
+      "entities": [
+        "Superteam Black",
+        "Cohort teams",
+        "Mentors",
+        "Perk providers"
+      ],
+      "caveat": "Publication date November21; footage relates to the earlier London gathering. Do not count as a second separate event.",
+      "source": "https://x.com/SuperteamBlack/status/2124098979147427880",
+      "date": "2026-11-21",
+      "publishedAt": "2026-11-21T11:13:55.136000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "lifi-solana-intents",
+      "postId": "2112821212024025554",
+      "title": "LI.FI Intents on Solana",
+      "category": "Partner milestone",
+      "claim": "STB highlighted perk partner LI.FI launching Intents on Solana.",
+      "entities": [
+        "LI.FI"
+      ],
+      "caveat": "Partner product launch highlighted by STB; not proof of a new STB perk or attributable customer outcome.",
+      "source": "https://x.com/SuperteamBlack/status/2112821212024025554",
+      "date": "2026-10-21",
+      "publishedAt": "2026-10-21T08:20:05.923000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "summit-cohost-announcement",
+      "postId": "2097515845220192566",
+      "title": "Solana Summit Singapore co-hosting",
+      "category": "Events",
+      "claim": "STB announced co-hosting Solana Summit Singapore with Superteam Singapore and Australia.",
+      "entities": [
+        "Superteam Singapore",
+        "Superteam Australia",
+        "Solana Summit"
+      ],
+      "caveat": "Announcement September9; event October6. Registration and attendance are separate metrics.",
+      "source": "https://x.com/SuperteamBlack/status/2097515845220192566",
+      "date": "2026-09-09",
+      "publishedAt": "2026-09-09T02:42:02.117000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "summit-founder-invite-film",
+      "postId": "2102225959420322153",
+      "title": "Summit founder invitation film",
+      "category": "Distribution",
+      "claim": "STB published a founder-facing film inviting builders to its October6 Summit booth.",
+      "entities": [
+        "Superteam Black",
+        "Solana Summit"
+      ],
+      "caveat": "Promotional media, not a completed support session count.",
+      "source": "https://x.com/SuperteamBlack/status/2102225959420322153",
+      "date": "2026-09-22",
+      "publishedAt": "2026-09-22T02:38:20.852000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "star-founder-film",
+      "postId": "2103371592734847399",
+      "title": "STAR founder film",
+      "category": "Distribution",
+      "claim": "STB featured STAR’s live founder-pitch and fundraising format.",
+      "entities": [
+        "Stardotfun"
+      ],
+      "caveat": "Story describes product format, not a new amount raised or STB-attributed fundraising.",
+      "source": "https://x.com/SuperteamBlack/status/2103371592734847399",
+      "date": "2026-09-25",
+      "publishedAt": "2026-09-25T06:30:41.119000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "token2049-startup-stage",
+      "postId": "2107686289697030375",
+      "title": "TOKEN2049 Startup Stage",
+      "category": "Events",
+      "claim": "STB shared an on-site invitation from the TOKEN2049 Startup Stage.",
+      "entities": [
+        "TOKEN2049",
+        "Superteam Black"
+      ],
+      "caveat": "Publication October7; no STB team demo or attendance count in this post.",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "date": "2026-10-07",
+      "publishedAt": "2026-10-07T04:15:45.038000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "neutral-founder-film",
+      "postId": "2113140728117514727",
+      "title": "Neutral Trade founder film",
+      "category": "Distribution",
+      "claim": "A founder film featured Derek and Neutral Trade’s approach to risk-managed onchain investing.",
+      "entities": [
+        "Neutral Trade",
+        "Derek"
+      ],
+      "caveat": "This is a dated media output, not a new TVL or revenue disclosure.",
+      "source": "https://x.com/SuperteamBlack/status/2113140728117514727",
+      "date": "2026-10-22",
+      "publishedAt": "2026-10-22T05:29:44.496000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "para-onboarding-perks",
+      "postId": "2072289339372113972",
+      "title": "Para onboarding support",
+      "category": "Partner support",
+      "claim": "Para access, a migration package and direct team support became available to Black founders.",
+      "entities": [
+        "Para"
+      ],
+      "caveat": "The announcement says months of free access without an exact duration; no redemptions count.",
+      "source": "https://x.com/SuperteamBlack/status/2072289339372113972",
+      "date": "2026-07-01",
+      "publishedAt": "2026-07-01T12:00:54.437000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "exo-engineering-support",
+      "postId": "2074363528782446953",
+      "title": "Exo engineering and founder support",
+      "category": "Partner support",
+      "claim": "Black teams gained access to Exo founders, GTM mentorship and partner engineering rates.",
+      "entities": [
+        "Exo Technologies"
+      ],
+      "caveat": "Support availability and pricing, not completed work or realized savings.",
+      "source": "https://x.com/SuperteamBlack/status/2074363528782446953",
+      "date": "2026-07-07",
+      "publishedAt": "2026-07-07T05:22:59.729000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "solflare-wallet-support",
+      "postId": "2074858374186033267",
+      "title": "Solflare wallet support",
+      "category": "Partner support",
+      "claim": "Solflare opened team access, mentorship, office hours and integration support for qualifying Black teams.",
+      "entities": [
+        "Solflare"
+      ],
+      "caveat": "Eligibility applies; future collaboration opportunities are not completed integrations.",
+      "source": "https://x.com/SuperteamBlack/status/2074858374186033267",
+      "date": "2026-07-08",
+      "publishedAt": "2026-07-08T14:09:20.067000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "uniblock-credits-mentorship",
+      "postId": "2076677820848488491",
+      "title": "Uniblock infrastructure and mentorship",
+      "category": "Partner support",
+      "claim": "Black founders gained six months of Uniblock Business Plan access, an opportunity to apply for up to $10K startup credits and founder mentorship.",
+      "entities": [
+        "Uniblock",
+        "Kevin Callahan"
+      ],
+      "caveat": "Application opportunity is not a guaranteed $10K award to every team.",
+      "source": "https://x.com/SuperteamBlack/status/2076677820848488491",
+      "date": "2026-07-13",
+      "publishedAt": "2026-07-13T14:39:09.955000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "credible-joined",
+      "postId": "2077047041327595859",
+      "title": "Credible joined the cohort",
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Credible, citing over $640M processed in its preceding seven months.",
+      "entities": [
+        "Credible Finance"
+      ],
+      "caveat": "Trailing seven-month volume predates admission and is not July–November-only or STB-attributed volume.",
+      "source": "https://x.com/SuperteamBlack/status/2077047041327595859",
+      "date": "2026-07-14",
+      "publishedAt": "2026-07-14T15:06:18.977000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "flint-joined",
+      "postId": "2081750991771496896",
+      "title": "Flint joined the cohort",
+      "category": "Cohort",
+      "claim": "STB welcomed the Flint team after the launch of its prop AMM.",
+      "entities": [
+        "Flint/ Superis Labs"
+      ],
+      "caveat": "Product launch preceded admission; do not credit STB for the prior launch.",
+      "source": "https://x.com/SuperteamBlack/status/2081750991771496896",
+      "date": "2026-07-27",
+      "publishedAt": "2026-07-27T14:38:08.158000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "trepa-joined",
+      "postId": "2083203955551842617",
+      "title": "Trepa joined the cohort",
+      "category": "Cohort",
+      "claim": "STB welcomed Trepa after its V3 launch on desktop and Solana Mobile.",
+      "entities": [
+        "Trepa"
+      ],
+      "caveat": "Historical admission only. Trepa later publicly announced closure in August; this is not a current active-product claim.",
+      "source": "https://x.com/SuperteamBlack/status/2083203955551842617",
+      "date": "2026-07-31",
+      "publishedAt": "2026-07-31T14:51:41.718000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "legion-joined",
+      "postId": "2084299081321709648",
+      "title": "Legion joined the cohort",
+      "category": "Cohort",
+      "claim": "STB welcomed Legion and its merit-based compliant token fundraising platform.",
+      "entities": [
+        "Legion"
+      ],
+      "caveat": "Previous sales and investors are background context, not a new period-specific fundraise.",
+      "source": "https://x.com/SuperteamBlack/status/2084299081321709648",
+      "date": "2026-08-03",
+      "publishedAt": "2026-08-03T15:23:20.048000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "melee-founder-film",
+      "postId": "2091052400115437810",
+      "title": "Melee Markets founder film",
+      "category": "Distribution",
+      "claim": "STB published a founder film about Melee’s permissionless prediction-market format.",
+      "entities": [
+        "Melee Markets"
+      ],
+      "caveat": "Published distribution output; no new traction figure established.",
+      "source": "https://x.com/SuperteamBlack/status/2091052400115437810",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T06:38:36.719000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "solana-misfits-series",
+      "postId": "2091051336871838141",
+      "title": "Solana Misfits video series",
+      "category": "Distribution",
+      "claim": "STB introduced a founder interview series covering conviction, fundraising and building on Solana.",
+      "entities": [
+        "Superteam Black",
+        "Cohort founders"
+      ],
+      "caveat": "Series announcement; not an additional distinct team win or episode total.",
+      "source": "https://x.com/SuperteamBlack/status/2091051336871838141",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T06:34:23.222000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "spout-founder-film",
+      "postId": "2092279580031881308",
+      "title": "Spout Finance founder film",
+      "category": "Distribution",
+      "claim": "STB featured Spout’s tokenized-stock borrowing product in a founder film.",
+      "entities": [
+        "Spout"
+      ],
+      "caveat": "A product story, not proof of total credit issued or interest savings.",
+      "source": "https://x.com/SuperteamBlack/status/2092279580031881308",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T15:54:59.211000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "spout-beta-amplification",
+      "postId": "2092111329352126800",
+      "title": "Spout Finance beta amplified",
+      "category": "Team milestone",
+      "claim": "STB highlighted Spout’s beta launch and borrowing against tokenized equity.",
+      "entities": [
+        "Spout"
+      ],
+      "caveat": "Team product milestone amplified by STB; exact first availability and support causality need team-source verification.",
+      "source": "https://x.com/SuperteamBlack/status/2092111329352126800",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T04:46:25.123000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "archer-jupiter-amplification",
+      "postId": "2092620480905884030",
+      "title": "Archer on Jupiter amplified",
+      "category": "Team milestone",
+      "claim": "STB highlighted Archer’s orderbook pricing and Jupiter availability.",
+      "entities": [
+        "Archer Exchange",
+        "Jupiter"
+      ],
+      "caveat": "Best-price claim is a point-in-time promotional comparison, not independently verified sustained execution advantage.",
+      "source": "https://x.com/SuperteamBlack/status/2092620480905884030",
+      "date": "2026-08-26",
+      "publishedAt": "2026-08-26T14:29:36.313000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "consumer-day-announcement",
+      "postId": "2104834758673129724",
+      "title": "Consumer Day at Solana Summit",
+      "category": "Events",
+      "claim": "STB promoted Consumer Day at the October6 Solana Summit in Singapore.",
+      "entities": [
+        "Solana Consumer Day",
+        "Solana Summit"
+      ],
+      "caveat": "September29 promotion for an October6 event; no final demo or team count in this announcement.",
+      "source": "https://x.com/SuperteamBlack/status/2104834758673129724",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:24:47.063000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "frontier-traders-announcement",
+      "postId": "2102550260417511790",
+      "title": "Frontier Traders at Solana Summit",
+      "category": "Events",
+      "claim": "STB promoted a nine-trader Singapore tournament with a $5K pool and a path to the London final.",
+      "entities": [
+        "Frontier Traders",
+        "Solana Summit"
+      ],
+      "caveat": "Announced prize pool and planned participants are not confirmed payouts or attendee counts.",
+      "source": "https://x.com/SuperteamBlack/status/2102550260417511790",
+      "date": "2026-09-23",
+      "publishedAt": "2026-09-23T00:07:00.235000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "frontier-london-route",
+      "postId": "2105284502088298614",
+      "title": "Singapore to London Frontier promotion",
+      "category": "Events",
+      "claim": "STB promoted Frontier’s eight-week trading competition, eight finalists and London final.",
+      "entities": [
+        "Frontier Traders",
+        "Solana Summit"
+      ],
+      "caveat": "The $1M+ rewards figure describes the broader competition, not STB funding or a Singapore-only pool.",
+      "source": "https://x.com/SuperteamBlack/status/2105284502088298614",
+      "date": "2026-09-30",
+      "publishedAt": "2026-09-30T13:11:54.249000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "evidenceStatus": "official_post_read_through_public_mirror"
+    },
+    {
+      "id": "helius-infrastructure-perks",
+      "postId": "2110402471264932240",
+      "source": "https://x.com/SuperteamBlack/status/2110402471264932240",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T16:08:53.188000Z",
+      "title": "Helius developer infrastructure perks",
+      "category": "Partner support",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedAuthor": "superteam",
+      "quotedSource": "https://x.com/superteam/status/2110396793305649389",
+      "claim": "STB amplified Superteam’s Helius developer-infrastructure perk announcement; regional chapters confirmed Startup Launchpad access and direct Mert support for Black teams.",
+      "entities": [
+        "Helius",
+        "Superteam",
+        "Superteam Black",
+        "Mert"
+      ],
+      "periodType": "dated_availability_announcement",
+      "isPeriodTotal": false,
+      "evidence": "https://www.nitter.gq/superteamblack",
+      "extraEvidence": [
+        "https://teapaw.org/darrenrogan?cursor=DAAHCgABHVtzKke__-8LAAIAAAATMjExMzA2OTU4ODcyNDU2MDA1MwgAAwAAAAIAAA",
+        "https://nitter.rdrama.net/sou_foka"
+      ],
+      "evidenceStatus": "official_quote_post_and_regional_official_chapter_corroboration",
+      "caveat": "Quoted global Superteam announcement, not an STB-authored new perk count. Regional copies disagree on three versus four free business-plan months; do not print a month count without confirming terms."
+    }
+  ],
+  "videos": [
+    {
+      "id": "london-recap-film-video-0",
+      "postId": "2124098979147427880",
+      "source": "https://x.com/SuperteamBlack/status/2124098979147427880",
+      "title": "London gathering recap film",
+      "date": "2026-11-21",
+      "publishedAt": "2026-11-21T11:13:55.136000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2124098625756418048/img/Kbxi1UIg7kXOYAXy.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2124098625756418048/vid/avc1/1920x1080/U2LPseAM0Qjp71_G.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2124098979147427880",
+      "evidenceFile": "stb-nitter.html",
+      "caveat": "Publication date November21; footage relates to the earlier London gathering. Do not count as a second separate event."
+    },
+    {
+      "id": "neutral-founder-film-video-0",
+      "postId": "2113140728117514727",
+      "source": "https://x.com/SuperteamBlack/status/2113140728117514727",
+      "title": "Neutral Trade founder film",
+      "date": "2026-10-22",
+      "publishedAt": "2026-10-22T05:29:44.496000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2113140377129803777/img/U5wNXbyMippNSGDY.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2113140377129803777/vid/avc1/3840x2160/prbNqBVmBgyiNdUk.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2113140728117514727",
+      "evidenceFile": "stb-oct22.html",
+      "caveat": "This is a dated media output, not a new TVL or revenue disclosure."
+    },
+    {
+      "id": "altitude-founder-film-video-0",
+      "postId": "2110403974012731734",
+      "source": "https://x.com/SuperteamBlack/status/2110403974012731734",
+      "title": "Altitude founder film",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T16:14:51.471000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2110403670995255296/img/tGiKFTptTs1Y5Zh_.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2110403670995255296/vid/avc1/1920x1080/uEaRPlDxZAXCgmyd.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2110403974012731734",
+      "evidenceFile": "stb-nitter.html",
+      "caveat": "Published partner story, not a measured new customer or funding outcome."
+    },
+    {
+      "id": "star-founder-film-video-0",
+      "postId": "2103371592734847399",
+      "source": "https://x.com/SuperteamBlack/status/2103371592734847399",
+      "title": "STAR founder film",
+      "date": "2026-09-25",
+      "publishedAt": "2026-09-25T06:30:41.119000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2103371288496746497/img/JTvTGpboSeDek96d.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2103371288496746497/vid/avc1/1920x1080/kAFkEr6ZUWi0LXF1.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2103371592734847399",
+      "evidenceFile": "stb-nitter-older.html",
+      "caveat": "Story describes product format, not a new amount raised or STB-attributed fundraising."
+    },
+    {
+      "id": "perks-redemption-1m-video-0",
+      "postId": "2103053858910113979",
+      "source": "https://x.com/SuperteamBlack/status/2103053858910113979",
+      "title": "$1M+ in perks redeemed",
+      "date": "2026-09-24",
+      "publishedAt": "2026-09-24T09:28:07.472000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2103036126365945856/img/WeMsFvuRIwoHQ2w6.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2103036126365945856/vid/avc1/2560x1440/d6onfvyJve7dZZIE.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2103053858910113979",
+      "evidenceFile": "stb-nitter-older.html",
+      "caveat": "No July1 baseline is supplied. This cannot be presented as $1M delivered during Q3 alone. No partner/team-level redemption breakdown accompanies this post."
+    },
+    {
+      "id": "titan-founder-story-video-0",
+      "postId": "2101702825537577333",
+      "source": "https://x.com/SuperteamBlack/status/2101702825537577333",
+      "title": "Titan founder story",
+      "date": "2026-09-20",
+      "publishedAt": "2026-09-20T15:59:36.015000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2101701987041738752/img/e9qLaQxUZE0nlIj2.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2101701987041738752/vid/avc1/1920x1080/8h_PYS5eeNTutQUE.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2101702825537577333",
+      "evidenceFile": "stb-nitter-older.html",
+      "caveat": "Collaboration is explicit; cost, production scope and resulting reach are not."
+    },
+    {
+      "id": "sendai-founder-story-video-0",
+      "postId": "2100971416669786540",
+      "source": "https://x.com/SuperteamBlack/status/2100971416669786540",
+      "title": "SendAI founder story",
+      "date": "2026-09-18",
+      "publishedAt": "2026-09-18T15:33:14.552000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2100970989693906944/img/oRIbJj5PezF4kDX1.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2100970989693906944/vid/avc1/3840x2160/Tpk1R-AHithWuJ0T.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2100971416669786540",
+      "evidenceFile": "stb-nitter-older.html",
+      "caveat": "No dated product release or new operating metric is established by this story alone."
+    },
+    {
+      "id": "birdeye-partner-feature-video-0",
+      "postId": "2098772203491955177",
+      "source": "https://x.com/SuperteamBlack/status/2098772203491955177",
+      "title": "Birdeye partner story",
+      "date": "2026-09-12",
+      "publishedAt": "2026-09-12T13:54:21.271000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2098771702058737664/img/AxWbmAlxw0pI5wfC.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2098771702058737664/vid/avc1/3840x2160/uTHYE6Dwc6vg305K.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2098772203491955177",
+      "evidenceFile": "stb-nitter-page3.html",
+      "caveat": "Do not turn generic chain metrics in the interview into STB outcomes."
+    },
+    {
+      "id": "blueshift-education-video-0",
+      "postId": "2100148059149865419",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+      "title": "Blueshift developer education",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T09:01:30.822000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2100147657125892096/img/S8YQQfiLQaSkOQCz.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2100147657125892096/vid/avc1/3840x2160/Xx0pIi7wyjfDbM8m.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2100148059149865419",
+      "evidenceFile": "stb-nitter-page3.html",
+      "caveat": "No completed courses, unique learners or saved engineering hours disclosed."
+    },
+    {
+      "id": "spout-founder-film-video-0",
+      "postId": "2092279580031881308",
+      "source": "https://x.com/SuperteamBlack/status/2092279580031881308",
+      "title": "Spout Finance founder film",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T15:54:59.211000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2092279288246755328/img/nppvXMCyq1YuCW8w.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2092279288246755328/vid/avc1/3840x2160/zqJ6QDq7W3Rd_Tft.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2092279580031881308",
+      "evidenceFile": "stb-nitter-page3.html",
+      "caveat": "A product story, not proof of total credit issued or interest savings."
+    },
+    {
+      "id": "melee-founder-film-video-0",
+      "postId": "2091052400115437810",
+      "source": "https://x.com/SuperteamBlack/status/2091052400115437810",
+      "title": "Melee Markets founder film",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T06:38:36.719000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2091052355324346368/img/oMNFz58Y_obST1iR.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2091052355324346368/vid/avc1/848x528/oJRcfmdPnxlNXgtH.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2091052400115437810",
+      "evidenceFile": "stb-nitter-page4.html",
+      "caveat": "Published distribution output; no new traction figure established."
+    },
+    {
+      "id": "solana-misfits-series-video-0",
+      "postId": "2091051336871838141",
+      "source": "https://x.com/SuperteamBlack/status/2091051336871838141",
+      "title": "Solana Misfits video series",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T06:34:23.222000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2091051242302947328/img/7_wddioue0nWQ-lK.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2091051242302947328/vid/avc1/3840x2160/ZI0psPr7fIlmX0G7.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2091051336871838141",
+      "evidenceFile": "stb-nitter-page4.html",
+      "caveat": "Series announcement; not an additional distinct team win or episode total."
+    },
+    {
+      "id": "summit-founder-invite-film-video-0",
+      "postId": "2102225959420322153",
+      "source": "https://x.com/SuperteamBlack/status/2102225959420322153",
+      "title": "Summit founder invitation film",
+      "date": "2026-09-22",
+      "publishedAt": "2026-09-22T02:38:20.852000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "mediaRelationship": "attached_to_original_stb_post",
+      "posterUrl": "https://pbs.twimg.com/amplify_video_thumb/2102225138389483520/img/nSv2VOwzXMULFKMQ.jpg?name=small&format=webp",
+      "playbackUrl": "https://video.twimg.com/amplify_video/2102225138389483520/vid/avc1/1440x2560/T2rGabuId9zc__Om.mp4?tag=29",
+      "format": "mp4",
+      "embedUrl": "https://platform.twitter.com/embed/Tweet.html?id=2102225959420322153",
+      "evidenceFile": "stb-nitter-older.html",
+      "caveat": "Promotional media, not a completed support session count."
+    }
+  ],
+  "photos": [
+    {
+      "id": "london-gathering-1",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "postId": "2121939747761271224",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-15T12:13:54.257000Z",
+      "imageUrl": "https://pbs.twimg.com/media/HXKk7cwWYAAeK0-.jpg?name=large&format=webp",
+      "caption": "Cohort teams, mentors and partners at the Superteam Black Gathering in London. Published 15 November 2026.",
+      "eventDate": null,
+      "eventDateNote": "Exact evening date is not stated in the caption.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "kind": "actual_event_photo"
+    },
+    {
+      "id": "london-gathering-2",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "postId": "2121939747761271224",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-15T12:13:54.257000Z",
+      "imageUrl": "https://pbs.twimg.com/media/HXKk7cwWsAA2Epg.jpg?name=large&format=webp",
+      "caption": "Cohort teams, mentors and partners at the Superteam Black Gathering in London. Published 15 November 2026.",
+      "eventDate": null,
+      "eventDateNote": "Exact evening date is not stated in the caption.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "kind": "actual_event_photo"
+    },
+    {
+      "id": "london-gathering-3",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "postId": "2121939747761271224",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-15T12:13:54.257000Z",
+      "imageUrl": "https://pbs.twimg.com/media/HXKk7cxWIAAzNFm.jpg?name=large&format=webp",
+      "caption": "Cohort teams, mentors and partners at the Superteam Black Gathering in London. Published 15 November 2026.",
+      "eventDate": null,
+      "eventDateNote": "Exact evening date is not stated in the caption.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "kind": "actual_event_photo"
+    },
+    {
+      "id": "london-gathering-4",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "postId": "2121939747761271224",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-15T12:13:54.257000Z",
+      "imageUrl": "https://pbs.twimg.com/media/HXKk7cxXcAAVnrQ.jpg?name=large&format=webp",
+      "caption": "Cohort teams, mentors and partners at the Superteam Black Gathering in London. Published 15 November 2026.",
+      "eventDate": null,
+      "eventDateNote": "Exact evening date is not stated in the caption.",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "kind": "actual_event_photo"
+    }
+  ],
+  "reposts": [
+    {
+      "postId": "2123947487732092945",
+      "author": "toly",
+      "source": "https://x.com/toly/status/2123947487732092945",
+      "publishedAt": "2026-11-21T01:11:56.768000Z",
+      "date": "2026-11-21",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/perpsonsolana/status/2123936680931652019"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "👑👑👑",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2124067674993164730",
+      "author": "crediblefin",
+      "source": "https://x.com/crediblefin/status/2124067674993164730",
+      "publishedAt": "2026-11-21T09:09:31.644000Z",
+      "date": "2026-11-21",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2124065169856991232/img/8lKsDmOAOM-2LT5c.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2124065169856991232/vid/avc1/1920x1080/kzAdgCjIxFy0s-3T.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "Global remittances, Credible’s @MetaDAOProject raise and more. @Arp_it1 joined @0xLinnyx0 for @superteam Spotlight at @Solana Breakpoint to talk about what we’re building at Credible and the bigger picture for global payments ecosystem.\n\nCatch the highlights in this video!👇",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2123888635615555762",
+      "author": "toly",
+      "source": "https://x.com/toly/status/2123888635615555762",
+      "publishedAt": "2026-11-20T21:18:05.330000Z",
+      "date": "2026-11-20",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/toly/status/1989364664065724824"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "Banger",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2123433190513586311",
+      "author": "solana",
+      "source": "https://x.com/solana/status/2123433190513586311",
+      "publishedAt": "2026-11-19T15:08:18.756000Z",
+      "date": "2026-11-19",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/leaps_finance/status/2123416004260720900"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "claim": ". @leaps_finance brings options to Solana\n\nFully onchain settlement for covered calls powered by @kamino , @PythNetwork , @Titan_Exchange and @JupiterExchange",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2123416004260720900",
+      "author": "leaps_finance",
+      "source": "https://x.com/leaps_finance/status/2123416004260720900",
+      "publishedAt": "2026-11-19T14:00:01.234000Z",
+      "date": "2026-11-19",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2123407633474519040/img/AQgd85Sjx3OhCS-w.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2123407633474519040/vid/avc1/1920x1080/gjnOeBhhHnIv0RGp.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "Introducing Leaps Finance\n\nA platform where you get paid yield upfront for selling options on Solana",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2123430266282856890",
+      "author": "SaigonButcher",
+      "source": "https://x.com/SaigonButcher/status/2123430266282856890",
+      "publishedAt": "2026-11-19T14:56:41.565000Z",
+      "date": "2026-11-19",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/leaps_finance/status/2123416004260720900"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "Congrats to Leaps Finance for going live. Earn $/ yield upfront selling covered calls. \n\nThese guys are part of Wintermute & Delphi program as well as members of @SuperteamBlack Harvest volatility. 🐐",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2123014873118593373",
+      "author": "sunnyteehee",
+      "source": "https://x.com/sunnyteehee/status/2123014873118593373",
+      "publishedAt": "2026-11-18T11:26:04.117000Z",
+      "date": "2026-11-18",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HXZ2xhoXsAI17MT.jpg?name=small&format=webp"
+      ],
+      "quoteSources": [
+        "/Magicred_1/status/2123010229378097493"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "thanks to this guy, we now have @SuperteamBlack cases to keep these amazing Solana badges safe.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2122398559362482347",
+      "author": "superteam",
+      "source": "https://x.com/superteam/status/2122398559362482347",
+      "publishedAt": "2026-11-16T18:37:03.467000Z",
+      "date": "2026-11-16",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/SuperteamBlack/status/2121939747761271224"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "incredible to see the strength of the @SuperteamBlack cohort in their first year!! \n\nonward & upward to this program in 2027 to make solana the most founder obsessed ecosystem out there",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2122392772896506335",
+      "author": "SaigonButcher",
+      "source": "https://x.com/SaigonButcher/status/2122392772896506335",
+      "publishedAt": "2026-11-16T18:14:03.866000Z",
+      "date": "2026-11-16",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HXRA-N6WAAAi8aY.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HXRA-KsW0AAcnO8.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HXRA-KoXwAAUpjP.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HXRA-KpXoAA3mpG.jpg?name=small&format=webp"
+      ],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "Day 1 of Breakpoint was an absolute banger. \n\nSolana is now on mainnet as 1.0. \n\nGot to meet IRL & work with a bunch of teams from the @SuperteamBlack cohort. Spent time with other accelerator programs as well as old friends. \n\nPumped about 2027!",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2121232361597943814",
+      "author": "CDSecurity_io",
+      "source": "https://x.com/CDSecurity_io/status/2121232361597943814",
+      "publishedAt": "2026-11-13T13:23:00.253000Z",
+      "date": "2026-11-13",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HXAhOqDWoAA5UAx.jpg?name=small&format=webp"
+      ],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "CD Security 🤝 @SuperteamBlack Proud to partner with the team backing Solana’s next generation of builders.\n\nOur senior security researchers will help their startups launch securely.\n\nGreat projects deserve serious security.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2117272043456524421",
+      "author": "flint_trade_",
+      "source": "https://x.com/flint_trade_/status/2117272043456524421",
+      "publishedAt": "2026-11-02T15:06:06.829000Z",
+      "date": "2026-11-02",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2117265426602229762/img/-ErLgqq1XSyr9KMb.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2117265426602229762/vid/avc1/3840x2160/aRzFkmRap5Zyok_K.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter.html",
+      "claim": "Over $750B in spot DEX volume on @solana in 2026.\n\nCompeting for that flow shouldn't mean spending months building your own specialized market-making infrastructure.\n\nBring your pricing model to Flint and get started in a day.\n\nAs @thedavidgorski puts it: Let quants be quants.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2108485183045521427",
+      "author": "SuperteamAU",
+      "source": "https://x.com/SuperteamAU/status/2108485183045521427",
+      "publishedAt": "2026-10-09T09:10:16.055000Z",
+      "date": "2026-10-09",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HULYGPta8AAXSN7.jpg?name=small&format=webp"
+      ],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "claim": "HONOURED TO HAVE CO-HOSTED SOLANA SUMMIT SINGAPORE 🇸🇬🇦🇺\n\nAlongside @SuperteamSG and @SuperteamBlack , across the Summit and Frontier Traders:\n\n☑️ 7,200+ registrations\n☑️ 2,048 through the doors\n☑️ From 93 countries\n☑️ 1,230 came to network\n☑️ 440 came to meet investors\n☑️ 356 came looking to invest\n☑️ 204 came looking to hire\n☑️ 91 came looking for their next role\n\nThat’s APAC when builders, capital and talent end up in one room.\n\nThank you t",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2107471049248153764",
+      "author": "SaigonButcher",
+      "source": "https://x.com/SaigonButcher/status/2107471049248153764",
+      "publishedAt": "2026-10-06T14:00:27.716000Z",
+      "date": "2026-10-06",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/SuperteamAU/status/2107311455880261638"
+      ],
+      "evidenceFile": "stb-nitter-older.html",
+      "claim": "Solana Summit APAC #3 in the books. What a day.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2107298895881515150",
+      "author": "SuperteamAU",
+      "source": "https://x.com/SuperteamAU/status/2107298895881515150",
+      "publishedAt": "2026-10-06T02:36:23.155000Z",
+      "date": "2026-10-06",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2107298690465415168/img/NY4yiYGSXsbqVjLu.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2107298690465415168/vid/avc1/3840x2160/0V5oGBgYX3_tN6FI.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "claim": "DOORS ARE OPEN 🇸🇬\n\nSolana Summit Singapore is officially live, and we're proud to co-host it with @SuperteamSG and @SuperteamBlack .\n\n7,000+ registered. 113 countries. One room.\n\nOur own @k_superteam kicked things off at 10am local!",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2103129277726413234",
+      "author": "SaigonButcher",
+      "source": "https://x.com/SaigonButcher/status/2103129277726413234",
+      "publishedAt": "2026-09-24T14:27:48.719000Z",
+      "date": "2026-09-24",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/SuperteamBlack/status/2103053858910113979"
+      ],
+      "evidenceFile": "stb-nitter-older.html",
+      "claim": "Big thanks to all of our partners & perk providers. In this market, every dollar matters because early teams do not die from a lack of ideas, rather runway gets eaten by operations before the product has a chance",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2100881862927536507",
+      "author": "SolanaSummitOrg",
+      "source": "https://x.com/SolanaSummitOrg/status/2100881862927536507",
+      "publishedAt": "2026-09-18T09:37:23.276000Z",
+      "date": "2026-09-18",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HSfUvX0aYAAeHdi.jpg?name=small&format=webp"
+      ],
+      "quoteSources": [
+        "/SuperteamAU/status/2100879625094316264"
+      ],
+      "evidenceFile": "stb-nitter-page3.html",
+      "claim": "Coming to Solana Summit Singapore? 🇸🇬\n\nYou can now make it official with your own personalised attendee card.\n\nCreate yours, share it and let everyone know you’ll be joining us on 6 October 👇",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2094735953998782767",
+      "author": "ZyntaFinance",
+      "source": "https://x.com/ZyntaFinance/status/2094735953998782767",
+      "publishedAt": "2026-09-01T10:35:44.402000Z",
+      "date": "2026-09-01",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HRH_Ho1WMAAq5r1.png?name=small&format=webp"
+      ],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "claim": "Zynta joins Plexo’s founding cohort to expand institutional stablecoin settlement across Africa.\n\nThrough Plexo, we gain access to pre-qualified licensed counterparties, helping us accelerate compliant expansion across markets like Nigeria, Ghana and Morocco.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2091871506988953658",
+      "author": "flint_trade_",
+      "source": "https://x.com/flint_trade_/status/2091871506988953658",
+      "publishedAt": "2026-08-24T12:53:27.016000Z",
+      "date": "2026-08-24",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "New Bounty: 750 USDC for the best post explaining why market makers should use Flint instead of building their own prop AMM.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2090481556783865976",
+      "author": "colosseum",
+      "source": "https://x.com/colosseum/status/2090481556783865976",
+      "publishedAt": "2026-08-20T16:50:17.063000Z",
+      "date": "2026-08-20",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HQLfmDIaUAAwBh7.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HQLfnB-bgAID_Js.png?name=small&format=webp"
+      ],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "1/ The agenda and presenting order for Colosseum's Accelerator Demo Day next week.\n\nCohort V was our largest and highest-velocity batch yet. To get an invite to the IRL event, apply below. luma.com/w3oq2dhh",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2084676218071220545",
+      "author": "omnipair",
+      "source": "https://x.com/omnipair/status/2084676218071220545",
+      "publishedAt": "2026-08-04T16:21:56.456000Z",
+      "date": "2026-08-04",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2084624816137478144/img/TXaX2_Qmkt11eTRU.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2084624816137478144/vid/avc1/1920x1080/bOHx6_NnXFGw-r8Z.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "Omnipair has crossed $5M in trading volume.\n\nThank you to every one of our LPs, borrowers, traders, community members and ecosystem partners who made this possible.\n\nThe mission continues: AMM-native margin for every asset on @solana .",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2083145753875337251",
+      "author": "watchdotfun",
+      "source": "https://x.com/watchdotfun/status/2083145753875337251",
+      "publishedAt": "2026-07-31T11:00:25.357000Z",
+      "date": "2026-07-31",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2083145685508202496/img/vSjm6NovXwM2OYJ7.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2083145685508202496/vid/avc1/1280x720/mhkVTH41PNiEsHqD.mp4?tag=14"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "The legendary curator behind the Rolex \"Bruce Wayne\" GMT-Master II is none other than @SuperteamBlack Lead - @SaigonButcher .\n\nGrab your tickets before his drop goes live 👇🏼",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2082813473499512833",
+      "author": "Josh_E_Wa",
+      "source": "https://x.com/Josh_E_Wa/status/2082813473499512833",
+      "publishedAt": "2026-07-30T13:00:03.542000Z",
+      "date": "2026-07-30",
+      "isRepost": true,
+      "videos": [],
+      "images": [],
+      "quoteSources": [
+        "/flint_trade_/status/2082812088951419121"
+      ],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "Excited to be partnering with another @SuperteamBlack cohort team!\n\nWin-win for Flint makers and @Titan_Exchange users.",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2077756228369871331",
+      "author": "SuperteamBLKN",
+      "source": "https://x.com/SuperteamBLKN/status/2077756228369871331",
+      "publishedAt": "2026-07-16T14:04:22.344000Z",
+      "date": "2026-07-16",
+      "isRepost": true,
+      "videos": [
+        {
+          "poster": "https://pbs.twimg.com/ext_tw_video_thumb/2077756012279275520/pu/img/PTfRBpYIf5OBXibj.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/ext_tw_video/2077756012279275520/pu/vid/avc1/720x900/Hah3us0DGtynpKvN.mp4?tag=12"
+        }
+      ],
+      "images": [],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "Vukan Ljubojević ( @vukan0x ), co-founder of Jurassic Finance ( @JurassicFi ) and member of Superteam Black ( @superteamblack ), is joining us at Solana Summit Serbia.\n\nJurassic Finance is bringing dinosaurs back, tokenizing museum-grade fossils on Solana where the fossil goes to a museum and the ownership lives onchain, starting with a Triceratops skull named Deaton.\n\nVukan also runs Blockformer ( @BlockformerLLC ) and Ownership Media ( @ownersh",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    },
+    {
+      "postId": "2074920267282108550",
+      "author": "solflare",
+      "source": "https://x.com/solflare/status/2074920267282108550",
+      "publishedAt": "2026-07-08T18:15:16.531000Z",
+      "date": "2026-07-08",
+      "isRepost": true,
+      "videos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HMuY4AtacAAObYh.jpg?name=small&format=webp"
+      ],
+      "quoteSources": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "claim": "Let's keep the @SuperteamBlack network growing\n\nVia our partnership STBlack teams now get:\n-Direct access to the Solflare team\n-Dedicated mentorship and office hours\n-Wallet integration support for qualifying teams\n-Opportunities to explore future collaborations",
+      "note": "Observed on STB timeline as a repost; credit original author. Not an STB original production by default."
+    }
+  ],
+  "partnerOutcomes": [
+    {
+      "id": "summit-singapore-outcomes",
+      "title": "Solana Summit Singapore and Frontier Traders",
+      "category": "Events",
+      "eventDate": "2026-10-06",
+      "date": "2026-10-09",
+      "publishedAt": "2026-10-09T09:10:16.055Z",
+      "source": "https://x.com/SuperteamAU/status/2108485183045521427",
+      "author": "SuperteamAU",
+      "observedOnSTBAsRepost": true,
+      "claim": "Co-host Superteam Australia reported 7,200+ registrations, 2,048 people through the doors and 93 countries across the Summit and Frontier Traders.",
+      "entities": [
+        "Superteam Black",
+        "Superteam Singapore",
+        "Superteam Australia",
+        "Solana Summit",
+        "Frontier Traders"
+      ],
+      "metrics": [
+        {
+          "value": 7200,
+          "operator": ">",
+          "unit": "registrations",
+          "periodType": "single_event_combined_program"
+        },
+        {
+          "value": 2048,
+          "operator": "=",
+          "unit": "people through doors",
+          "periodType": "single_event_combined_program"
+        },
+        {
+          "value": 93,
+          "operator": "=",
+          "unit": "countries",
+          "periodType": "single_event_combined_program"
+        }
+      ],
+      "isPeriodTotal": false,
+      "caveat": "Co-hosted combined event figures, not STB-only activity. Registrations are not attendees. Earlier 113-country announcements were pre-event registration snapshots; use final93countries with2,048attendance for consistency.",
+      "evidence": "https://xitter.gq/saigonbutcher"
+    }
+  ],
+  "limitations": [
+    "Direct X access is restricted; official post text and media were observed through public timeline mirrors. Original X permalinks retained.",
+    "All available mirror pagination was traversed past July1 (oldest page June10). The observed inventory is still not guaranteed exhaustive: deleted posts, missing mirror captures and inaccessible replies may be absent. Latest observed authored post is November21; do not assert no later activity.",
+    "Dates derived from original post snowflake IDs and checked against readable mirror publication dates. Publication dates need not equal event dates.",
+    "No July1 redemption baseline is supplied. The $1M+ redemption announcement is cumulative as of September24, not incremental July–November delivery.",
+    "Support access announcements do not prove utilization, completed audits, placements or realized savings.",
+    "Quoted videos and third-party reposts are kept separate from media attached to original STB posts.",
+    "Program founder/company stories are distribution outputs. They do not establish that STB caused product, funding or usage outcomes."
+  ],
+  "unresolved": [],
+  "originalPostInventory": [
+    {
+      "postId": "2072289339372113972",
+      "source": "https://x.com/SuperteamBlack/status/2072289339372113972",
+      "date": "2026-07-01",
+      "publishedAt": "2026-07-01T12:00:54.437000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Para access, a migration package and direct team support became available to Black founders.",
+      "eventId": "para-onboarding-perks",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HMJAK1BacAAGJwA.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page5.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2072934914245497245",
+      "source": "https://x.com/SuperteamBlack/status/2072934914245497245",
+      "date": "2026-07-03",
+      "publishedAt": "2026-07-03T06:46:11.481000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Social",
+      "claim": "Humorous Empire State Building banner promotion. Not evidence that the depicted stunt occurred.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HMSLUQZaAAAtsJe.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page5.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2074363528782446953",
+      "source": "https://x.com/SuperteamBlack/status/2074363528782446953",
+      "date": "2026-07-07",
+      "publishedAt": "2026-07-07T05:22:59.729000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Black teams gained access to Exo founders, GTM mentorship and partner engineering rates.",
+      "eventId": "exo-engineering-support",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HMmeoadaMAAoubV.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page5.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2074858374186033267",
+      "source": "https://x.com/SuperteamBlack/status/2074858374186033267",
+      "date": "2026-07-08",
+      "publishedAt": "2026-07-08T14:09:20.067000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Solflare opened team access, mentorship, office hours and integration support for qualifying Black teams.",
+      "eventId": "solflare-wallet-support",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HMtgsSFasAA-39c.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page5.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2076677820848488491",
+      "source": "https://x.com/SuperteamBlack/status/2076677820848488491",
+      "date": "2026-07-13",
+      "publishedAt": "2026-07-13T14:39:09.955000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Black founders gained six months of Uniblock Business Plan access, an opportunity to apply for up to $10K startup credits and founder mentorship.",
+      "eventId": "uniblock-credits-mentorship",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HNHI3P1bwAAelvW.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2077047041327595859",
+      "source": "https://x.com/SuperteamBlack/status/2077047041327595859",
+      "date": "2026-07-14",
+      "publishedAt": "2026-07-14T15:06:18.977000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Credible, citing over $640M processed in its preceding seven months.",
+      "eventId": "credible-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2081750991771496896",
+      "source": "https://x.com/SuperteamBlack/status/2081750991771496896",
+      "date": "2026-07-27",
+      "publishedAt": "2026-07-27T14:38:08.158000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/flint_trade_/status/2080352786198171901"
+      ],
+      "category": "Cohort",
+      "claim": "STB welcomed the Flint team after the launch of its prop AMM.",
+      "eventId": "flint-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2083101494413500883",
+      "source": "https://x.com/SuperteamBlack/status/2083101494413500883",
+      "date": "2026-07-31",
+      "publishedAt": "2026-07-31T08:04:33.079000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/mitchellsniffle/status/2082525947031617979"
+      ],
+      "category": "Team amplification",
+      "claim": "Quote-post amplification of a Solana venture-capital discussion.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2083203955551842617",
+      "source": "https://x.com/SuperteamBlack/status/2083203955551842617",
+      "date": "2026-07-31",
+      "publishedAt": "2026-07-31T14:51:41.718000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Cohort",
+      "claim": "STB welcomed Trepa after its V3 launch on desktop and Solana Mobile.",
+      "eventId": "trepa-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2084299081321709648",
+      "source": "https://x.com/SuperteamBlack/status/2084299081321709648",
+      "date": "2026-08-03",
+      "publishedAt": "2026-08-03T15:23:20.048000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Cohort",
+      "claim": "STB welcomed Legion and its merit-based compliant token fundraising platform.",
+      "eventId": "legion-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2086814874919899521",
+      "source": "https://x.com/SuperteamBlack/status/2086814874919899521",
+      "date": "2026-08-10",
+      "publishedAt": "2026-08-10T14:00:11.983000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Team amplification",
+      "claim": "Short Jurassic Finance mention without a quantified milestone.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HPXbEPjaUAANMaL.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2087382158172447009",
+      "source": "https://x.com/SuperteamBlack/status/2087382158172447009",
+      "date": "2026-08-12",
+      "publishedAt": "2026-08-12T03:34:22.850000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/Collector_Crypt/status/2087162694361067764"
+      ],
+      "category": "Team amplification",
+      "claim": "STB highlighted a cards-and-watches business-development relationship; no new sales figure disclosed.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2090786317705814127",
+      "source": "https://x.com/SuperteamBlack/status/2090786317705814127",
+      "date": "2026-08-21",
+      "publishedAt": "2026-08-21T13:01:17.729000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Elfa's Q3 recap confirms exclusive perks made available to Superteam Black teams.",
+      "eventId": "elfa-perks",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HQP3EnmakAADrlW.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2091051336871838141",
+      "source": "https://x.com/SuperteamBlack/status/2091051336871838141",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T06:34:23.222000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/solana/status/2091003962774188526"
+      ],
+      "category": "Distribution",
+      "claim": "STB introduced a founder interview series covering conviction, fundraising and building on Solana.",
+      "eventId": "solana-misfits-series",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2091051242302947328/img/7_wddioue0nWQ-lK.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2091051242302947328/vid/avc1/3840x2160/ZI0psPr7fIlmX0G7.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2091052400115437810",
+      "source": "https://x.com/SuperteamBlack/status/2091052400115437810",
+      "date": "2026-08-22",
+      "publishedAt": "2026-08-22T06:38:36.719000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB published a founder film about Melee’s permissionless prediction-market format.",
+      "eventId": "melee-founder-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2091052355324346368/img/oMNFz58Y_obST1iR.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2091052355324346368/vid/avc1/848x528/oJRcfmdPnxlNXgtH.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-page4.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2092111329352126800",
+      "source": "https://x.com/SuperteamBlack/status/2092111329352126800",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T04:46:25.123000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/SpoutFi/status/2091980596952367402"
+      ],
+      "category": "Team milestone",
+      "claim": "STB highlighted Spout’s beta launch and borrowing against tokenized equity.",
+      "eventId": "spout-beta-amplification",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2092154704021037097",
+      "source": "https://x.com/SuperteamBlack/status/2092154704021037097",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T07:38:46.450000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Arbital on 25 August.",
+      "eventId": "arbital-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2092279580031881308",
+      "source": "https://x.com/SuperteamBlack/status/2092279580031881308",
+      "date": "2026-08-25",
+      "publishedAt": "2026-08-25T15:54:59.211000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB featured Spout’s tokenized-stock borrowing product in a founder film.",
+      "eventId": "spout-founder-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2092279288246755328/img/nppvXMCyq1YuCW8w.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2092279288246755328/vid/avc1/3840x2160/zqJ6QDq7W3Rd_Tft.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2092620480905884030",
+      "source": "https://x.com/SuperteamBlack/status/2092620480905884030",
+      "date": "2026-08-26",
+      "publishedAt": "2026-08-26T14:29:36.313000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/ArcherExchange_/status/2092613420537504195"
+      ],
+      "category": "Team milestone",
+      "claim": "STB highlighted Archer’s orderbook pricing and Jupiter availability.",
+      "eventId": "archer-jupiter-amplification",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HQp6ea_a0AE7nmz.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HQp6fLzb0AAStE5.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2092876542083035245",
+      "source": "https://x.com/SuperteamBlack/status/2092876542083035245",
+      "date": "2026-08-27",
+      "publishedAt": "2026-08-27T07:27:06.055000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/HawkFi_/status/2092596292136620401"
+      ],
+      "category": "Cohort",
+      "claim": "STB publicly welcomed HawkFi on 27 August.",
+      "eventId": "hawkfi-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2093302240077320375",
+      "source": "https://x.com/SuperteamBlack/status/2093302240077320375",
+      "date": "2026-08-28",
+      "publishedAt": "2026-08-28T11:38:40.366000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB amplified Derek's Index feature on Neutral Trade's market-neutral strategies.",
+      "eventId": "neutral-index-feature",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2093607495864557930",
+      "source": "https://x.com/SuperteamBlack/status/2093607495864557930",
+      "date": "2026-08-29",
+      "publishedAt": "2026-08-29T07:51:39.017000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
+      "eventId": "hawkfi-index-feature",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2094315468316422409",
+      "source": "https://x.com/SuperteamBlack/status/2094315468316422409",
+      "date": "2026-08-31",
+      "publishedAt": "2026-08-31T06:44:52.803000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Black teams gained direct Orca contributor access for Whirlpools, liquidity strategy, integrations and office hours.",
+      "eventId": "orca-liquidity-support",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HRCA0LLaYAAikBX.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2094669936220311941",
+      "source": "https://x.com/SuperteamBlack/status/2094669936220311941",
+      "date": "2026-09-01",
+      "publishedAt": "2026-09-01T06:13:24.537000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB amplified Tim's Index feature explaining Titan's routing and meta-DEX thesis.",
+      "eventId": "titan-index-feature",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2095132969413538279",
+      "source": "https://x.com/SuperteamBlack/status/2095132969413538279",
+      "date": "2026-09-02",
+      "publishedAt": "2026-09-02T12:53:20.253000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "STB announced cohort access to VulSight reviews, audits and direct security-team support.",
+      "eventId": "vulsight-security-support",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HRNoU_kaUAAzHOh.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2097515845220192566",
+      "source": "https://x.com/SuperteamBlack/status/2097515845220192566",
+      "date": "2026-09-09",
+      "publishedAt": "2026-09-09T02:42:02.117000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/SolanaSummitOrg/status/2097513866502754751"
+      ],
+      "category": "Events",
+      "claim": "STB announced co-hosting Solana Summit Singapore with Superteam Singapore and Australia.",
+      "eventId": "summit-cohost-announcement",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2098073801246527850",
+      "source": "https://x.com/SuperteamBlack/status/2098073801246527850",
+      "date": "2026-09-10",
+      "publishedAt": "2026-09-10T15:39:09.200000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Cesto on 10 September.",
+      "eventId": "cesto-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2098772203491955177",
+      "source": "https://x.com/SuperteamBlack/status/2098772203491955177",
+      "date": "2026-09-12",
+      "publishedAt": "2026-09-12T13:54:21.271000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB published a partner story with Birdeye's Kha about building on Solana.",
+      "eventId": "birdeye-partner-feature",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2098771702058737664/img/AxWbmAlxw0pI5wfC.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2098771702058737664/vid/avc1/3840x2160/uTHYE6Dwc6vg305K.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2099679091201126460",
+      "source": "https://x.com/SuperteamBlack/status/2099679091201126460",
+      "date": "2026-09-15",
+      "publishedAt": "2026-09-15T01:58:00.150000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Cohort",
+      "claim": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
+      "eventId": "one-arena-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2100148059149865419",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T09:01:30.822000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "STB highlighted its Blueshift partnership around free Solana developer education.",
+      "eventId": "blueshift-education",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2100147657125892096/img/S8YQQfiLQaSkOQCz.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2100147657125892096/vid/avc1/3840x2160/Xx0pIi7wyjfDbM8m.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2100248622868959659",
+      "source": "https://x.com/SuperteamBlack/status/2100248622868959659",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T15:41:07.081000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/derpetual/status/2100238287856074966"
+      ],
+      "category": "Cohort",
+      "claim": "STB publicly welcomed Derpetual on 16 September.",
+      "eventId": "derpetual-joined",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2100914922721067160",
+      "source": "https://x.com/SuperteamBlack/status/2100914922721067160",
+      "date": "2026-09-18",
+      "publishedAt": "2026-09-18T11:48:45.345000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "Second Solana Summit Singapore co-hosting promotion. Same October6 event, not an additional event.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HSfy-9rbMAE4jv3.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2100941781118689329",
+      "source": "https://x.com/SuperteamBlack/status/2100941781118689329",
+      "date": "2026-09-18",
+      "publishedAt": "2026-09-18T13:35:28.886000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Event link",
+      "claim": "Registration link for Solana Summit Singapore.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-page3.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2100971416669786540",
+      "source": "https://x.com/SuperteamBlack/status/2100971416669786540",
+      "date": "2026-09-18",
+      "publishedAt": "2026-09-18T15:33:14.552000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB featured Yash's work rebuilding SendAI's thesis around AI-generated financial instruments.",
+      "eventId": "sendai-founder-story",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2100970989693906944/img/oRIbJj5PezF4kDX1.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2100970989693906944/vid/avc1/3840x2160/Tpk1R-AHithWuJ0T.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2101702825537577333",
+      "source": "https://x.com/SuperteamBlack/status/2101702825537577333",
+      "date": "2026-09-20",
+      "publishedAt": "2026-09-20T15:59:36.015000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB and Titan's founder teamed up to tell the company's aggregation story.",
+      "eventId": "titan-founder-story",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2101701987041738752/img/e9qLaQxUZE0nlIj2.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2101701987041738752/vid/avc1/1920x1080/8h_PYS5eeNTutQUE.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2102219656744636541",
+      "source": "https://x.com/SuperteamBlack/status/2102219656744636541",
+      "date": "2026-09-22",
+      "publishedAt": "2026-09-22T02:13:18.177000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/solomon_labs/status/2102065925990088734"
+      ],
+      "category": "Social",
+      "claim": "Quote-post reacting to Solomon Labs; no new independently usable outcome.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HSyVmVsaoAASBk9.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2102225959420322153",
+      "source": "https://x.com/SuperteamBlack/status/2102225959420322153",
+      "date": "2026-09-22",
+      "publishedAt": "2026-09-22T02:38:20.852000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB published a founder-facing film inviting builders to its October6 Summit booth.",
+      "eventId": "summit-founder-invite-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2102225138389483520/img/nSv2VOwzXMULFKMQ.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2102225138389483520/vid/avc1/1440x2560/T2rGabuId9zc__Om.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2102550260417511790",
+      "source": "https://x.com/SuperteamBlack/status/2102550260417511790",
+      "date": "2026-09-23",
+      "publishedAt": "2026-09-23T00:07:00.235000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "STB promoted a nine-trader Singapore tournament with a $5K pool and a path to the London final.",
+      "eventId": "frontier-traders-announcement",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2102474656548884480/img/AQ1Gx4eSv3GHhWrA.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2102474656548884480/vid/avc1/720x1280/VjR-Vfi9huVBv7JJ.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2102550261155684588",
+      "source": "https://x.com/SuperteamBlack/status/2102550261155684588",
+      "date": "2026-09-23",
+      "publishedAt": "2026-09-23T00:07:00.411000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Event link",
+      "claim": "Application link for the promoted Frontier Traders event.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2103053858910113979",
+      "source": "https://x.com/SuperteamBlack/status/2103053858910113979",
+      "date": "2026-09-24",
+      "publishedAt": "2026-09-24T09:28:07.472000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Perks",
+      "claim": "STB reported cumulative perk redemptions above $1M by 24 September.",
+      "eventId": "perks-redemption-1m",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2103036126365945856/img/WeMsFvuRIwoHQ2w6.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2103036126365945856/vid/avc1/2560x1440/d6onfvyJve7dZZIE.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "cumulative_snapshot",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2103371592734847399",
+      "source": "https://x.com/SuperteamBlack/status/2103371592734847399",
+      "date": "2026-09-25",
+      "publishedAt": "2026-09-25T06:30:41.119000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB featured STAR’s live founder-pitch and fundraising format.",
+      "eventId": "star-founder-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2103371288496746497/img/JTvTGpboSeDek96d.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2103371288496746497/vid/avc1/1920x1080/kAFkEr6ZUWi0LXF1.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2103403108802163071",
+      "source": "https://x.com/SuperteamBlack/status/2103403108802163071",
+      "date": "2026-09-25",
+      "publishedAt": "2026-09-25T08:35:55.135000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/colosseum/status/2103225544590623209"
+      ],
+      "category": "Distribution",
+      "claim": "Founder-advice video addressed to Colosseum builders. No new outcome metric.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2103402953684160513/img/5K-a0lj29yIc21Wb.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2103402953684160513/vid/avc1/1080x1920/yZtzdMmB-LawVK3H.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2104834758673129724",
+      "source": "https://x.com/SuperteamBlack/status/2104834758673129724",
+      "date": "2026-09-29",
+      "publishedAt": "2026-09-29T07:24:47.063000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "STB promoted Consumer Day at the October6 Solana Summit in Singapore.",
+      "eventId": "consumer-day-announcement",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HTXgDNJacAASvBB.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2105284502088298614",
+      "source": "https://x.com/SuperteamBlack/status/2105284502088298614",
+      "date": "2026-09-30",
+      "publishedAt": "2026-09-30T13:11:54.249000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "STB promoted Frontier’s eight-week trading competition, eight finalists and London final.",
+      "eventId": "frontier-london-route",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2105284386002526208/img/lWAf_x4ZdDUBDN-f.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2105284386002526208/vid/avc1/1072x1920/U2C9EKxLKA8moNiR.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2105284507134038057",
+      "source": "https://x.com/SuperteamBlack/status/2105284507134038057",
+      "date": "2026-09-30",
+      "publishedAt": "2026-09-30T13:11:55.452000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "Follow-up seeking the final one or two spots for the promoted Frontier tournament.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2106245692419457523",
+      "source": "https://x.com/SuperteamBlack/status/2106245692419457523",
+      "date": "2026-10-03",
+      "publishedAt": "2026-10-03T04:51:19.882000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Social",
+      "claim": "Humorous film referring to $100K partner credits; not evidence of an individual redemption or period total.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2106244863834685440/img/tD3HFO8JNiayxYQv.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2106244863834685440/vid/avc1/480x360/Fq66GfdV71LkeRR6.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2107686289697030375",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "date": "2026-10-07",
+      "publishedAt": "2026-10-07T04:15:45.038000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "STB shared an on-site invitation from the TOKEN2049 Startup Stage.",
+      "eventId": "token2049-startup-stage",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HUABgRwaQAAnBc7.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2110210089680506993",
+      "source": "https://x.com/SuperteamBlack/status/2110210089680506993",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T03:24:25.844000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/ArcherExchange_/status/2110014684963406171"
+      ],
+      "category": "Team amplification",
+      "claim": "Short Archer quote-post without an independent text claim.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HUj44qIaEAAq8l3.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2110402471264932240",
+      "source": "https://x.com/SuperteamBlack/status/2110402471264932240",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T16:08:53.188000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/superteam/status/2110396793305649389"
+      ],
+      "category": "Partner support",
+      "claim": "STB amplified Superteam’s Helius developer-infrastructure perk announcement; regional chapters confirmed Startup Launchpad access and direct Mert support for Black teams.",
+      "eventId": "helius-infrastructure-perks",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter-older.html",
+      "periodType": "dated_availability_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2110403974012731734",
+      "source": "https://x.com/SuperteamBlack/status/2110403974012731734",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T16:14:51.471000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "A founder video featured Deni and onchain business banking from Squads and Altitude.",
+      "eventId": "altitude-founder-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2110403670995255296/img/tGiKFTptTs1Y5Zh_.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2110403670995255296/vid/avc1/1920x1080/uEaRPlDxZAXCgmyd.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2112486089135194548",
+      "source": "https://x.com/SuperteamBlack/status/2112486089135194548",
+      "date": "2026-10-20",
+      "publishedAt": "2026-10-20T10:08:26.400000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "QuickNode partnership announced a year of infrastructure support for Black founders.",
+      "eventId": "quicknode-year-infra",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HVEOzcUaIAA12rL.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2112821212024025554",
+      "source": "https://x.com/SuperteamBlack/status/2112821212024025554",
+      "date": "2026-10-21",
+      "publishedAt": "2026-10-21T08:20:05.923000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/lifiprotocol/status/2112544220368249317"
+      ],
+      "category": "Partner milestone",
+      "claim": "STB highlighted perk partner LI.FI launching Intents on Solana.",
+      "eventId": "lifi-solana-intents",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HVI_qSDbUAAxKzy.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2113140728117514727",
+      "source": "https://x.com/SuperteamBlack/status/2113140728117514727",
+      "date": "2026-10-22",
+      "publishedAt": "2026-10-22T05:29:44.496000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "A founder film featured Derek and Neutral Trade’s approach to risk-managed onchain investing.",
+      "eventId": "neutral-founder-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2113140377129803777/img/U5wNXbyMippNSGDY.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2113140377129803777/vid/avc1/3840x2160/prbNqBVmBgyiNdUk.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-oct22.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2114673878198865987",
+      "source": "https://x.com/SuperteamBlack/status/2114673878198865987",
+      "date": "2026-10-26",
+      "publishedAt": "2026-10-26T11:01:55.960000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "Founders gained exclusive recruitment rates and access to ecosystem talent.",
+      "eventId": "talent-recruitment",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HVjUrl_bsAA2hk5.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2119641065162686854",
+      "source": "https://x.com/SuperteamBlack/status/2119641065162686854",
+      "date": "2026-11-09",
+      "publishedAt": "2026-11-09T03:59:45.618000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "STB promoted attendance at Breakpoint in London, November15–17.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HWp6JgraUAAqSpf.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2121939747761271224",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "date": "2026-11-15",
+      "publishedAt": "2026-11-15T12:13:54.257000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Events",
+      "claim": "STB shared photographs of cohort teams, mentors and partners gathering ahead of Breakpoint.",
+      "eventId": "london-gathering",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HXKk7cwWYAAeK0-.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HXKk7cwWsAA2Epg.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HXKk7cxWIAAzNFm.jpg?name=small&format=webp",
+        "https://pbs.twimg.com/media/HXKk7cxXcAAVnrQ.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2122433167948759213",
+      "source": "https://x.com/SuperteamBlack/status/2122433167948759213",
+      "date": "2026-11-16",
+      "publishedAt": "2026-11-16T20:54:34.797000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": true,
+      "quotedSources": [
+        "https://x.com/farhaj/status/2122430757905817993"
+      ],
+      "category": "Social",
+      "claim": "Short acknowledgement quote-post without a new milestone.",
+      "eventId": null,
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2123553428916097522",
+      "source": "https://x.com/SuperteamBlack/status/2123553428916097522",
+      "date": "2026-11-19",
+      "publishedAt": "2026-11-19T23:06:05.825000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Partner support",
+      "claim": "STB extended CD Security support to discounted Web2 penetration testing by senior researchers.",
+      "eventId": "cd-security-web2",
+      "hasOriginalAttachedVideo": false,
+      "originalAttachedVideos": [],
+      "images": [
+        "https://pbs.twimg.com/media/HXhglecbEAAOJNI.jpg?name=small&format=webp"
+      ],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2124098979147427880",
+      "source": "https://x.com/SuperteamBlack/status/2124098979147427880",
+      "date": "2026-11-21",
+      "publishedAt": "2026-11-21T11:13:55.136000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "isQuotePost": false,
+      "quotedSources": [],
+      "category": "Distribution",
+      "claim": "STB published its London recap thanking cohort teams, mentors and partners.",
+      "eventId": "london-recap-film",
+      "hasOriginalAttachedVideo": true,
+      "originalAttachedVideos": [
+        {
+          "poster": "https://pbs.twimg.com/amplify_video_thumb/2124098625756418048/img/Kbxi1UIg7kXOYAXy.jpg?name=small&format=webp",
+          "playbackUrl": "https://video.twimg.com/amplify_video/2124098625756418048/vid/avc1/1920x1080/U2LPseAM0Qjp71_G.mp4?tag=29"
+        }
+      ],
+      "images": [],
+      "evidenceFile": "stb-nitter.html",
+      "periodType": "dated_announcement",
+      "isPeriodTotal": false
+    }
+  ],
+  "coverageDates": {
+    "requestedStart": "2026-07-01",
+    "requestedEnd": "2026-11-25",
+    "paginationOldestCrossed": "2026-06-10",
+    "earliestInWindow": "2026-07-01",
+    "latestInWindow": "2026-11-21",
+    "paginationFiles": [
+      "stb-nitter.html",
+      "stb-nitter-older.html",
+      "stb-nitter-page3.html",
+      "stb-nitter-page4.html",
+      "stb-nitter-page5.html"
+    ],
+    "supplementalDetailFiles": [
+      "stb-oct22.html"
+    ],
+    "fullAccessiblePaginationTraversed": true
+  },
+  "counts": {
+    "observedOriginalPosts": 59,
+    "observedReposts": 24,
+    "curatedEvents": 45,
+    "selectedVideoPosts": 13,
+    "originalPostsWithOwnAttachedVideo": 17,
+    "verifiedEventPhotos": 4
+  },
+  "supportAnnouncements": [
+    {
+      "partner": "Para",
+      "date": "2026-07-01",
+      "publishedAt": "2026-07-01T12:00:54.437000Z",
+      "source": "https://x.com/SuperteamBlack/status/2072289339372113972",
+      "postId": "2072289339372113972",
+      "category": "onboarding_wallet",
+      "benefit": "Months of free access, migration package, direct team support",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "The announcement says months of free access without an exact duration; no redemptions count."
+    },
+    {
+      "partner": "Exo Technologies",
+      "date": "2026-07-07",
+      "publishedAt": "2026-07-07T05:22:59.729000Z",
+      "source": "https://x.com/SuperteamBlack/status/2074363528782446953",
+      "postId": "2074363528782446953",
+      "category": "engineering_mentorship",
+      "benefit": "Founder technical/product guidance, GTM mentorship and exclusive engineering pricing",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Support availability and pricing, not completed work or realized savings."
+    },
+    {
+      "partner": "Solflare",
+      "date": "2026-07-08",
+      "publishedAt": "2026-07-08T14:09:20.067000Z",
+      "source": "https://x.com/SuperteamBlack/status/2074858374186033267",
+      "postId": "2074858374186033267",
+      "category": "wallet_integration",
+      "benefit": "Direct team access, mentorship, office hours and qualifying wallet integration support",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Eligibility applies; future collaboration opportunities are not completed integrations."
+    },
+    {
+      "partner": "Uniblock",
+      "date": "2026-07-13",
+      "publishedAt": "2026-07-13T14:39:09.955000Z",
+      "source": "https://x.com/SuperteamBlack/status/2076677820848488491",
+      "postId": "2076677820848488491",
+      "category": "infrastructure",
+      "benefit": "Business Plan access, startup-credit application and Kevin Callahan mentorship",
+      "quantities": [
+        {
+          "value": 6,
+          "unit": "months Business Plan access",
+          "guaranteed": true
+        },
+        {
+          "value": 10000,
+          "unit": "USD startup credits",
+          "operator": "up_to",
+          "guaranteed": false,
+          "qualification": "opportunity to apply"
+        }
+      ],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Application opportunity is not a guaranteed $10K award to every team."
+    },
+    {
+      "partner": "Elfa AI",
+      "date": "2026-08-21",
+      "publishedAt": "2026-08-21T13:01:17.729Z",
+      "source": "https://x.com/SuperteamBlack/status/2090786317705814127",
+      "postId": "2090786317705814127",
+      "category": "market_data",
+      "benefit": "Sponsored API credits, integration/R&D support, preferred post-credit pricing and potential amplification",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Perk availability, not utilization or redemption. Partner recap dated September29; linked STB post timestamp is August21."
+    },
+    {
+      "partner": "Orca",
+      "date": "2026-08-31",
+      "publishedAt": "2026-08-31T06:44:52.803Z",
+      "source": "https://x.com/SuperteamBlack/status/2094315468316422409",
+      "postId": "2094315468316422409",
+      "category": "liquidity",
+      "benefit": "Whirlpools, liquidity strategy, integrations and office hours",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Availability announced; no completed session or integration count disclosed."
+    },
+    {
+      "partner": "VulSight",
+      "date": "2026-09-02",
+      "publishedAt": "2026-09-02T12:53:20.253Z",
+      "source": "https://x.com/SuperteamBlack/status/2095132969413538279",
+      "postId": "2095132969413538279",
+      "category": "security",
+      "benefit": "Security reviews, audits and direct security-team support",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Partner says complimentary senior-led reviews and discounted full audits. No completed audit count disclosed."
+    },
+    {
+      "partner": "Blueshift",
+      "date": "2026-09-16",
+      "publishedAt": "2026-09-16T09:01:30.822Z",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+      "postId": "2100148059149865419",
+      "category": "education",
+      "benefit": "Free Solana developer education highlighted through the partnership",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "No completed courses, unique learners or saved engineering hours disclosed."
+    },
+    {
+      "partner": "Helius",
+      "date": "2026-10-14",
+      "publishedAt": "2026-10-14T16:08:53.188000Z",
+      "source": "https://x.com/SuperteamBlack/status/2110402471264932240",
+      "postId": "2110402471264932240",
+      "category": "infrastructure",
+      "benefit": "Developer infrastructure perks; Startup Launchpad and direct Mert help for Black teams",
+      "quantities": [],
+      "announcementType": "global_partner_announcement_amplified_by_stb",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Quoted global Superteam announcement, not an STB-authored new perk count. Regional copies disagree on three versus four free business-plan months; do not print a month count without confirming terms."
+    },
+    {
+      "partner": "QuickNode",
+      "date": "2026-10-20",
+      "publishedAt": "2026-10-20T10:08:26.400000Z",
+      "source": "https://x.com/SuperteamBlack/status/2112486089135194548",
+      "postId": "2112486089135194548",
+      "category": "infrastructure",
+      "benefit": "One year of infrastructure support",
+      "quantities": [
+        {
+          "value": 1,
+          "unit": "year infrastructure support",
+          "qualification": "terms/eligibility not specified in post"
+        }
+      ],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "Availability announced, not measured redemption or cost saved."
+    },
+    {
+      "partner": "Superteam Talent",
+      "date": "2026-10-26",
+      "publishedAt": "2026-10-26T11:01:55.960000Z",
+      "source": "https://x.com/SuperteamBlack/status/2114673878198865987",
+      "postId": "2114673878198865987",
+      "category": "recruitment",
+      "benefit": "Exclusive recruitment rates and ecosystem-native talent access",
+      "quantities": [],
+      "announcementType": "dated_support_availability_announcement",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "No hires or placements count was disclosed."
+    },
+    {
+      "partner": "CD Security",
+      "date": "2026-11-19",
+      "publishedAt": "2026-11-19T23:06:05.825000Z",
+      "source": "https://x.com/SuperteamBlack/status/2123553428916097522",
+      "postId": "2123553428916097522",
+      "category": "security",
+      "benefit": "Discounted Web2 penetration testing by senior researchers",
+      "quantities": [],
+      "announcementType": "existing_partnership_expansion",
+      "isRedemption": false,
+      "isPeriodSpend": false,
+      "caveat": "The announcement expands an existing partnership; no completed tests count disclosed."
+    }
+  ],
+  "inventoryByMonth": {
+    "2026-07": 9,
+    "2026-08": 14,
+    "2026-09": 22,
+    "2026-10": 9,
+    "2026-11": 5
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "period": [
+    "2026-07-01",
+    "2026-11-25"
+  ],
+  "before": 15,
+  "after": 40,
+  "acceptedNewPosts": [
+    {
+      "author": "0xjakesaga",
+      "date": "2026-11-04",
+      "title": "honored to see @sagapad_icm featured in the @SuperteamBlack cohort during @shek_dev 's presentation at Solana Summit India this week.\n\nbeing part of the cohort comes with a lot of support: perks from ecosystem partners, hands-on help from operators, mentors who know Solana inside out, and much more.\n\nbut for us, the real value goes beyond the perks. every connection we make, every lesson we learn and every piece of advice we get here becomes an intangible asset, one we can pass straight on to the builders launching on SagaPad.\n\nthat's always been the point of SagaPad: a launchpad isn't just about helping projects raise. It's about helping them grow long after the raise. the stronger we get, the stronger the founders building with us get too.\n\nhuge thank you to @shek_dev , @SaigonButcher , @sunnyteehee and the whole Superteam Black team for believing in what we're building. we don't take it lightly, and we're going to make the most of it.",
+      "source": "https://x.com/0xjakesaga/status/2117785822993043685",
+      "evidence": "research\\mentions-v9\\sagapad.html",
+      "context": "quoted original"
+    },
+    {
+      "author": "sagapad_icm",
+      "date": "2026-11-04",
+      "title": "Proud to see SagaPad featured at Solana Summit India as part of the @SuperteamBlack cohort 🖤\n\nSurrounded by teams this strong, the only way forward is to build harder and ship faster for our founders.\n\nA heartfelt thank you to @SuperteamBlack for believing in what we’re building. Your trust, guidance, and support mean more than we can put into words.\n\nWe don’t take this opportunity lightly, and we’re committed to making every bit of it count, for SagaPad and for every builder who launches with us.",
+      "source": "https://x.com/sagapad_icm/status/2117916406754775534",
+      "evidence": "research\\mentions-v9\\sagapad.html",
+      "context": "original"
+    },
+    {
+      "author": "SuperteamTalent",
+      "date": "2026-10-26",
+      "title": "Talent is a founder’s unfair advantage\n\nWe’re excited to partner with @SuperteamBlack to create a streamlined talent pipeline connecting Solana’s best founders with the builders they need to win.\n\nSuperteam is a cheat code 🤝",
+      "source": "https://x.com/SuperteamTalent/status/2114686056373125163",
+      "evidence": "research\\mentions-v9\\tw-SuperteamTalent.html",
+      "context": "twiscan original"
+    },
+    {
+      "author": "ItsShad0wWalker",
+      "date": "2026-10-23",
+      "title": "@solana builders move FAST.\n\nThat was probably my biggest takeaway from @SolanaSummitOrg during @TOKEN2049 week in Singapore.\n\nA lot of teams are shipping quickly, but the best conversations were around one simple question:\n\nHow do you bring security in early enough that it actually helps, instead of turning it into a last-minute audit scramble?\n\nAt @VulsightSec , we’ve been getting deeper into the Solana ecosystem through Rust, protocol security and infrastructure work.\n\nWe’re also supporting @SuperteamBlack teams with focused security reviews and audit support, so getting to meet more builders in person was a big plus.\n\nGreat energy, strong community, and easily one of my favorite events from the week.\n\nLooking forward to doing a lot more with Solana builders from here. #Solana #Superteam #TOKEN2049 #Web3Security",
+      "source": "https://x.com/ItsShad0wWalker/status/2113596837081055684",
+      "evidence": "research\\mentions-v9\\ItsShad0wWalker-page3.html",
+      "context": "original"
+    },
+    {
+      "author": "ItsShad0wWalker",
+      "date": "2026-10-14",
+      "title": "@token2049 Singapore was intense in the best way.\n\nA week of back-to-back meetings, side events, dinners and conversations across DeFi, infrastructure, AI agents and security.\n\nGreat to briefly meet @StaniKulechov from @aave , @MarcinRedStone from @redstone_defi , @HeslinKim from @ZenithFdn and @SaigonButcher from @SuperteamBlack @SolanaFndn and spend more time with @Brent_Fulfer and the @_thebestevent team.\n\nOne theme kept coming up for us at @VulsightSec :\n\nAs AI agents move closer to handling real financial activity, the question is no longer just “can an agent transact?” but “what should it actually be authorized to do?”\n\nA lot of interesting conversations around audits, L1/L2 security, ecosystem partnerships and agentic finance.\n\nPlenty to follow up on after Singapore. #TOKEN2049 #Web3Security #DeFi #AI",
+      "source": "https://x.com/ItsShad0wWalker/status/2110299590398267752",
+      "evidence": "research\\mentions-v9\\ItsShad0wWalker-page3.html",
+      "context": "original"
+    },
+    {
+      "author": "inno_sol",
+      "date": "2026-10-11",
+      "title": "another week, another superteam banger:\n\n> @SuperteamSG & @SuperteamAU cohosts Solana Summit Singapore, with 2,000+ attendees bringing builders, traders, institutions and students under one roof\n> @SuperteamCAN member MapleMarket sells out the first ever drop of maple syrup onchain\n> @SuperteamUK hosts Solana & Suits in London, packing global banks and asset managers into Horizon 22\n\n> SuperteamSG spotlights Sanctum swSOL, letting $2.2B of idle wrapped SOL start earning yield\n\n> SuperteamCAN sets Canada Demo Day with a $2,500 USDG top prize and Seeker phones for all top 10 teams\n\n> SuperteamUK member Agant takes GBPA, a pound sterling stablecoin, live on Solana for institutions\n> SuperteamUK opens Hacker House London free to UK students for two weeks ahead of Breakpoint\n\n> @SuperteamKorea packs Solana Summit Korea with 307 attendees from 160+ orgs including 30 Korean financial institutions\n> SuperteamKorea recaps Hanwha and Shinhan tokenizing ETFs on Solana as Shinhan and Jeonbuk banks complete POCs\n\n> @SuperteamUSA member Solomon sends out its first USDv reward distribution this Wednesday\n\n> @SuperteamTH takes over 6 floors in Bangkok for a 400 sqm permanent HQ for Solana builders\n> SuperteamTH members post big numbers with Looty at $38M TVL and Zenith LP past $200M volume\n> SuperteamTH sends 97 participants and 40+ startups into Colosseum after a four week run\n\n> @SuperteamBlack cohosts the biggest Solana Summit APAC ever in Singapore and takes the TOKEN2049 Startup Stage\n\n> @SuperteamBLKN sets Belgrade Demo Day for Oct 13 with a $5,000 prize pool and Seeker phones\n> SuperteamBLKN lands free Nosana GPU compute credits for Balkan teams building AI products for Colosseum\n\n> @SuperteamGEO member Ripcars closes another $85K OTC sale of $CARS with no vesting or lockup\n> SuperteamGEO runs Build Station Tbilisi as member r8rate launches its Solana mainnet on site\n\n> @LaFamilia_so locks El Encuentro, the biggest Solana event in Spain, for Oct 26 in Madrid\n> LaFamilia opens El Taller, five days in Madrid prepping Spanish builders before an Oct 13 Demo Day\n\n> @SuperteamNG runs Startup Village Nigeria 3.0 in Abuja, five days of building capped by Demo Day\n\n> @SuperteamVN wraps Road to Colosseum Demo Day in HCMC as 16 teams pitch for $10,000\n\n> @SuperteamAR member clawpump wraps AnsemHack with $225M+ volume and 13,991 SOL in agentic funding\n\n> @SuperteamJapan fields 21 teams chasing Colosseum wins after all 3 spring winners entered the accelerator\n\n> @SuperteamKZ launches Solana Lab at Alma University following its bootcamp and 15 week course\n> SuperteamKZ highlights KASE showcasing a Digital Asset Platform with up to 9,000 instruments eyed for tokenization\n\n> @SuperteamPOL opens Warsaw Build Station ahead of a Tuesday Demo Day with $5,000 in prizes\n\n> @SuperteamUKR hosts UNI Vibeathon Demo Day with 25 finalist projects from 5 universities\n\n> @SuperteamAE spotlights TryNoahAI with 1,073 paying customers and FairClub with $85M+ in raise demand\n> SuperteamAE runs Builders Station at Cypher Capital in Dubai with IRL Colosseum pitches\n\n> @SuperteamTR runs a three day Istanbul Buildstation with 2 Demo Days and a $10K local track\n\n> @SuperteamIN launches the solanasummit india website ahead of Solana Summit India, Nov 2nd\n> SuperteamIN hosts buildstations across 6 cities this weekend followed by Demo Day\n\n> @SuperteamDE hosts a Colosseum AMA with past winner 10KRotator and three Colosseum judges\n\n> @superteamITA picks 5 Italian teams for dedicated coaching to turn them into Colosseum winners\n\n> @SuperteamMY members trade building for F1 weekend at Sepang International Circuit with Rarible\n\n> @SuperteamNL runs Build Station Amsterdam with $5,000 for Dutch builders and Demo Day on Oct 14\n\nsuperteam is a cheatcode. join your local superteam!",
+      "source": "https://x.com/inno_sol/status/2109271574180409546",
+      "evidence": "research\\mentions-v9\\tw-SuperteamSG.html",
+      "context": "twiscan original"
+    },
+    {
+      "author": "crediblefin",
+      "date": "2026-10-07",
+      "title": "Credible took part in Ship on Solana: Builders Hour at @token2049 by @superteam and @SuperteamBlack We talked about how Credible is building modern payment infrastructure for businesses moving money across emerging markets.\n\nGreat to be part of a room full of teams building and shipping on @solana 🇸🇬",
+      "source": "https://x.com/crediblefin/status/2107821394251899026",
+      "evidence": "research\\mentions-v9\\tw-crediblefin.html",
+      "context": "twiscan original"
+    },
+    {
+      "author": "SuperteamAU",
+      "date": "2026-10-06",
+      "title": "OUR LEAD ON THE BIG STAGE 🇦🇺 @k_superteam opening Solana Summit Singapore alongside @SaigonButcher from @SuperteamBlack and @Kimmi_Unni from @SuperteamSG .\n\nFrom building Superteam Australia to kicking off the biggest Solana Summit ever. \n\nDoing Australia proud!",
+      "source": "https://x.com/SuperteamAU/status/2107311455880261638",
+      "evidence": "research\\stb-nitter-older.html",
+      "context": "quoted original"
+    },
+    {
+      "author": "gray_chromatic",
+      "date": "2026-09-25",
+      "title": "10 @superteam member projects that you should be following today 🌎\n\n1️⃣ @Titan_Exchange has routed $32.8B+ in swaps on Solana. Accelerated by @SuperteamCAN 2️⃣ @sanctumso has $1.8B+ in SOL staked across LSTs. Accelerated by @SuperteamSG 3️⃣ @crediblefin has processed $1B+ in payments.  Accelerated by @SuperteamIN + @SuperteamBlack 4️⃣ @quaymarkets has done $164M+ in DEX volume since July! Accelerated by @SuperteamPOL 5️⃣ @Beezie has done $87M+ in onchain volume on collectibles. Accelerated by @SuperteamAE 6️⃣ @Nectar_finance has done $11M+ in volume. Accelerated by @SuperteamNG 7️⃣ @chompdotfyi raised $3.6M to map what the world really thinks. Accelerated by @SuperteamDE 8️⃣ @NomuStores : 2x Colosseum winners, $1M+ GMV, now turning prompts into products. Accelerated by @SuperteamAU 9️⃣ @crowdbrainai took Colosseum Grand Champion out of 2,857 submissions. Accelerated by @SuperteamGEO 🔟 @Claynosaurz went from an NFT mint to an animated series on Prime Video 🦖\n\nSuperteam members just don't stop. Find your local superteam and get in!",
+      "source": "https://x.com/gray_chromatic/status/2103278957999304743",
+      "evidence": "research\\mentions-v9\\tw-crediblefin.html",
+      "context": "twiscan original"
+    },
+    {
+      "author": "sunnyteehee",
+      "date": "2026-09-18",
+      "title": "finally! @SolanaSummitOrg APAC is back! this time in Singapore 🇸🇬 \ncan’t wait to see you all.\n\nthank you @SuperteamBlack @SuperteamAU @SuperteamSG for making this happen!",
+      "source": "https://x.com/sunnyteehee/status/2100909011365417139",
+      "evidence": "research\\mentions-v9\\tw-sunnyteehee.html",
+      "context": "twiscan original"
+    },
+    {
+      "author": "ItsShad0wWalker",
+      "date": "2026-09-02",
+      "title": "Great to see this live.\n\nExcited for @VulsightSec to support @SuperteamBlack founders with hands-on security reviews, audits, and direct access to our team.\n\nThe goal is simple: help strong teams ship faster, without security becoming the bottleneck. 🛡️",
+      "source": "https://x.com/ItsShad0wWalker/status/2095168912736534982",
+      "evidence": "research\\mentions-v9\\ItsShad0wWalker-page3.html",
+      "context": "quote of SuperteamBlack"
+    },
+    {
+      "author": "VulsightSec",
+      "date": "2026-09-02",
+      "title": "Proud to be supporting @SuperteamBlack teams.\n\nBuilding on Solana means shipping fast, but launch security is where most protocols get caught. Black founders now get complimentary one day senior-led reviews and full audits at discounted pricing.\n\nLet's ship safer. 🛡️",
+      "source": "https://x.com/VulsightSec/status/2095168236769739080",
+      "evidence": "research\\mentions-v9\\VulsightSec-page4.html",
+      "context": "quote of SuperteamBlack"
+    },
+    {
+      "author": "VulsightSec",
+      "date": "2026-09-02",
+      "title": "Proud to be supporting @SuperteamBlack teams.\n\nBuilding on Solana means shipping fast, but launch security is where most protocols get caught. We're here to make sure Black founders don't.\n\nEvery team gets access to:\n— Complimentary senior-led security reviews\n— Full audits at cohort pricing\n— Direct line to the researchers who disclosed a critical in Solana L1 itself\n\nDM @SuperteamBlack to get started.",
+      "source": "https://x.com/VulsightSec/status/2095167460840181849",
+      "evidence": "research\\mentions-v9\\VulsightSec-page4.html",
+      "context": "original"
+    },
+    {
+      "author": "arbital_xyz",
+      "date": "2026-08-25",
+      "title": "Glad to be part of Superteam Black 🖤",
+      "source": "https://x.com/arbital_xyz/status/2092160936538992810",
+      "evidence": "research\\mentions-v9\\nt-arbital.html",
+      "context": "quote of SuperteamBlack"
+    },
+    {
+      "author": "legiondotcc",
+      "date": "2026-08-04",
+      "title": "Legion is now part of Superteam Black.\n\nGood room to be in.",
+      "source": "https://x.com/legiondotcc/status/2084563254781546882",
+      "evidence": "research\\legion-mentions-page.html",
+      "context": "quote of SuperteamBlack"
+    },
+    {
+      "author": "trepa_io",
+      "date": "2026-07-31",
+      "title": "We’re thrilled to announce that Trepa is joining the @SuperteamBlack cohort\n\nLooking forward to building alongside other teams in the cohort, learning together, and taking Trepa into its next phase.\n\nLet’s get shipping 🛳️",
+      "source": "https://x.com/trepa_io/status/2083207323842204104",
+      "evidence": "research\\mentions-v9\\tw-trepa_io.html",
+      "context": "twiscan original"
+    },
+    {
+      "author": "banescusebi",
+      "date": "2026-11-15",
+      "title": "awesome event! thank you 🙏🏻",
+      "source": "https://x.com/banescusebi/status/2121955981701898247",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\london-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2121939747761271224"
+    },
+    {
+      "author": "sagapad_icm",
+      "date": "2026-11-16",
+      "title": "A pre-Breakpoint gathering before Breakpoint is elite scheduling.\n\nLondon's about to be full of builders pitching each other in the coffee line ☕\n\nSee you at Olympia, Black fam 🖤",
+      "source": "https://x.com/sagapad_icm/status/2122196854997946710",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\london-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2121939747761271224"
+    },
+    {
+      "author": "superteam",
+      "date": "2026-09-24",
+      "title": "builders are winning 🫡",
+      "source": "https://x.com/superteam/status/2103068449522204919",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "author": "thesensedotsol",
+      "date": "2026-09-24",
+      "title": "Wow congrats teammm",
+      "source": "https://x.com/thesensedotsol/status/2103182082830971380",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "author": "MoneyCrptBunny",
+      "date": "2026-09-24",
+      "title": "Real infrastructure support that actually moves the needle for early teams.",
+      "source": "https://x.com/MoneyCrptBunny/status/2103151775499125076",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "author": "SuperteamAR",
+      "date": "2026-09-24",
+      "title": "big thank you to the contributors",
+      "source": "https://x.com/SuperteamAR/status/2103077821375725660",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "author": "Leon_Defi",
+      "date": "2026-09-24",
+      "title": "finally some real utility",
+      "source": "https://x.com/Leon_Defi/status/2103132598549749840",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "author": "SuperteamAU",
+      "date": "2026-09-24",
+      "title": "This is huge!",
+      "source": "https://x.com/SuperteamAU/status/2103055517203767466",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "author": "JosipVolarevic2",
+      "date": "2026-09-24",
+      "title": "absolutely cracked milestone.\n\n10M next 🫡",
+      "source": "https://x.com/JosipVolarevic2/status/2103141095018565780",
+      "kind": "Reply",
+      "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+      "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    }
+  ],
+  "excludedCandidates": [
+    {
+      "source": "https://x.com/agvbtc/status/2122945039647006748",
+      "reason": "Not selected for testimonial gallery; paid promotion, unrelated/low-context promotional reply or question rather than shoutout."
+    },
+    {
+      "source": "https://x.com/4K_token/status/2121940451976683617",
+      "reason": "Not selected for testimonial gallery; paid promotion, unrelated/low-context promotional reply or question rather than shoutout."
+    },
+    {
+      "source": "https://x.com/solana_sailor/status/2083606857650758078",
+      "reason": "Not selected for testimonial gallery; paid promotion, unrelated/low-context promotional reply or question rather than shoutout."
+    }
+  ],
+  "coverage": "Curated accessible public posts and replies, not a complete inventory of all mentions. Duplicate sources excluded. No follower-count claims."
+}

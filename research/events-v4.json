@@ -1,0 +1,291 @@
+{
+  "reviewed": "2026-11-26",
+  "reportCutoff": "2026-11-25",
+  "method": "Public official event pages, official X posts read through public mirrors, and existing local original-post evidence. Registration, platform guest counters and actual attendance are distinct. Speaker listings establish programmed participation unless post-event evidence is stated.",
+  "events": [
+    {
+      "id": "superteam-black-london",
+      "name": "Superteam Black in London",
+      "date": "2026-11-14",
+      "time": "18:00 Europe/London",
+      "location": "London, United Kingdom",
+      "lumaUrl": "https://luma.com/zpm2ei66",
+      "relationship": "Superteam Black gathering during Breakpoint week, separate from the main Olympia conference.",
+      "metrics": [
+        {
+          "amount": 150,
+          "unit": "Went",
+          "metricType": "luma_public_guest_counter",
+          "source": "https://luma.com/zpm2ei66",
+          "scope": "This Luma event",
+          "limitations": "Public Luma label is Went. This is not independently verified physical attendance or the total number of registration applications. Do not call it 150 successful founders."
+        }
+      ],
+      "registrationCount": null,
+      "verifiedPhysicalAttendanceCount": null,
+      "registrationCountNote": "No public total registration applications, approvals or check-in export was available.",
+      "publicParticipants": [
+        {
+          "name": "Sunny @ Solana STB",
+          "role": "Host; Superteam Black events",
+          "participationEvidence": "Named host on official Luma page",
+          "source": "https://luma.com/zpm2ei66",
+          "roleSource": "https://singapore.solanasummit.org/",
+          "attendanceStatus": "host_listed"
+        },
+        {
+          "name": "Anh Tran",
+          "role": "Host; Superteam Black",
+          "participationEvidence": "Named host on official Luma page",
+          "source": "https://luma.com/zpm2ei66",
+          "roleSource": "https://singapore.solanasummit.org/",
+          "attendanceStatus": "host_listed"
+        },
+        {
+          "name": "shek.dev",
+          "role": "Host; Superteam Black founder support",
+          "participationEvidence": "Named host on official Luma page",
+          "source": "https://luma.com/zpm2ei66",
+          "roleSource": "https://www.xitter.gq/shek_dev",
+          "attendanceStatus": "host_listed"
+        },
+        {
+          "name": "Octavian Stanescu",
+          "role": "Business Developer, Adevar Labs",
+          "participationEvidence": "Named in public Luma Went preview",
+          "source": "https://luma.com/zpm2ei66",
+          "roleSource": "https://adevarlabs.com/about",
+          "attendanceStatus": "public_luma_guest_preview",
+          "limitations": "Not the Adevar founder/CEO; that role belongs to Sebastian Banescu. Luma preview alone does not prove physical check-in."
+        },
+        {
+          "name": "David Leung",
+          "role": null,
+          "participationEvidence": "Named in public Luma Went preview",
+          "source": "https://luma.com/zpm2ei66",
+          "attendanceStatus": "public_luma_guest_preview",
+          "limitations": "Role/identity not conclusively linked. Do not infer this is the Blueshift co-founder solely from matching name."
+        },
+        {
+          "name": "Credible team",
+          "role": "Cohort payments infrastructure team",
+          "participationEvidence": "Official Credible post dated15November says the team joined the Superteam Black Gathering inLondon",
+          "source": "https://x.com/crediblefin/status/2122001372296237124",
+          "evidenceUrl": "https://teapaw.org/crediblefin",
+          "attendanceStatus": "team_self_reported_attendance",
+          "limitations": "Team attendance self-reported. Exact permalink extracted from readable dated official-authored timeline; statusID timestamp matches15November. No named individual or completed deal inferred.",
+          "publishedDate": "2026-11-15"
+        }
+      ],
+      "photosSource": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "photosPublishedDate": "2026-11-15",
+      "photoLocalPaths": [
+        "/media/photos/london-gathering-1.webp",
+        "/media/photos/london-gathering-2.webp",
+        "/media/photos/london-gathering-3.webp",
+        "/media/photos/london-gathering-4.webp"
+      ],
+      "eventArtUrl": "https://images.lumacdn.com/uploads/01/bea38c99-9c37-4f38-bc6a-3468bf65578c.jpg",
+      "eventArtLocalPath": "/events/superteam-black-london.jpg",
+      "artStatus": "Previously downloaded and visually inspected by root; cover confirms NOVEMBER14 6:00PM.",
+      "recommendedCaption": "Superteam Black in London · 14 November 2026 · Breakpoint week",
+      "copyGuidance": "Founders, cohort teams, mentors and partners gathered. No evidence that every participant is a founder, successful founder, investor or paid perk user."
+    },
+    {
+      "id": "solana-summit-singapore",
+      "name": "Solana Summit Singapore",
+      "date": "2026-10-06",
+      "location": "The Ritz-Carlton, Millenia Singapore, 7 Raffles Avenue, Marina Bay, Singapore039799",
+      "lumaUrl": "https://luma.com/solana-summit-singapore-2026",
+      "readableLumaUrl": "https://luma.com/solana-summit-singapore-2026?lm_source=embed",
+      "officialWebsite": "https://singapore.solanasummit.org/",
+      "officialX": "https://x.com/SolanaSummitOrg",
+      "cohosts": [
+        "Superteam Black",
+        "Superteam Singapore",
+        "Superteam Australia"
+      ],
+      "cohostSource": "https://luma.com/solana-summit-singapore-2026?lm_source=embed",
+      "metricsSource": "https://x.com/SuperteamAU/status/2108485183045521427",
+      "metricsPublishedDate": "2026-10-09",
+      "metricsEvidence": "Official cohost recap preserved in research/stb-jul-nov.json repost inventory; full text also indexed at https://xitter.gq/saigonbutcher .",
+      "metricsScope": "Across the Summit and Frontier Traders, as explicitly stated by Superteam Australia. Do not relabel as STB-only or standalone Summit-only attendance.",
+      "metrics": [
+        {
+          "amount": 7200,
+          "operator": ">",
+          "unit": "registrations",
+          "metricType": "registrations",
+          "scope": "Summit + Frontier Traders"
+        },
+        {
+          "amount": 2048,
+          "unit": "through the doors",
+          "metricType": "reported_attendance",
+          "scope": "Summit + Frontier Traders"
+        },
+        {
+          "amount": 93,
+          "unit": "countries",
+          "metricType": "reported_geographic_reach",
+          "scope": "Summit + Frontier Traders"
+        }
+      ],
+      "intentMetrics": [
+        {
+          "amount": 1230,
+          "unit": "people",
+          "intent": "networking"
+        },
+        {
+          "amount": 440,
+          "unit": "people",
+          "intent": "meeting investors"
+        },
+        {
+          "amount": 356,
+          "unit": "people",
+          "intent": "looking to invest"
+        },
+        {
+          "amount": 204,
+          "unit": "people",
+          "intent": "looking to hire"
+        },
+        {
+          "amount": 91,
+          "unit": "people",
+          "intent": "looking for a role"
+        }
+      ],
+      "metricLimitations": "Cohost self-report, no check-in ledger or deduplication method. Intent categories may overlap and are not counts of introductions, investments, hires or outcomes completed. Opening-day post reported7000+registered/113countries, a different snapshot; use the later post-event7200+/2048/93 consistently rather than mixing countries from both.",
+      "openingSnapshot": {
+        "source": "https://x.com/SuperteamAU/status/2107298895881515150",
+        "publishedDate": "2026-10-06",
+        "registrations": 7000,
+        "registrationsOperator": ">",
+        "countries": 113,
+        "status": "earlier_snapshot_not_for_postevent_total"
+      },
+      "officialGallery": {
+        "url": "https://singapore.solanasummit.org/#photos",
+        "source": "https://singapore.solanasummit.org/",
+        "photos": 234,
+        "categories": {
+          "aroundTheFloor": 44,
+          "onTheStage": 140,
+          "frontierTrading": 50
+        },
+        "status": "Official page exposes post-event gallery and category counts; individual asset URLs require HTML/JS gallery extraction."
+      },
+      "eventArtUrl": "https://images.lumacdn.com/uploads/5a/64f55804-0883-4175-827c-79bd13c11951.png",
+      "organizerAvatarUrl": "https://images.lumacdn.com/uploads/ak/2af8cf87-6dd1-4116-9c91-83ed026a7a86.png",
+      "eventArtSource": "Official Luma cover link1 and avatar link2",
+      "additionalOfficialArtwork": [
+        "https://images.lumacdn.com/uploads/73/397cadfe-f620-4ab8-b039-0a4654d646fa.png",
+        "https://images.lumacdn.com/uploads/m8/0de7c0aa-5cc4-426e-a964-b45913cc1c84.png",
+        "https://images.lumacdn.com/uploads/03/3b398b8a-4a5f-4e6a-ac25-8620cca93b5b.png"
+      ],
+      "recapAttachedAsset": {
+        "imageUrl": "https://pbs.twimg.com/media/HULYGPta8AAXSN7.jpg?name=large&format=webp",
+        "source": "https://x.com/SuperteamAU/status/2108485183045521427",
+        "status": "Asset attached to official recap; visual inspection needed before calling it an event photograph rather than statistics artwork."
+      },
+      "programmedParticipants": [
+        {
+          "name": "Lily Liu",
+          "role": "President, Solana Foundation"
+        },
+        {
+          "name": "Balaji Srinivasan",
+          "role": "Founder, Network School"
+        },
+        {
+          "name": "Mert",
+          "role": "Founder, Helius"
+        },
+        {
+          "name": "Alex Svanevik",
+          "role": "Co-founder and CEO, Nansen"
+        },
+        {
+          "name": "Chris Chung",
+          "role": "CEO and Co-founder, Titan"
+        },
+        {
+          "name": "Kha Nguyen",
+          "role": "CEO and Co-founder, Birdeye"
+        },
+        {
+          "name": "Paul Jan Reijn",
+          "role": "Co-founder and General Counsel, Spout"
+        },
+        {
+          "name": "Max",
+          "role": "CEO, Melee"
+        },
+        {
+          "name": "Arpit",
+          "role": "Head of Business, Revenue and Partnerships, Credible"
+        },
+        {
+          "name": "Anh Tran",
+          "role": "Superteam Black; kickoff and Consumer Day host"
+        }
+      ],
+      "participantSource": "https://singapore.solanasummit.org/",
+      "participantLimitations": "Official agenda/speaker roster. Label as speakers or lineup, not independently verified attendees or completed meetings. Do not use the page's animated zero-value expected-attendee counters as real measurements.",
+      "recommendedCaption": "Solana Summit Singapore · 6 October 2026 · Co-hosted by Superteam Black, Singapore and Australia",
+      "photoDownloadStatus": "Root asked to extract official gallery URLs and download cover via its approved network path; child did not initiate another potentially blocking network-approval flow."
+    }
+  ],
+  "downloadManifest": [
+    {
+      "url": "https://images.lumacdn.com/uploads/5a/64f55804-0883-4175-827c-79bd13c11951.png",
+      "suggestedPath": "public/events/solana-summit-singapore.png",
+      "kind": "official_event_cover",
+      "source": "https://luma.com/solana-summit-singapore-2026?lm_source=embed",
+      "status": "url_verified_download_pending"
+    },
+    {
+      "url": "https://images.lumacdn.com/uploads/ak/2af8cf87-6dd1-4116-9c91-83ed026a7a86.png",
+      "suggestedPath": "public/events/solana-summit-logo.png",
+      "kind": "official_calendar_avatar",
+      "source": "https://luma.com/solana-summit-singapore-2026?lm_source=embed",
+      "status": "url_verified_download_pending"
+    }
+  ],
+  "downloadedGalleryPhotos": [
+    {
+      "url": "https://singapore.solanasummit.org/events/singapore/recap/photos/floor-9646.webp",
+      "localPath": "/events/singapore-photo-1.webp",
+      "source": "https://singapore.solanasummit.org/#photos",
+      "verified": "Downloaded and visually inspected official gallery photo"
+    },
+    {
+      "url": "https://singapore.solanasummit.org/events/singapore/recap/photos/stage-18.webp",
+      "localPath": "/events/singapore-photo-2.webp",
+      "source": "https://singapore.solanasummit.org/#photos",
+      "verified": "Downloaded and visually inspected official gallery photo"
+    }
+  ],
+  "revision5Correction": {
+    "London": {
+      "registered": 150,
+      "attended": "100+",
+      "source": "User/organizer confirmation, 26 November 2026",
+      "descriptionSource": "https://luma.com/zpm2ei66",
+      "note": "Public Luma still says 150 Went. Organizer-confirmed registration and attendance are now used explicitly; not inferred from that public counter."
+    },
+    "SingaporeGallery": [
+      {
+        "source": "https://singapore.solanasummit.org/events/singapore/recap/photos/floor-9633.webp",
+        "local": "/events/singapore-crowd-1.webp"
+      },
+      {
+        "source": "https://singapore.solanasummit.org/events/singapore/recap/photos/floor-9586.webp",
+        "local": "/events/singapore-crowd-2.webp"
+      }
+    ]
+  }
+}

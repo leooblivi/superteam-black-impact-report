@@ -1,0 +1,143 @@
+{
+  "observedDate": "2026-11-25",
+  "status": "complete",
+  "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
+  "dataSource": "collection://fd588a92-5a66-4bae-b16e-00685686ea01",
+  "catalogEntries": 42,
+  "activeEntries": 41,
+  "pausedEntries": [
+    "Pando Outsourcing"
+  ],
+  "currency": "USD",
+  "creditCapsSubtotal": 64000,
+  "displayLabel": "Up to $64K in listed credits per eligible team",
+  "meaning": "Sum of explicitly priced team credit caps in the active catalog. Eligibility, usage and service terms apply. This is neither a guaranteed grant nor a redeemed amount.",
+  "formula": "25000 + 25000 + 1000 + 6000 + 5000 + 2000 = 64000",
+  "included": [
+    {
+      "provider": "AWS",
+      "amount": 25000,
+      "basis": "AWS Activate credit cap for eligible teams",
+      "source": "https://app.notion.com/de09aa85ac8346fd9f3be3e1dbaa9a07"
+    },
+    {
+      "provider": "Alchemy",
+      "amount": 25000,
+      "basis": "RPC credits; usage-dependent cap",
+      "source": "https://app.notion.com/e2884b3974ca4713a72f94ee4065c292"
+    },
+    {
+      "provider": "Alchemy",
+      "amount": 1000,
+      "basis": "Gas sponsorship credits; distinct from RPC credits",
+      "source": "https://app.notion.com/e2884b3974ca4713a72f94ee4065c292"
+    },
+    {
+      "provider": "Triton",
+      "amount": 6000,
+      "basis": "Up to $1,000 monthly RPC credits for six months",
+      "source": "https://app.notion.com/a45d698de1b64fdcac8a5dd02bbe54c1"
+    },
+    {
+      "provider": "Deel",
+      "amount": 5000,
+      "basis": "Credit cap, covering at most three months of EOR or COR",
+      "source": "https://app.notion.com/03e34a7daab14f218624a524720518cd"
+    },
+    {
+      "provider": "Outlaw",
+      "amount": 2000,
+      "basis": "Legal-service credit; percentage discount not valued or included",
+      "source": "https://app.notion.com/5f6118f9279e46eeab3957d3944595f9"
+    }
+  ],
+  "excludedExplicitAmounts": [
+    {
+      "provider": "Elfa AI",
+      "amount": 500,
+      "unit": "USD per builder",
+      "reason": "Different denominator: per builder rather than per team. Display separately.",
+      "source": "https://app.notion.com/3bf1b9df1f24807d945cfb38d8b68ea7"
+    },
+    {
+      "provider": "Uniblock",
+      "amount": 10000,
+      "reason": "Additional startup-program credits require a separate application. Base six-month plan has no stated dollar value.",
+      "source": "https://app.notion.com/3981b9df1f24801d95c5cce0b6c124ca"
+    },
+    {
+      "provider": "QuickNode",
+      "amount": 5988,
+      "unit": "USD per account",
+      "reason": "One-year Scale Plan face value, not a USD credit allowance.",
+      "source": "https://app.notion.com/3f81b9df1f2480898cb1caf33566805f"
+    },
+    {
+      "provider": "Helius",
+      "amount": 4000,
+      "approximate": true,
+      "reason": "Approximate plan face value, with alternative durations; count at most one option if valued separately.",
+      "source": "https://app.notion.com/bc806e6bec5845b7ac00e345688d19e4"
+    },
+    {
+      "provider": "Birdeye Data Services",
+      "amount": 1500,
+      "formula": "3 months * $500/month",
+      "reason": "Plan face value rather than credits.",
+      "source": "https://app.notion.com/b10cf15dd94e46178507b1f95c6aae65"
+    },
+    {
+      "provider": "MagicBlock",
+      "amount": 5000,
+      "reason": "Usage-based rebate, not an upfront credit.",
+      "source": "https://app.notion.com/4cd8a854f2d244819b954bc1e7ac96d2"
+    },
+    {
+      "provider": "Reap",
+      "amount": 3000,
+      "reason": "Cashback incentives contingent on card activity.",
+      "source": "https://app.notion.com/d191cf154cbe4e87b39fa22eac171b66"
+    },
+    {
+      "provider": "Primary Labs",
+      "amount": 3000,
+      "reason": "Readiness-assessment face value; distinct $10K advisory discount also excluded.",
+      "source": "https://app.notion.com/3f81b9df1f2480c0aee4fd601ac8df5e"
+    },
+    {
+      "provider": "Meteora",
+      "amount": 10000,
+      "approximate": true,
+      "reason": "Approximate legal consultation/service value for selected teams.",
+      "source": "https://app.notion.com/8e61e874802e4758808da90e787bad3f"
+    },
+    {
+      "provider": "Blueshift",
+      "amountRange": [
+        3000,
+        5000
+      ],
+      "reason": "Architecture-audit service face value, not a credit.",
+      "source": "https://app.notion.com/9f3e605273d44d719312d2674cf61152"
+    },
+    {
+      "provider": "Adevar Labs",
+      "amount": 9000,
+      "approximate": true,
+      "reason": "Illustrative savings from a percentage discount; depends on purchased audit scope.",
+      "source": "https://app.notion.com/11e4ce0609e7455c9727eae8c03b3a5c"
+    }
+  ],
+  "unvaluedBenefits": "Percentage discounts, unspecified credits (v12), mentorship, introductions, distribution and unpriced free plans remain unvalued. Providers with both cash caps and discounts are not counted twice.",
+  "publishedCatalogTotal": null,
+  "legacyCapacityClaim": {
+    "amount": 13037000,
+    "status": "not_current_Notion_published_total",
+    "reason": "Legacy workbook capacity depended on a 50-team assumption. Current public Notion catalog does not publish an equivalent aggregate USD total."
+  },
+  "optionalPlanFaceValueSubtotal": {
+    "amount": 11488,
+    "formula": "5988 + 4000 + 1500",
+    "meaning": "Separately stated plan values, mixed account/team scopes and one approximate value. Do not silently merge into the credit-only subtotal."
+  }
+}

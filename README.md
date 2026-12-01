@@ -1,35 +1,38 @@
-# Superteam Black — Q3 2026
+# Superteam Black Impact Report
 
-An English-language quarterly report for 1 July–30 September 2026. The interface retains the original monochrome typography, chrome illustration and local fonts while reducing the report to program results, team milestones, the cohort and partners.
+An interactive report for **1 July–25 November 2026**. Next.js15, React19, static export; no database or environment secrets required.
 
-## Run
+Live: https://superteam-black-impact-report.vercel.app/
+
+Private repository: https://github.com/leooblivi/superteam-black-impact-report
+
+## Local development
+
+Use Node.js24 and pnpm10.19.0.
 
 ```sh
+corepack enable
 pnpm install --frozen-lockfile
 pnpm dev
 ```
 
-`pnpm build` exports the static site to `out/`. Both `/` and `/q32026report/` display the report.
+Open http://127.0.0.1:3000. Validate and export:
 
-## Edit the report
+```sh
+node scripts/verify-impact.mjs
+pnpm build
+```
 
-The curated public content is in `app/q3-data.json`. Each team milestone has an event date, original announcement link, optional corroborating link, and any source-access qualification. Team profiles and current context are separate from quarterly milestones. The supporting research records are in `research/`.
+Build output is out/. Routes /, /impact2026/ and /q32026report/ show the current report.
 
-`node scripts/verify-q3.mjs` checks roster coverage, quarterly dates, original STB post timestamps, asset presence, and exclusion of internal source columns or signed asset URLs.
+## Handoff
 
-## Coverage
+Read [CONTINUE-HERE.md](CONTINUE-HERE.md) for source files, design and evidence rules. [DEPLOYMENT.md](DEPLOYMENT.md) identifies the existing Vercel project. Publishing the repository on1December2026 does not extend the reporting window beyond25November.
 
-- 37 profiles from the supplied public Notion roster, reviewed 25 November 2026.
-- 28 dated Q3 milestones across 19 teams; missing evidence is stated rather than interpreted as no activity.
-- 16 located official Superteam Black announcements: one cumulative perks milestone, four partner-support announcements, six media features and five cohort welcomes. This is a partial public timeline, not an exhaustive quarterly activity count.
-- `$1M+ perks redeemed` is cumulative as of 24 September, not Q3-only redemption.
-- 37 partner logos, including Pando Infinity confirmed by the report owner; 36 cohort logos from exact Notion attachments. All Perps remains pending the owner's logo.
-- Trepa's discontinuation is recorded as a status update. Forward-looking plans, Q4 releases, cumulative metrics and single-day metrics are explicitly distinguished.
+The report contains37cohort teams,63dated milestones,57numeric measures,40curated public mentions/replies,12dated perk updates,12mentors, London/Singapore event sections, and The Index Podcast (8period interviews plus5earlier interviews).
 
-The original workbook's undated funding, catalog and mentor totals are not quarterly results. The original raw workbook/contact columns are not shipped in the new app.
+The hero50+STBvideos and50+supportannouncements are owner-supplied totals; the curated media inventories are not exhaustive. Keep funding, payment volume, cumulative trading counters and audiences as separate measures.
 
-## Validation
+## Deploy
 
-Production build and content/asset checks pass. Earlier browser inspection confirmed the initial Q3 desktop composition. Final browser interaction and responsive checks could not be repeated after the account change because local browser access was unavailable in the chat.
-
-The Site in `.openai/hosting.json` belongs to the current account. The previous account's Site is preserved separately in the original checkout.
+vercel.json runs pnpm build and serves out/. Keep the existing Vercel project and domain. Once the Git connection is enabled, main is the production branch; verify deployment status before treating a push as live. Use branches and pull requests for further work. Repository access and Vercel dashboard access are separate.

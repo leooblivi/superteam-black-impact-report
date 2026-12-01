@@ -1,0 +1,48 @@
+[
+  {
+    "name": "Altitude",
+    "sourceUrl": "https://app.notion.com/39e1b9df1f24804ebbafd24c857f003b",
+    "status": "resolved",
+    "localPath": "/logos/partners/altitude.png",
+    "target": "public/logos/partners/altitude.png",
+    "type": "provided_public_notion_logo",
+    "partnerStatus": "Active"
+  },
+  {
+    "name": "Li.Fi",
+    "sourceUrl": "https://app.notion.com/3c31b9df1f24809d8338e2f9527cf7dd",
+    "status": "resolved",
+    "localPath": "/logos/partners/li-fi.png",
+    "target": "public/logos/partners/li-fi.png",
+    "type": "provided_public_notion_logo",
+    "partnerStatus": "Active"
+  },
+  {
+    "name": "Sunrise",
+    "sourceUrl": "https://app.notion.com/3f81b9df1f2480a8b5a7d712655f2f7b",
+    "status": "resolved",
+    "localPath": "/logos/partners/sunrise.png",
+    "target": "public/logos/partners/sunrise.png",
+    "type": "provided_public_notion_logo",
+    "partnerStatus": "Active"
+  },
+  {
+    "name": "Superteam Talent",
+    "sourceUrl": "https://app.notion.com/4091b9df1f2481dcbe01ea088e3cf94a",
+    "status": "resolved",
+    "localPath": "/logos/partners/superteam-talent.png",
+    "target": "public/logos/partners/superteam-talent.png",
+    "type": "provided_public_notion_logo",
+    "partnerStatus": "Active"
+  },
+  {
+    "name": "CD Security",
+    "url": "https://cdsecurity.io/img/icon-logo.png",
+    "sourceUrl": "https://app.notion.com/4101b9df1f2481b69324c510b829b7a9",
+    "status": "resolved",
+    "localPath": "/logos/partners/cd-security.png",
+    "target": "public/logos/partners/cd-security.png",
+    "type": "provided_public_notion_logo",
+    "partnerStatus": "Active"
+  }
+]

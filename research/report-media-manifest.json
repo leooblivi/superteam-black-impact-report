@@ -1,0 +1,142 @@
+{
+  "photos": [
+    {
+      "id": "london-gathering-3",
+      "localPath": "/media/photos/london-gathering-3.webp",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "imageSource": "https://pbs.twimg.com/media/HXKk7cxWIAAzNFm.jpg?name=large&format=webp",
+      "bytes": 145868,
+      "status": "downloaded"
+    },
+    {
+      "id": "london-gathering-4",
+      "localPath": "/media/photos/london-gathering-4.webp",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "imageSource": "https://pbs.twimg.com/media/HXKk7cxXcAAVnrQ.jpg?name=large&format=webp",
+      "bytes": 200698,
+      "status": "downloaded"
+    },
+    {
+      "id": "london-gathering-1",
+      "localPath": "/media/photos/london-gathering-1.webp",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "imageSource": "https://pbs.twimg.com/media/HXKk7cwWYAAeK0-.jpg?name=large&format=webp",
+      "bytes": 216516,
+      "status": "downloaded"
+    },
+    {
+      "id": "london-gathering-2",
+      "localPath": "/media/photos/london-gathering-2.webp",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "imageSource": "https://pbs.twimg.com/media/HXKk7cwWsAA2Epg.jpg?name=large&format=webp",
+      "bytes": 238722,
+      "status": "downloaded"
+    }
+  ],
+  "videos": [
+    {
+      "id": "london-recap-film-video-0",
+      "localPath": "/media/videos/london-recap-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2124098979147427880",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2124098625756418048/img/Kbxi1UIg7kXOYAXy.jpg?name=small&format=webp",
+      "bytes": 29494,
+      "status": "downloaded"
+    },
+    {
+      "id": "neutral-founder-film-video-0",
+      "localPath": "/media/videos/neutral-founder-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2113140728117514727",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2113140377129803777/img/U5wNXbyMippNSGDY.jpg?name=small&format=webp",
+      "bytes": 28482,
+      "status": "downloaded"
+    },
+    {
+      "id": "altitude-founder-film-video-0",
+      "localPath": "/media/videos/altitude-founder-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2110403974012731734",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2110403670995255296/img/tGiKFTptTs1Y5Zh_.jpg?name=small&format=webp",
+      "bytes": 28552,
+      "status": "downloaded"
+    },
+    {
+      "id": "star-founder-film-video-0",
+      "localPath": "/media/videos/star-founder-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2103371592734847399",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2103371288496746497/img/JTvTGpboSeDek96d.jpg?name=small&format=webp",
+      "bytes": 27974,
+      "status": "downloaded"
+    },
+    {
+      "id": "perks-redemption-1m-video-0",
+      "localPath": "/media/videos/perks-redemption-1m-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2103053858910113979",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2103036126365945856/img/WeMsFvuRIwoHQ2w6.jpg?name=small&format=webp",
+      "bytes": 23776,
+      "status": "downloaded"
+    },
+    {
+      "id": "titan-founder-story-video-0",
+      "localPath": "/media/videos/titan-founder-story-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2101702825537577333",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2101701987041738752/img/e9qLaQxUZE0nlIj2.jpg?name=small&format=webp",
+      "bytes": 27602,
+      "status": "downloaded"
+    },
+    {
+      "id": "sendai-founder-story-video-0",
+      "localPath": "/media/videos/sendai-founder-story-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2100971416669786540",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2100970989693906944/img/oRIbJj5PezF4kDX1.jpg?name=small&format=webp",
+      "bytes": 17222,
+      "status": "downloaded"
+    },
+    {
+      "id": "blueshift-education-video-0",
+      "localPath": "/media/videos/blueshift-education-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2100147657125892096/img/S8YQQfiLQaSkOQCz.jpg?name=small&format=webp",
+      "bytes": 26014,
+      "status": "downloaded"
+    },
+    {
+      "id": "birdeye-partner-feature-video-0",
+      "localPath": "/media/videos/birdeye-partner-feature-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2098772203491955177",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2098771702058737664/img/AxWbmAlxw0pI5wfC.jpg?name=small&format=webp",
+      "bytes": 28480,
+      "status": "downloaded"
+    },
+    {
+      "id": "melee-founder-film-video-0",
+      "localPath": "/media/videos/melee-founder-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2091052400115437810",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2091052355324346368/img/oMNFz58Y_obST1iR.jpg?name=small&format=webp",
+      "bytes": 33108,
+      "status": "downloaded"
+    },
+    {
+      "id": "spout-founder-film-video-0",
+      "localPath": "/media/videos/spout-founder-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2092279580031881308",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2092279288246755328/img/nppvXMCyq1YuCW8w.jpg?name=small&format=webp",
+      "bytes": 14864,
+      "status": "downloaded"
+    },
+    {
+      "id": "solana-misfits-series-video-0",
+      "localPath": "/media/videos/solana-misfits-series-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2091051336871838141",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2091051242302947328/img/7_wddioue0nWQ-lK.jpg?name=small&format=webp",
+      "bytes": 13464,
+      "status": "downloaded"
+    },
+    {
+      "id": "summit-founder-invite-film-video-0",
+      "localPath": "/media/videos/summit-founder-invite-film-video-0.webp",
+      "source": "https://x.com/SuperteamBlack/status/2102225959420322153",
+      "imageSource": "https://pbs.twimg.com/amplify_video_thumb/2102225138389483520/img/nSv2VOwzXMULFKMQ.jpg?name=small&format=webp",
+      "bytes": 4756,
+      "status": "downloaded"
+    }
+  ]
+}

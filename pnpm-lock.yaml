@@ -20,6 +20,9 @@ importers:
       react-dom:
         specifier: 19.1.4
         version: 19.1.4(react@19.1.4)
+      three:
+        specifier: 0.180.0
+        version: 0.180.0
 
 packages:
 
@@ -323,6 +326,9 @@ packages:
       babel-plugin-macros:
         optional: true
 
+  three@0.180.0:
+    resolution: {integrity: sha512-o+qycAMZrh+TsE01GqWUxUIKR1AL0S8pq7zDkYOQw8GqfX8b8VoCKYUoHbhiX5j+7hr8XsuHDVU6+gkQJQKg9w==}
+
   tslib@2.8.1:
     resolution: {integrity: sha512-oJFu94HQb+KVduSUQL7wnpmqnfmLsOA/nAh6b6EH0wCEoK0/mPeXU6c3wKDV83MkOuHPRHtSXKKU99IBazS/2w==}
 
@@ -554,5 +560,7 @@ snapshots:
     dependencies:
       client-only: 0.0.1
       react: 19.1.4
+
+  three@0.180.0: {}
 
   tslib@2.8.1: {}

@@ -1,2 +1,2 @@
-import Report from '../quarterly';
+import Report from '../impact';
 export default Report;

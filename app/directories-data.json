@@ -1,0 +1,736 @@
+{
+  "mentorSource": "https://app.notion.com/p/3621b9df1f2480bca937f96a43355fab",
+  "mentorTotal": 40,
+  "mentors": [
+    {
+      "id": "chase-barker",
+      "name": "Chase Barker",
+      "role": "Founder Ecosystem Growth",
+      "org": "Solana",
+      "source": "https://app.notion.com/p/0da19d3a605e4a1595eb67ea29e188d1?pvs=204",
+      "x": "https://x.com/therealchaseeb",
+      "portrait": "/mentor-portraits/chase-barker.img",
+      "expertise": [
+        "Growth",
+        "Scaling",
+        "Engineering"
+      ]
+    },
+    {
+      "id": "matthew-osofisan",
+      "name": "Matthew Osofisan",
+      "role": "Head of Product Marketing",
+      "org": "Solana Foundation",
+      "source": "https://app.notion.com/p/336c3d3064ed4927a1521dd9004e0d5e?pvs=204",
+      "x": "https://x.com/yo_itsmatt",
+      "portrait": "/mentor-portraits/matthew-osofisan.img",
+      "expertise": [
+        "Product marketing"
+      ]
+    },
+    {
+      "id": "lachlan-breakey",
+      "name": "Lachlan Breakey",
+      "role": "Managing Partner",
+      "org": "Kosmos Ventures",
+      "source": "https://app.notion.com/p/3951b9df1f2480648b4bc50bcf3fccbb?pvs=204",
+      "x": "https://x.com/BreakeyLachlan",
+      "portrait": "/mentor-portraits/lachlan-breakey.img",
+      "expertise": [
+        "Token launch",
+        "Strategy",
+        "Fundraising"
+      ]
+    },
+    {
+      "id": "alan",
+      "name": "Alan",
+      "role": "Web3 Business Development",
+      "org": "AWS",
+      "source": "https://app.notion.com/p/4061b9df1f248068a585ea361fdd5c04?pvs=204",
+      "x": "https://x.com/alanawsweb3?s=11&t=t2gbCeGq-3C6MK2lsCxmHg",
+      "portrait": "/mentor-portraits/alan.img"
+    },
+    {
+      "id": "pranav-pandya",
+      "name": "Pranav Pandya",
+      "role": "Investment Principal",
+      "org": "Superscrypt",
+      "source": "https://app.notion.com/p/4091b9df1f2481d789d8f5c8530c0298?pvs=204",
+      "x": "https://x.com/0xPranav",
+      "portrait": "/mentor-portraits/pranav-pandya.img",
+      "expertise": [
+        "Fundraising",
+        "Scaling",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "mert",
+      "name": "Mert",
+      "role": "Co-founder & CEO",
+      "org": "Helius",
+      "source": "https://app.notion.com/p/5423b0c5207b4119918ea250111ec889?pvs=204",
+      "x": "https://x.com/mert",
+      "portrait": "/mentor-portraits/mert.img",
+      "expertise": [
+        "Infra",
+        "Podcast"
+      ]
+    },
+    {
+      "id": "seraphim",
+      "name": "Seraphim",
+      "role": "Special Situations / Risk",
+      "org": "Solana Foundation",
+      "source": "https://app.notion.com/p/71fed4d7ac6c451db0cd0c704f5c3528?pvs=204",
+      "x": "https://x.com/MacroMate8",
+      "portrait": "/mentor-portraits/seraphim.img",
+      "expertise": [
+        "Growth",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "malcolm",
+      "name": "Malcolm",
+      "role": "Business Development / LP Army",
+      "org": "Meteora",
+      "source": "https://app.notion.com/p/721413ef4ee2442184b306b4b7243fae?pvs=204",
+      "x": "https://x.com/0x_Malc",
+      "portrait": "/mentor-portraits/malcolm.img",
+      "expertise": [
+        "Growth",
+        "Community"
+      ]
+    },
+    {
+      "id": "marc-l",
+      "name": "Marc L",
+      "role": "Co-founder / Attorney",
+      "org": "Outlaw",
+      "source": "https://app.notion.com/p/7a79984cbe8c4e9581b9f86e16726633?pvs=204",
+      "x": "https://x.com/S0litude_0L",
+      "portrait": "/mentor-portraits/marc-l.img",
+      "expertise": [
+        "Legal",
+        "Token launch"
+      ]
+    },
+    {
+      "id": "kash-dhanda",
+      "name": "Kash Dhanda",
+      "role": "COO",
+      "org": "Jupiter",
+      "source": "https://app.notion.com/p/86343a371ec741658d15f07aae005e76?pvs=204",
+      "x": "https://x.com/kashdhanda",
+      "portrait": "/mentor-portraits/kash-dhanda.img",
+      "expertise": [
+        "Payment",
+        "Podcast",
+        "AMA"
+      ]
+    },
+    {
+      "id": "tuomas-holmberg",
+      "name": "Tuomas Holmberg",
+      "role": "Founder & CEO",
+      "org": "Collector Crypt",
+      "source": "https://app.notion.com/p/d779d22cfd0f4390bbd0ea2efb5b3d6a?pvs=204",
+      "x": "https://x.com/TuomHolmberg",
+      "portrait": "/mentor-portraits/tuomas-holmberg.img",
+      "expertise": [
+        "Growth",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "leonardo",
+      "name": "Leonardo",
+      "role": "Co-founder / Anchor Contributor",
+      "org": "Blueshift",
+      "source": "https://app.notion.com/p/e9664273a9a1400c9bd24f6b9a9eb6f1?pvs=204",
+      "x": "https://x.com/L0STE_",
+      "portrait": "/mentor-portraits/leonardo.img",
+      "expertise": [
+        "Dev shop",
+        "Developer",
+        "Educator"
+      ]
+    }
+  ],
+  "perksCatalog": {
+    "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
+    "totalEntries": 42,
+    "active": 41,
+    "paused": [
+      "Pando Outsourcing"
+    ],
+    "catalogAggregateDollarValue": null,
+    "conclusion": "No aggregate dollar valuation is published in the public directory. Individual credit caps, conditional rebates, fee discounts and services are not additive as redeemed value.",
+    "entries": [
+      {
+        "name": "Deel",
+        "source": "https://app.notion.com/03e34a7daab14f218624a524720518cd",
+        "status": "Active",
+        "type": "Service",
+        "category": "Operations",
+        "summary": "Up to $5,000 in Deel credits, credits can cover a maximum of 3 months of Employer of Record (EOR) or Contractor of Record (COR) services"
+      },
+      {
+        "name": "RedotPay",
+        "source": "https://app.notion.com/0eeff4719b2d4105b3c3fde32a49342d",
+        "status": "Active",
+        "type": "Service",
+        "category": "Payments",
+        "summary": "Free team cards, plus RedotPay Connect access."
+      },
+      {
+        "name": "Adevar Labs",
+        "source": "https://app.notion.com/11e4ce0609e7455c9727eae8c03b3a5c",
+        "status": "Active",
+        "type": "Discount",
+        "category": "Security",
+        "summary": "30% off smart contract security audits."
+      },
+      {
+        "name": "v12",
+        "source": "https://app.notion.com/1f9ead0819b84e69aca198b2a72f53f5",
+        "status": "Active",
+        "type": "Credits",
+        "category": "Security",
+        "summary": "Free credits for AI-powered security reviews + continuous PR checks tailored for Solana codebases."
+      },
+      {
+        "name": "Raydium",
+        "source": "https://app.notion.com/244bec83d0ab4f3481c5e39dbff5e904",
+        "status": "Active",
+        "type": "Service",
+        "category": "Liquidity",
+        "summary": "Token launch + liquidity strategy support from Raydium, including pool configuration, AMM/CLMM setup, and office hours for teams"
+      },
+      {
+        "name": "Exo Technologies",
+        "source": "https://app.notion.com/3951b9df1f2480d393cef9093bcca749",
+        "status": "Active",
+        "type": "Service",
+        "category": "Dev Shops",
+        "summary": "50% off dedicated blockchain engineering + direct founder mentorship."
+      },
+      {
+        "name": "Uniblock",
+        "source": "https://app.notion.com/3981b9df1f24801d95c5cce0b6c124ca",
+        "status": "Active",
+        "type": null,
+        "category": "Infra",
+        "summary": "Production-grade blockchain infrastructure with unified RPC, APIs, and startup credits."
+      },
+      {
+        "name": "Solflare",
+        "source": "https://app.notion.com/3981b9df1f24808a967efaf5eb0f2c40",
+        "status": "Active",
+        "type": null,
+        "category": "Payments",
+        "summary": "Direct wallet integration support, mentorship, and ecosystem distribution."
+      },
+      {
+        "name": "Altitude",
+        "source": "https://app.notion.com/39e1b9df1f24804ebbafd24c857f003b",
+        "status": "Active",
+        "type": null,
+        "category": "Payments",
+        "summary": "Business banking, corporate cards, and global payments built for crypto-native teams."
+      },
+      {
+        "name": "Elfa AI",
+        "source": "https://app.notion.com/3bf1b9df1f24807d945cfb38d8b68ea7",
+        "status": "Active",
+        "type": "Credits",
+        "category": "AI",
+        "summary": "$500 worth of credits per builder"
+      },
+      {
+        "name": "Li.Fi",
+        "source": "https://app.notion.com/3c31b9df1f24809d8338e2f9527cf7dd",
+        "status": "Active",
+        "type": null,
+        "category": "Infra",
+        "summary": "40% discount on LI.FI transaction fees for a one-year period"
+      },
+      {
+        "name": "Orca",
+        "source": "https://app.notion.com/3c61b9df1f24803ca9d1f8b79c32ac15",
+        "status": "Active",
+        "type": null,
+        "category": "Liquidity",
+        "summary": "Concentrated liquidity setup, Whirlpool optimization, and direct strategy support from Orca contributors."
+      },
+      {
+        "name": "Vulsight",
+        "source": "https://app.notion.com/3cd1b9df1f248070ae32f34ad97fe3a0",
+        "status": "Active",
+        "type": null,
+        "category": "Security",
+        "summary": "Complimentary 1-day security review with a senior researcher + 15-20% off full security audits."
+      },
+      {
+        "name": "Goatfish",
+        "source": "https://app.notion.com/3d01b9df1f248034bf49cd49143cf927",
+        "status": "Active",
+        "type": null,
+        "category": "Video",
+        "summary": "20% off video creation + direct creative and storytelling support from Goatfish."
+      },
+      {
+        "name": "QuickNode",
+        "source": "https://app.notion.com/3f81b9df1f2480898cb1caf33566805f",
+        "status": "Active",
+        "type": null,
+        "category": "Infra",
+        "summary": "1 year of free QuickNode Scale Plan access ($5,988 per account), including 950M API credits, 250 requests/second, and an 8-hour support SLA."
+      },
+      {
+        "name": "Metaplex",
+        "source": "https://app.notion.com/3f81b9df1f24808f8413e89a57de3263",
+        "status": "Active",
+        "type": null,
+        "category": "Token Launches",
+        "summary": "Priority Spotlight token launch review, 1-on-1 strategy office hours with Clay Helms, direct Metaplex team access, Genesis Protocol support, and potential co-marketing."
+      },
+      {
+        "name": "Sunrise",
+        "source": "https://app.notion.com/3f81b9df1f2480a8b5a7d712655f2f7b",
+        "status": "Active",
+        "type": null,
+        "category": "Liquidity",
+        "summary": "Priority integration support for Sunrise-listed tokens, stocks, and RWAs, plus direct team access, liquidity mentorship, and potential co-marketing opportunities."
+      },
+      {
+        "name": "Primary Labs",
+        "source": "https://app.notion.com/3f81b9df1f2480c0aee4fd601ac8df5e",
+        "status": "Active",
+        "type": null,
+        "category": "Token Launches",
+        "summary": "Free TGE consultation, $3,000 readiness assessment, and $10,000 off full advisory covering CEX listings, market-maker negotiations, tokenomics, and launch strategy."
+      },
+      {
+        "name": "Superteam Talent",
+        "source": "https://app.notion.com/4091b9df1f2481dcbe01ea088e3cf94a",
+        "status": "Active",
+        "type": "Service",
+        "category": "Operations",
+        "summary": "Exclusive 15% recruitment success fee (vs. 20% standard), plus Solana-native talent sourcing, candidate shortlisting, Talent Spotlight access, and hiring support."
+      },
+      {
+        "name": "CD Security",
+        "source": "https://app.notion.com/4101b9df1f2481b69324c510b829b7a9",
+        "status": "Active",
+        "type": "Discount",
+        "category": "Security",
+        "summary": "15% off Web3 security audits and Web2 penetration testing, plus access to security guidance from senior researchers experienced in Solana and Rust."
+      },
+      {
+        "name": "Little Unusual",
+        "source": "https://app.notion.com/45e7cbfb184a4f808543cd38cbdad417",
+        "status": "Active",
+        "type": "Service",
+        "category": "Video",
+        "summary": "25% off creative services plus founder mentorship and guidance."
+      },
+      {
+        "name": "MagicBlock",
+        "source": "https://app.notion.com/4cd8a854f2d244819b954bc1e7ac96d2",
+        "status": "Active",
+        "type": "Credits",
+        "category": "Infra",
+        "summary": "Usage-based rebates uo to $5,000 for ER/PER and VRF fees."
+      },
+      {
+        "name": "Klipz",
+        "source": "https://app.notion.com/551001416e7b40f5bfe504a9eaa7e19e",
+        "status": "Active",
+        "type": "Service",
+        "category": "Video",
+        "summary": "Discounted creative production + mentorship for launch videos, short-form content, and storytelling/distribution support for Superteam Black teams."
+      },
+      {
+        "name": "Outlaw",
+        "source": "https://app.notion.com/5f6118f9279e46eeab3957d3944595f9",
+        "status": "Active",
+        "type": "Service",
+        "category": "Legal",
+        "summary": "Up to 90% off legal & advisory service plus $2,000 credit toward legal services and 1 hour consultation"
+      },
+      {
+        "name": "Pando Outsourcing",
+        "source": "https://app.notion.com/6061c1c97728484193ba2972ae34492f",
+        "status": "Paused",
+        "type": "Service",
+        "category": "Dev Shops",
+        "summary": "Free tech audit + 20% off discounted Dev Shop services."
+      },
+      {
+        "name": "Jupiter",
+        "source": "https://app.notion.com/8c19cf83e44e4a3c88aaa32a0d29a4eb",
+        "status": "Active",
+        "type": "Tool",
+        "category": "Data",
+        "summary": "Pro-2 API access (up to 6 months) + mentor session."
+      },
+      {
+        "name": "Meteora",
+        "source": "https://app.notion.com/8e61e874802e4758808da90e787bad3f",
+        "status": "Active",
+        "type": "Service",
+        "category": "Liquidity",
+        "summary": "~10K worth of Bedrock\u2019s legal consult plus direct Liquidity & DeFi strategy support from Meteora\u2019s Investor Relations lead"
+      },
+      {
+        "name": "EarlyEdge",
+        "source": "https://app.notion.com/8fc781cf5ea249229da4f3da8766b6e3",
+        "status": "Active",
+        "type": "Service",
+        "category": "Communications",
+        "summary": "Growth audit plus discounted growth retainer for cohort teams."
+      },
+      {
+        "name": "Airfoil",
+        "source": "https://app.notion.com/987909591da14fcc88b1c366595d556f",
+        "status": "Active",
+        "type": "Service",
+        "category": "Design",
+        "summary": "15% off UI/UX audit, with optional discounted ongoing retainer."
+      },
+      {
+        "name": "The Sense",
+        "source": "https://app.notion.com/98c44752c27943bfa78f9c653c9cad46",
+        "status": "Active",
+        "type": "Discount",
+        "category": "Video",
+        "summary": "25% off additional content and creative services for cohort teams."
+      },
+      {
+        "name": "Zellic",
+        "source": "https://app.notion.com/99ad6d822a28499b9819d5294b1661ff",
+        "status": "Active",
+        "type": "Discount",
+        "category": "Security",
+        "summary": "15% off smart contract security audits"
+      },
+      {
+        "name": "Blueshift",
+        "source": "https://app.notion.com/9f3e605273d44d719312d2674cf61152",
+        "status": "Active",
+        "type": "Service",
+        "category": "Dev Shops",
+        "summary": "Free architecture audit + 30% off Fractional CTO/Dev Shop."
+      },
+      {
+        "name": "Triton",
+        "source": "https://app.notion.com/a45d698de1b64fdcac8a5dd02bbe54c1",
+        "status": "Active",
+        "type": "Credits",
+        "category": "Infra",
+        "summary": "$6,000 in RPC credits for up to 6 months"
+      },
+      {
+        "name": "Humandone",
+        "source": "https://app.notion.com/a6b285fda52c4f6886fc60b14718af3f",
+        "status": "Active",
+        "type": "Service",
+        "category": "Design",
+        "summary": "Free Design Audit and 25% discount on Humandone services"
+      },
+      {
+        "name": "Birdeye Data Services",
+        "source": "https://app.notion.com/b10cf15dd94e46178507b1f95c6aae65",
+        "status": "Active",
+        "type": "Tool",
+        "category": "Data",
+        "summary": "3 months of Birdeye Business plan (valued at $500/month)"
+      },
+      {
+        "name": "Circulox",
+        "source": "https://app.notion.com/b37459f7ad9343668590fb3c15ee3e11",
+        "status": "Active",
+        "type": "Service",
+        "category": "Legal",
+        "summary": "20\u201325% off incorporation, compliance, and treasury ops support."
+      },
+      {
+        "name": "Helius",
+        "source": "https://app.notion.com/bc806e6bec5845b7ac00e345688d19e4",
+        "status": "Active",
+        "type": "Tool",
+        "category": "Infra",
+        "summary": "8 months of Business tier access or 4 months of Professional tier access for free (~$4,000 in value)"
+      },
+      {
+        "name": "Reap",
+        "source": "https://app.notion.com/d191cf154cbe4e87b39fa22eac171b66",
+        "status": "Active",
+        "type": "Service",
+        "category": "Payments",
+        "summary": "Free REAP Direct + $3,000 cashback incentives on business cards"
+      },
+      {
+        "name": "Para",
+        "source": "https://app.notion.com/d8803a2a3a8d49dc9658f5a042f8a67f",
+        "status": "Active",
+        "type": "Tool",
+        "category": "Infra",
+        "summary": "3 months free on any Para plan for new teams (plus a migration package for teams switching providers)"
+      },
+      {
+        "name": "AWS",
+        "source": "https://app.notion.com/de09aa85ac8346fd9f3be3e1dbaa9a07",
+        "status": "Active",
+        "type": "Credits",
+        "category": "Infra",
+        "summary": "Up to $25,000 in AWS Activate credits for eligible teams."
+      },
+      {
+        "name": "Squads",
+        "source": "https://app.notion.com/e15411c2e6e24fecb4657af80e29a3b8",
+        "status": "Active",
+        "type": "Tool",
+        "category": "Payments",
+        "summary": "12 months free Multisig Pro + Premium access to Altitude"
+      },
+      {
+        "name": "Alchemy",
+        "source": "https://app.notion.com/e2884b3974ca4713a72f94ee4065c292",
+        "status": "Active",
+        "type": "Credits",
+        "category": "Infra",
+        "summary": "Up to $25,000 RPC credits plus $1k gas sponsorship credits."
+      }
+    ],
+    "conflicts": [
+      "Airfoil short description says15%offUI/UXaudit; detail says25%. Confirmbeforepublishing exactdiscount."
+    ]
+  },
+  "artwork": {
+    "path": "/artwork/cohort-city-wide-v3.png",
+    "source": "https://www.pinterest.com/pin/1125477763157437164/",
+    "credit": "Pixtera Art reference, AI-extended panorama",
+    "promptRecord": "research/city-art-v3.json"
+  },
+  "creditSubtotal": {
+    "observedDate": "2026-11-25",
+    "status": "complete",
+    "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
+    "dataSource": "collection://fd588a92-5a66-4bae-b16e-00685686ea01",
+    "catalogEntries": 42,
+    "activeEntries": 41,
+    "pausedEntries": [
+      "Pando Outsourcing"
+    ],
+    "currency": "USD",
+    "creditCapsSubtotal": 64000,
+    "displayLabel": "Up to $64K in listed credits per eligible team",
+    "meaning": "Sum of explicitly priced team credit caps in the active catalog. Eligibility, usage and service terms apply. This is neither a guaranteed grant nor a redeemed amount.",
+    "formula": "25000 + 25000 + 1000 + 6000 + 5000 + 2000 = 64000",
+    "included": [
+      {
+        "provider": "AWS",
+        "amount": 25000,
+        "basis": "AWS Activate credit cap for eligible teams",
+        "source": "https://app.notion.com/de09aa85ac8346fd9f3be3e1dbaa9a07"
+      },
+      {
+        "provider": "Alchemy",
+        "amount": 25000,
+        "basis": "RPC credits; usage-dependent cap",
+        "source": "https://app.notion.com/e2884b3974ca4713a72f94ee4065c292"
+      },
+      {
+        "provider": "Alchemy",
+        "amount": 1000,
+        "basis": "Gas sponsorship credits; distinct from RPC credits",
+        "source": "https://app.notion.com/e2884b3974ca4713a72f94ee4065c292"
+      },
+      {
+        "provider": "Triton",
+        "amount": 6000,
+        "basis": "Up to $1,000 monthly RPC credits for six months",
+        "source": "https://app.notion.com/a45d698de1b64fdcac8a5dd02bbe54c1"
+      },
+      {
+        "provider": "Deel",
+        "amount": 5000,
+        "basis": "Credit cap, covering at most three months of EOR or COR",
+        "source": "https://app.notion.com/03e34a7daab14f218624a524720518cd"
+      },
+      {
+        "provider": "Outlaw",
+        "amount": 2000,
+        "basis": "Legal-service credit; percentage discount not valued or included",
+        "source": "https://app.notion.com/5f6118f9279e46eeab3957d3944595f9"
+      }
+    ],
+    "excludedExplicitAmounts": [
+      {
+        "provider": "Elfa AI",
+        "amount": 500,
+        "unit": "USD per builder",
+        "reason": "Different denominator: per builder rather than per team. Display separately.",
+        "source": "https://app.notion.com/3bf1b9df1f24807d945cfb38d8b68ea7"
+      },
+      {
+        "provider": "Uniblock",
+        "amount": 10000,
+        "reason": "Additional startup-program credits require a separate application. Base six-month plan has no stated dollar value.",
+        "source": "https://app.notion.com/3981b9df1f24801d95c5cce0b6c124ca"
+      },
+      {
+        "provider": "QuickNode",
+        "amount": 5988,
+        "unit": "USD per account",
+        "reason": "One-year Scale Plan face value, not a USD credit allowance.",
+        "source": "https://app.notion.com/3f81b9df1f2480898cb1caf33566805f"
+      },
+      {
+        "provider": "Helius",
+        "amount": 4000,
+        "approximate": true,
+        "reason": "Approximate plan face value, with alternative durations; count at most one option if valued separately.",
+        "source": "https://app.notion.com/bc806e6bec5845b7ac00e345688d19e4"
+      },
+      {
+        "provider": "Birdeye Data Services",
+        "amount": 1500,
+        "formula": "3 months * $500/month",
+        "reason": "Plan face value rather than credits.",
+        "source": "https://app.notion.com/b10cf15dd94e46178507b1f95c6aae65"
+      },
+      {
+        "provider": "MagicBlock",
+        "amount": 5000,
+        "reason": "Usage-based rebate, not an upfront credit.",
+        "source": "https://app.notion.com/4cd8a854f2d244819b954bc1e7ac96d2"
+      },
+      {
+        "provider": "Reap",
+        "amount": 3000,
+        "reason": "Cashback incentives contingent on card activity.",
+        "source": "https://app.notion.com/d191cf154cbe4e87b39fa22eac171b66"
+      },
+      {
+        "provider": "Primary Labs",
+        "amount": 3000,
+        "reason": "Readiness-assessment face value; distinct $10K advisory discount also excluded.",
+        "source": "https://app.notion.com/3f81b9df1f2480c0aee4fd601ac8df5e"
+      },
+      {
+        "provider": "Meteora",
+        "amount": 10000,
+        "approximate": true,
+        "reason": "Approximate legal consultation/service value for selected teams.",
+        "source": "https://app.notion.com/8e61e874802e4758808da90e787bad3f"
+      },
+      {
+        "provider": "Blueshift",
+        "amountRange": [
+          3000,
+          5000
+        ],
+        "reason": "Architecture-audit service face value, not a credit.",
+        "source": "https://app.notion.com/9f3e605273d44d719312d2674cf61152"
+      },
+      {
+        "provider": "Adevar Labs",
+        "amount": 9000,
+        "approximate": true,
+        "reason": "Illustrative savings from a percentage discount; depends on purchased audit scope.",
+        "source": "https://app.notion.com/11e4ce0609e7455c9727eae8c03b3a5c"
+      }
+    ],
+    "unvaluedBenefits": "Percentage discounts, unspecified credits (v12), mentorship, introductions, distribution and unpriced free plans remain unvalued. Providers with both cash caps and discounts are not counted twice.",
+    "publishedCatalogTotal": null,
+    "legacyCapacityClaim": {
+      "amount": 13037000,
+      "status": "not_current_Notion_published_total",
+      "reason": "Legacy workbook capacity depended on a 50-team assumption. Current public Notion catalog does not publish an equivalent aggregate USD total."
+    },
+    "optionalPlanFaceValueSubtotal": {
+      "amount": 11488,
+      "formula": "5988 + 4000 + 1500",
+      "meaning": "Separately stated plan values, mixed account/team scopes and one approximate value. Do not silently merge into the credit-only subtotal."
+    }
+  },
+  "event": {
+    "reviewed": "2026-11-25",
+    "status": "official_event_identity_art_and_date_verified",
+    "recommendedEvent": {
+      "name": "Superteam Black in London",
+      "lumaUrl": "https://luma.com/zpm2ei66",
+      "organizer": "Superteam Black",
+      "hosts": [
+        "Sunny @ Solana STB",
+        "Anh Tran",
+        "shek.dev"
+      ],
+      "city": "London, United Kingdom",
+      "date": "2026-11-14",
+      "time": "18:00\u201321:00 Europe/London",
+      "dateEvidenceStatus": "Primary visual confirmed by root: official Luma cover clearly reads NOVEMBER14 6:00PM. The Luma2026 event context establishes year2026. Three public event listings corroborate14November.",
+      "dateSources": [
+        "https://hashtagweb3.com/superteam",
+        "https://momentsapp.no/event/26f983da-1f11-4a8f-9877-5a52148bdf68",
+        "https://www.usepulse.club/conference/solana-breakpoint-2026"
+      ],
+      "venuePublicPrimary": "Register to See Address",
+      "venueSecondary": "The Broadcaster White City, 89 Wood Ln, London W12 7FX, UK (UsePulse listing; not exposed by primary Luma page)",
+      "relationshipToBreakpoint": "Official Luma explicitly describes a Superteam Black gathering as the ecosystem gathers in London for Breakpoint 2026. This establishes a Breakpoint-week side event, not photography from the main conference venue.",
+      "officialSourceEvidence": "Official Luma title is Superteam Black in London; presented by Superteam Black and hosted by Sunny, Anh and shek. Page says 150 Went, a platform counter rather than independently counted physical attendance.",
+      "eventArtUrl": "https://images.lumacdn.com/uploads/01/bea38c99-9c37-4f38-bc6a-3468bf65578c.jpg",
+      "eventArtTransformedUrl": "https://images.lumacdn.com/cdn-cgi/image/format%3Dauto%2Cfit%3Dcover%2Cdpr%3D2%2Cbackground%3Dwhite%2Cquality%3D75%2Cwidth%3D400%2Cheight%3D400/uploads/01/bea38c99-9c37-4f38-bc6a-3468bf65578c.jpg",
+      "eventArtSource": "Official Luma cover image link1, alt text Cover Image for Superteam Black in London",
+      "organizerAvatarUrl": "https://images.lumacdn.com/calendars/qe/25b9ebcd-e28c-497c-b748-003c52b19111.png",
+      "organizerAvatarSource": "Official Luma avatar link2, alt text Avatar for Superteam Black",
+      "artVisualInspectionStatus": "Root successfully downloaded and visually inspected the official cover; it reads NOVEMBER14 6:00PM. Event date confirmed from primary event artwork.",
+      "localArtPath": "/events/superteam-black-london.jpg",
+      "localArtFilesystemPath": "C:/Users/PC/OneDrive/Documents/ChatGPT/Superteam Black report/q3-2026-current-account/public/events/superteam-black-london.jpg",
+      "safeCaption": "Superteam Black in London \u00b7 14 November 2026 \u00b7 Breakpoint week",
+      "publicationCaption": "Photos published 15 November 2026 by Superteam Black",
+      "photoSource": "https://x.com/SuperteamBlack/status/2121939747761271224",
+      "photoPublishedDate": "2026-11-15",
+      "photoPostEvidence": "Official STB caption thanks cohort teams, mentors and partners for the Superteam Black Gathering, describes kicking off Breakpoint week in London and says See you at Breakpoint 2026.",
+      "photos": [
+        {
+          "imageUrl": "https://pbs.twimg.com/media/HXKk7cwWYAAeK0-.jpg?name=large&format=webp",
+          "existingLocalPath": "/media/photos/london-gathering-1.webp"
+        },
+        {
+          "imageUrl": "https://pbs.twimg.com/media/HXKk7cwWsAA2Epg.jpg?name=large&format=webp",
+          "existingLocalPath": "/media/photos/london-gathering-2.webp"
+        },
+        {
+          "imageUrl": "https://pbs.twimg.com/media/HXKk7cxWIAAzNFm.jpg?name=large&format=webp",
+          "existingLocalPath": "/media/photos/london-gathering-3.webp"
+        },
+        {
+          "imageUrl": "https://pbs.twimg.com/media/HXKk7cxXcAAVnrQ.jpg?name=large&format=webp",
+          "existingLocalPath": "/media/photos/london-gathering-4.webp"
+        }
+      ]
+    },
+    "differentEvent": {
+      "name": "Solana Breakpoint 2026",
+      "lumaUrl": "https://luma.com/breakpoint2026",
+      "officialWebsite": "https://solana.com/breakpoint",
+      "dateStart": "2026-11-15",
+      "dateEnd": "2026-11-17",
+      "venue": "Olympia, Hammersmith Rd, London W14 8UX, UK",
+      "organizer": "Solana Foundation",
+      "evidence": "Official Luma text explicitly states November15\u201317 atOlympiaLondon.",
+      "differentiation": "Do not relabel the four STB gathering photos as main-conference Olympia photos or swap in the conference logo as if it were this side event's artwork. The official STB gathering Luma artwork is the most direct match."
+    },
+    "accessNotes": [
+      "Public Luma page and image link targets read successfully with web tool.",
+      "Direct X403; STB original post evidence already preserved in stb-jul-nov.json and local mirrorHTML.",
+      "ChildPowerShell rawLuma fetch failedDNS andescalatedreadwasinterrupted. Rootsubsequentlydownloadedofficialcover andvisuallyconfirmed14November6PM; localArtPath nowconfirmed."
+    ]
+  }
+}

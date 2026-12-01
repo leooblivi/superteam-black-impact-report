@@ -1,0 +1,12 @@
+{
+  "status": "Generated and saved for composition review. Not integrated into live report.",
+  "method": "Built-in Imagegen, source reference only",
+  "reference": "research/miniature-city-reference.png",
+  "plannedAsset": "/artwork/cohort-neighborhood-v6b.png",
+  "asset": "/artwork/cohort-neighborhood-v6b.png",
+  "dimensions": [
+    1672,
+    941
+  ],
+  "inspection": "Four blocks with central square, continuous perimeter streets and rectilinear junctions. Varied buildings, courtyards and roof forms. Logo placement not started. Building count and orientations still need final mapping before any integration."
+}

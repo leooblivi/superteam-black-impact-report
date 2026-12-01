@@ -1,0 +1,13 @@
+{
+  "asset": "/artwork/cohort-city-v5.png",
+  "dimensions": [
+    1896,
+    830
+  ],
+  "method": "Built-in Imagegen edit of cohort-city-wide-v3.png. Real cohort directory logos remain separate interactive HTML elements.",
+  "requestedResolution": "4096 x 1792; two built-in requests returned 1896 x 830. Native 4K remains unavailable with the current tool. No false 4K label or resampled native-quality claim.",
+  "prompt": "Edit existing monochrome Japanese cyberpunk panorama; 31 blank front-facing billboard faces integrated into four facade tiers (8/8/8/7), crisp architectural detail, charcoal/silver, subtle lavender neon, no generated text or logos. Target 4096x1792. Second call requested resolution-only enhancement preserving every panel.",
+  "sourceReference": "https://www.pinterest.com/pin/1125477763157437164/",
+  "coordinates": "Measured panel interiors in original 1896x830 image, normalized to percentages; explicit width and height, no arbitrary skew.",
+  "animation": "CSS scan line, floating particles, transit lights and sign glow; respects reduced motion."
+}

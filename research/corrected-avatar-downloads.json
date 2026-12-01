@@ -1,0 +1,112 @@
+[
+  {
+    "name": "Crypto Fantasy League (CFL)",
+    "handle": "cfldotfun",
+    "url": "https://pbs.twimg.com/profile_images/1980666948850524160/SnrRHD2c_400x400.jpg",
+    "sourceUrl": "https://x.com/cfldotfun",
+    "readableSource": "https://www.nitter.gq/cfldotfun",
+    "localPath": "/logos/twitter/crypto-fantasy-league-cfl.jpg",
+    "target": "public/logos/twitter/crypto-fantasy-league-cfl.jpg",
+    "verifiedProfileTitle": "CFL (@cfldotfun) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Dabba",
+    "handle": "DabbaNetwork",
+    "url": "https://pbs.twimg.com/profile_images/2007070551794466816/oyRHMHr-_400x400.jpg",
+    "sourceUrl": "https://x.com/DabbaNetwork",
+    "readableSource": "https://www.nitter.gq/DabbaNetwork",
+    "localPath": "/logos/twitter/dabba.jpg",
+    "target": "public/logos/twitter/dabba.jpg",
+    "verifiedProfileTitle": "Dabba Network 🟨 (@DabbaNetwork) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Decharge",
+    "handle": "decharge__",
+    "url": "https://pbs.twimg.com/profile_images/2005992492207140864/aRpbC3dd_400x400.jpg",
+    "sourceUrl": "https://x.com/decharge__",
+    "readableSource": "https://www.nitter.gq/decharge__",
+    "localPath": "/logos/twitter/decharge.jpg",
+    "target": "public/logos/twitter/decharge.jpg",
+    "verifiedProfileTitle": "DeCharge (@decharge__) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Encifher",
+    "handle": "Encifherio",
+    "url": "https://pbs.twimg.com/profile_images/1939226375002505216/-MRO8pEx_400x400.jpg",
+    "sourceUrl": "https://x.com/Encifherio",
+    "readableSource": "https://www.nitter.gq/Encifherio",
+    "localPath": "/logos/twitter/encifher.jpg",
+    "target": "public/logos/twitter/encifher.jpg",
+    "verifiedProfileTitle": "encrypt.trade (@encifherio) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Joyride Exchange",
+    "handle": "joyrideexchange",
+    "url": "https://pbs.twimg.com/profile_images/1978999602754854912/eNduyLJg_400x400.jpg",
+    "sourceUrl": "https://x.com/joyrideexchange",
+    "readableSource": "https://www.nitter.gq/joyrideexchange",
+    "localPath": "/logos/twitter/joyride-exchange.jpg",
+    "target": "public/logos/twitter/joyride-exchange.jpg",
+    "verifiedProfileTitle": "Joyride (@JoyrideExchange) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Kormos",
+    "handle": "Kormos_fi",
+    "url": "https://pbs.twimg.com/profile_images/2019384026088325120/zvc_V9nz_400x400.jpg",
+    "sourceUrl": "https://x.com/Kormos_fi",
+    "readableSource": "https://www.nitter.gq/Kormos_fi",
+    "localPath": "/logos/twitter/kormos.jpg",
+    "target": "public/logos/twitter/kormos.jpg",
+    "verifiedProfileTitle": "Kormos (@Kormos_fi) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Lootgo",
+    "handle": "lootgo_official",
+    "url": "https://pbs.twimg.com/profile_images/1947490514921488384/TLSJg7Z5_400x400.jpg",
+    "sourceUrl": "https://x.com/lootgo_official",
+    "readableSource": "https://www.nitter.gq/lootgo_official",
+    "localPath": "/logos/twitter/lootgo.jpg",
+    "target": "public/logos/twitter/lootgo.jpg",
+    "verifiedProfileTitle": "LootGO (@lootgo_official) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Oro",
+    "handle": "orogoldapp",
+    "url": "https://pbs.twimg.com/profile_images/1969657711672328192/lKQYOFBV_400x400.jpg",
+    "sourceUrl": "https://x.com/orogoldapp",
+    "readableSource": "https://www.nitter.gq/orogoldapp",
+    "localPath": "/logos/twitter/oro.jpg",
+    "target": "public/logos/twitter/oro.jpg",
+    "verifiedProfileTitle": "Oro (@orogoldapp) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "SendAI",
+    "handle": "sendaifun",
+    "url": "https://pbs.twimg.com/profile_images/1868971583840149505/XKR-HnY8_400x400.jpg",
+    "sourceUrl": "https://x.com/sendaifun",
+    "readableSource": "https://www.nitter.gq/sendaifun",
+    "localPath": "/logos/twitter/sendai.jpg",
+    "target": "public/logos/twitter/sendai.jpg",
+    "verifiedProfileTitle": "SendAI (@sendaifun) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  },
+  {
+    "name": "Xitadel",
+    "handle": "xitadel_fi",
+    "url": "https://pbs.twimg.com/profile_images/1898962108039188481/wbiFIsTm_400x400.jpg",
+    "sourceUrl": "https://x.com/xitadel_fi",
+    "readableSource": "https://www.nitter.gq/xitadel_fi",
+    "localPath": "/logos/twitter/xitadel.jpg",
+    "target": "public/logos/twitter/xitadel.jpg",
+    "verifiedProfileTitle": "Xitadel (@xitadel_fi) | teapawt",
+    "verification": "Target account scoped profile-card avatar agrees with og:image metadata"
+  }
+]

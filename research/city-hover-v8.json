@@ -1,0 +1,16 @@
+{
+  "revision": 8,
+  "feature": "Monochrome city with per-building color reveal",
+  "base": "/artwork/cohort-neighborhood-v7-black.png",
+  "color": "/artwork/cohort-neighborhood-v7-all-logos.png",
+  "coordinateSpace": [
+    1914,
+    822
+  ],
+  "geometry": "app/city-buildings.json",
+  "projects": 31,
+  "method": "Code-native SVG luminance masks over existing generated artwork; front-building silhouettes subtract occlusion from back-building masks. Shared color image resource, opacity transition. No raster assets modified.",
+  "interaction": "Pointer enter or keyboard focus reveals only selected building. Pointer leave clears color. Click, Enter or Space opens project wins. Escape clears keyboard preview. Filtered projects excluded from hit testing. Reduced motion supported.",
+  "limitations": "Silhouettes manually traced; generated color and monochrome artworks have minor detail differences. Building borders may need future fine tuning at close zoom.",
+  "validation": "Production build/static export and evidence checks pass. Native Chrome verified default grayscale, Credible/Melee color, foreground occlusion, pointer-leave reset, correct Dabba wins click and monochrome after panel close. All31 project IDs/bounds verified; mobile not visually tested."
+}
