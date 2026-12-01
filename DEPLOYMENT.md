@@ -1,21 +1,29 @@
-# Vercel deployment — 26 November 2026
+# Vercel deployment
 
-Public production URL: https://superteam-black-impact-report.vercel.app/
+Live production: https://superteam-black-impact-report.vercel.app/
+GitHub: https://github.com/leooblivi/superteam-black-impact-report (private)
 
-- Team: Leonardo / leonardonguyen16 (`team_L9Xn5Xh6i7Mv44YxnGX5jQGF`).
-- Project: superteam-black-impact-report (`prj_LtAViUNcyk4QBQ9SxdTqUFZZz9Xu`).
-- Deployment: `dpl_nwyyDBp8TMeypRZBxH7UgB4Zaf87`, READY / production.
-- Immutable URL: https://superteam-black-impact-report-in9xb9rr2-leonardonguyen16.vercel.app/
-- Deployed the existing Next.js static export in `out/`: 196 files, 75,833,007 bytes, using the connected Vercel API. Framework setting is Other / null; there is no remote build, no Git integration, and no uploaded research/source files.
-- New report project is public (no Vercel authentication). Other projects were untouched.
-- Source includes uncommitted revision 9 work; no single commit represents this deployment. Preserve source checkpoint before editing.
-- Verified the public URL loads without login, hero and wins city at 390px viewport, and perks expand from 6 to 12 cards and collapse again. Viewport reset after QA.
-- Data verification passes: 37 teams, 63 wins, 57 metrics, 40 unique dated mentions, 31 city buildings.
+## Current workflow — 1 December 2026
 
-For updates, rebuild locally, upload each static output file by SHA1 through Vercel upload_file, then create_deployment for this exact team/project with target production and framework null. Do not redeploy the Git baseline or create another project. The Vercel CLI is installed through npx but is logged out; connected Vercel tools are authenticated. Credentials were never extracted.
+The existing Vercel project is connected to the GitHub repository above. Production branch: main. Pushes to main trigger production builds; other branches receive previews. Do not create a duplicate project or publish the old Q3 baseline.
 
-Local preview currently uses a Node static server on 127.0.0.1:3002 (Python preview stalled and was stopped). Local file changes need a fresh `pnpm build` to update `out/`.
+- Team: Leonardo / leonardonguyen16 (team_L9Xn5Xh6i7Mv44YxnGX5jQGF).
+- Project: superteam-black-impact-report (prj_LtAViUNcyk4QBQ9SxdTqUFZZz9Xu).
+- GitHub repository ID: 1479119921.
+- Node: 24.x; package manager: pnpm 10.19.0.
+- Install: pnpm install --frozen-lockfile.
+- Build: pnpm build.
+- Framework preset: Other (null), because this is a static Next.js export.
+- Output: out/. Configuration is committed in vercel.json.
+- No environment variables, database or secrets are required.
+- GitHub collaborators can edit the source. Vercel dashboard access is separate; collaborators may need a linked Vercel identity or team access if Vercel requests authorization for their commits.
 
-Latest production: dpl_9jGhiDKeQyiB54AC3AYHMSSiJQTD — user supplied hero totals50+STBvideos/50+supportannouncements. URL unchanged.
+Verify a deployment reaches READY and check the public URL after pushing. The reporting cutoff remains 25 November 2026.
 
-Revision10 production: dpl_FJuvPzf6SNx5jA8UVeXsKMSMruTL,209staticfiles. The Index Podcast13matchedinterviews(8period/5archive). Public URL unchanged; anchor#podcast.
+## Initial migration
+
+Commit 4c529eec18a502ea34468b9013a4b8818b570e53 contains the full current report, public assets, research and handoff. First Git-sourced production build: dpl_4EjW4NQ5FG72Vt6pcGRdwzrZefBH.
+
+Before Git integration, revision 10 was uploaded as 209 static files (dpl_FJuvPzf6SNx5jA8UVeXsKMSMruTL). That deployment remains a rollback reference. The previous manual upload workflow is superseded by Git deployments.
+
+The old .openai/hosting.json belongs to a legacy Sites project and is not the active host. Local code runs via pnpm dev on port 3000; an earlier port 3002 server served the exported out/ directory. Rebuild before using a static local server.
