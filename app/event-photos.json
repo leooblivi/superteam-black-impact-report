@@ -1,0 +1,185 @@
+{
+  "miami": [
+    {
+      "localPath": "/events/miami-community.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "Community members gathered for a group photo at the Miami Consumer Day event",
+      "caption": "The Miami community, together.",
+      "source": "/events/miami-community.webp",
+      "sourceLabel": "View photo"
+    },
+    {
+      "localPath": "/events/miami-superteam-usa.webp",
+      "width": 1536,
+      "height": 2048,
+      "alt": "Three Miami event attendees beside the Superteam USA display",
+      "caption": "Meeting the Superteam USA community.",
+      "source": "/events/miami-superteam-usa.webp",
+      "sourceLabel": "View photo"
+    },
+    {
+      "localPath": "/events/miami-group.webp",
+      "width": 1600,
+      "height": 1067,
+      "alt": "Consumer Day founders and builders gathered for a group photo in Miami",
+      "caption": "Consumer Day, together in Miami.",
+      "source": "https://gallery.xollective.co/solanaconsumerday2026/",
+      "sourceLabel": "Xollective by TAMZ"
+    },
+    {
+      "localPath": "/events/miami-stage.webp",
+      "width": 1024,
+      "height": 683,
+      "alt": "The Solana Consumer Day stage and event screens in Miami",
+      "caption": "The stage for Consumer Day and Demo Day.",
+      "source": "https://gallery.xollective.co/solanaconsumerday2026/",
+      "sourceLabel": "Xollective by TAMZ"
+    },
+    {
+      "localPath": "/events/miami-conversations.webp",
+      "width": 1024,
+      "height": 683,
+      "alt": "Consumer Day attendees talking together in a lounge area",
+      "caption": "Conversations beyond the stage.",
+      "source": "https://gallery.xollective.co/solanaconsumerday2026/",
+      "sourceLabel": "Xollective by TAMZ"
+    },
+    {
+      "localPath": "/events/miami-builders.webp",
+      "width": 1024,
+      "height": 683,
+      "alt": "Builders working and connecting at Solana Consumer Day",
+      "caption": "Builders connecting at Consumer Day.",
+      "source": "https://gallery.xollective.co/solanaconsumerday2026/",
+      "sourceLabel": "Xollective by TAMZ"
+    }
+  ],
+  "token2049": [
+    {
+      "localPath": "/events/token2049-founder.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "A founder presenting from the TOKEN2049 Singapore podium",
+      "caption": "From the cohort to the Startup Stage.",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "sourceLabel": "Event post"
+    },
+    {
+      "localPath": "/events/token2049-hawkfi.webp",
+      "width": 960,
+      "height": 1280,
+      "alt": "A HawkFi presenter speaking at the TOKEN2049 Singapore Startup Stage",
+      "caption": "HawkFi at TOKEN2049 Singapore.",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "sourceLabel": "Event post"
+    },
+    {
+      "localPath": "/events/token2049-founder-session.webp",
+      "width": 1600,
+      "height": 2133,
+      "alt": "A founder sharing a presentation at the TOKEN2049 Singapore podium",
+      "caption": "Founder stories from Singapore.",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "sourceLabel": "Event post"
+    },
+    {
+      "localPath": "/events/token2049-credible.webp",
+      "width": 1600,
+      "height": 1200,
+      "alt": "Credible presenting Modern Payments for Modern Businesses at the TOKEN2049 Singapore Startup Stage",
+      "caption": "Credible presenting modern payments for modern businesses.",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "sourceLabel": "Event post",
+      "wide": true
+    }
+  ],
+  "india": [
+    {
+      "localPath": "/events/india-cohort.webp",
+      "width": 1200,
+      "height": 641,
+      "alt": "Superteam Black perks, operators and mentors slide at Solana Summit India, shared in the SagaPad recap",
+      "caption": "The program and cohort, featured at Solana Summit India.",
+      "source": "https://x.com/sagapad_icm/status/2117916406754775534",
+      "sourceLabel": "SagaPad recap"
+    },
+    {
+      "localPath": "/events/india-stage.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "A panel discussion on the Solana Summit India stage, photographed in Sid's event reflections",
+      "caption": "Panels and conversations across the Solana ecosystem.",
+      "source": "https://x.com/sidisgame/status/2117361773150089356",
+      "sourceLabel": "Community recap"
+    }
+  ],
+  "unchained": [
+    {
+      "localPath": "/events/unchained-conversation.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "The ecosystem-building panel on the Unchained Summit Vietnam stage",
+      "caption": "Building the ecosystem, together.",
+      "source": "https://x.com/UnchainedSummit/status/2060274323202740549",
+      "sourceLabel": "Organizer recap"
+    },
+    {
+      "localPath": "/events/unchained-panel.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "Panelists in conversation at Unchained Summit Vietnam",
+      "caption": "Perspectives on developer growth and adoption.",
+      "source": "https://x.com/UnchainedSummit/status/2060274323202740549",
+      "sourceLabel": "Organizer recap"
+    },
+    {
+      "localPath": "/events/unchained-speakers.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "The Unchained Summit Vietnam ecosystem panel speakers together on stage",
+      "caption": "The voices behind the conversation.",
+      "source": "https://x.com/UnchainedSummit/status/2060274323202740549",
+      "sourceLabel": "Organizer recap"
+    }
+  ],
+  "conviction": [
+    {
+      "localPath": "/events/conviction-discussion.webp",
+      "width": 1200,
+      "height": 914,
+      "alt": "Speakers at the Conviction panel on tokenization and global capital markets",
+      "caption": "The tokenization panel at Conviction.",
+      "source": "https://x.com/SaigonButcher/status/2090455276042518589",
+      "sourceLabel": "Anh Tran recap"
+    },
+    {
+      "localPath": "/events/conviction-stage.webp",
+      "width": 1200,
+      "height": 800,
+      "alt": "A discussion between panelists on the Conviction stage",
+      "caption": "A conversation about the future of capital markets.",
+      "source": "https://x.com/SaigonButcher/status/2090455276042518589",
+      "sourceLabel": "Anh Tran recap"
+    },
+    {
+      "localPath": "/events/conviction-panel.webp",
+      "width": 600,
+      "height": 900,
+      "alt": "Anh Tran speaking at Conviction",
+      "caption": "Anh Tran on stage at Conviction.",
+      "source": "https://x.com/SaigonButcher/status/2090455276042518589",
+      "sourceLabel": "Anh Tran recap",
+      "portrait": true
+    },
+    {
+      "localPath": "/events/conviction-speakers.webp",
+      "width": 1199,
+      "height": 800,
+      "alt": "A wide view of the Conviction tokenization panel and audience",
+      "caption": "The full panel, in conversation.",
+      "source": "https://x.com/SaigonButcher/status/2090455276042518589",
+      "sourceLabel": "Anh Tran recap"
+    }
+  ]
+}
