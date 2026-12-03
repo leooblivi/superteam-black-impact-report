@@ -1,0 +1,1362 @@
+{
+  "superteam-black": {
+    "id": "superteam-black",
+    "entityId": "superteam-black",
+    "name": "Superteam Black",
+    "group": "support",
+    "source": "/brand/superteam-black-mark.svg",
+    "light": "/logos/normalized/superteam-black-light.svg",
+    "dark": "/logos/normalized/superteam-black-dark.svg",
+    "ratio": 1.3125,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      42,
+      32
+    ]
+  },
+  "team-arbital": {
+    "id": "team-arbital",
+    "entityId": "arbital",
+    "name": "Arbital",
+    "group": "cohort",
+    "source": "/logos/teams/arbital.png",
+    "light": "/logos/normalized/team-arbital-light.svg",
+    "dark": "/logos/normalized/team-arbital-dark.svg",
+    "ratio": 2.0828,
+    "mode": "dark-background",
+    "crop": [
+      503,
+      40,
+      1031,
+      495
+    ]
+  },
+  "team-archer-exchange": {
+    "id": "team-archer-exchange",
+    "entityId": "archer-exchange",
+    "name": "Archer Exchange",
+    "group": "cohort",
+    "source": "/logos/teams/archer-exchange.png",
+    "light": "/logos/normalized/team-archer-exchange-light.svg",
+    "dark": "/logos/normalized/team-archer-exchange-dark.svg",
+    "ratio": 6.6981,
+    "mode": "dark-background",
+    "crop": [
+      38,
+      45,
+      355,
+      53
+    ]
+  },
+  "team-cesto": {
+    "id": "team-cesto",
+    "entityId": "cesto",
+    "name": "Cesto",
+    "group": "cohort",
+    "source": "/logos/teams/cesto.png",
+    "light": "/logos/normalized/team-cesto-light.svg",
+    "dark": "/logos/normalized/team-cesto-dark.svg",
+    "ratio": 3.5,
+    "mode": "dark-background",
+    "crop": [
+      70,
+      31,
+      294,
+      84
+    ]
+  },
+  "team-credible-finance": {
+    "id": "team-credible-finance",
+    "entityId": "credible-finance",
+    "name": "Credible Finance",
+    "group": "cohort",
+    "source": "/logos/teams/credible-finance.png",
+    "light": "/logos/normalized/team-credible-finance-light.svg",
+    "dark": "/logos/normalized/team-credible-finance-dark.svg",
+    "ratio": 6.2333,
+    "mode": "dark-background",
+    "crop": [
+      29,
+      42,
+      374,
+      60
+    ]
+  },
+  "team-crypto-fantasy-league-cfl": {
+    "id": "team-crypto-fantasy-league-cfl",
+    "entityId": "crypto-fantasy-league-cfl",
+    "name": "Crypto Fantasy League (CFL)",
+    "group": "cohort",
+    "source": "/logos/teams/crypto-fantasy-league-cfl.png",
+    "light": "/logos/normalized/team-crypto-fantasy-league-cfl-light.svg",
+    "dark": "/logos/normalized/team-crypto-fantasy-league-cfl-dark.svg",
+    "ratio": 2.6471,
+    "mode": "dark-background",
+    "crop": [
+      82,
+      22,
+      270,
+      102
+    ]
+  },
+  "team-dabba": {
+    "id": "team-dabba",
+    "entityId": "dabba",
+    "name": "Dabba",
+    "group": "cohort",
+    "source": "/logos/teams/dabba.png",
+    "light": "/logos/normalized/team-dabba-light.svg",
+    "dark": "/logos/normalized/team-dabba-dark.svg",
+    "ratio": 6.1034,
+    "mode": "dark-background",
+    "crop": [
+      38,
+      44,
+      354,
+      58
+    ]
+  },
+  "team-decal": {
+    "id": "team-decal",
+    "entityId": "decal",
+    "name": "Decal",
+    "group": "cohort",
+    "source": "/logos/teams/decal.png",
+    "light": "/logos/normalized/team-decal-light.svg",
+    "dark": "/logos/normalized/team-decal-dark.svg",
+    "ratio": 2.8496,
+    "mode": "dark-background",
+    "crop": [
+      48,
+      16,
+      322,
+      113
+    ]
+  },
+  "team-decharge": {
+    "id": "team-decharge",
+    "entityId": "decharge",
+    "name": "Decharge",
+    "group": "cohort",
+    "source": "/logos/teams/decharge.png",
+    "light": "/logos/normalized/team-decharge-light.svg",
+    "dark": "/logos/normalized/team-decharge-dark.svg",
+    "ratio": 6.7126,
+    "mode": "dark-background",
+    "crop": [
+      644,
+      574,
+      3504,
+      522
+    ]
+  },
+  "team-derpetual": {
+    "id": "team-derpetual",
+    "entityId": "derpetual",
+    "name": "Derpetual",
+    "group": "cohort",
+    "source": "/logos/teams/derpetual.png",
+    "light": "/logos/normalized/team-derpetual-light.svg",
+    "dark": "/logos/normalized/team-derpetual-dark.svg",
+    "ratio": 4.4222,
+    "mode": "dark-background",
+    "crop": [
+      5,
+      13,
+      199,
+      45
+    ]
+  },
+  "team-encifher": {
+    "id": "team-encifher",
+    "entityId": "encifher",
+    "name": "Encifher",
+    "group": "cohort",
+    "source": "/logos/teams/encifher.png",
+    "light": "/logos/normalized/team-encifher-light.svg",
+    "dark": "/logos/normalized/team-encifher-dark.svg",
+    "ratio": 5.5882,
+    "mode": "dark-background",
+    "crop": [
+      9,
+      20,
+      190,
+      34
+    ]
+  },
+  "team-flint-superis-labs": {
+    "id": "team-flint-superis-labs",
+    "entityId": "flint-superis-labs",
+    "name": "Flint/ Superis Labs",
+    "group": "cohort",
+    "source": "/logos/teams/flint-superis-labs.png",
+    "light": "/logos/normalized/team-flint-superis-labs-light.svg",
+    "dark": "/logos/normalized/team-flint-superis-labs-dark.svg",
+    "ratio": 6.1379,
+    "mode": "dark-background",
+    "crop": [
+      16,
+      22,
+      178,
+      29
+    ]
+  },
+  "team-hawkfi": {
+    "id": "team-hawkfi",
+    "entityId": "hawkfi",
+    "name": "HawkFi",
+    "group": "cohort",
+    "source": "/logos/teams/hawkfi.png",
+    "light": "/logos/normalized/team-hawkfi-light.svg",
+    "dark": "/logos/normalized/team-hawkfi-dark.svg",
+    "ratio": 4.3415,
+    "mode": "dark-background",
+    "crop": [
+      15,
+      16,
+      178,
+      41
+    ]
+  },
+  "team-joyride-exchange": {
+    "id": "team-joyride-exchange",
+    "entityId": "joyride-exchange",
+    "name": "Joyride Exchange",
+    "group": "cohort",
+    "source": "/logos/teams/joyride-exchange.png",
+    "light": "/logos/normalized/team-joyride-exchange-light.svg",
+    "dark": "/logos/normalized/team-joyride-exchange-dark.svg",
+    "ratio": 3.2545,
+    "mode": "dark-background",
+    "crop": [
+      31,
+      18,
+      358,
+      110
+    ]
+  },
+  "team-jurassic": {
+    "id": "team-jurassic",
+    "entityId": "jurassic",
+    "name": "Jurassic",
+    "group": "cohort",
+    "source": "/logos/teams/jurassic.png",
+    "light": "/logos/normalized/team-jurassic-light.svg",
+    "dark": "/logos/normalized/team-jurassic-dark.svg",
+    "ratio": 7.4468,
+    "mode": "dark-background",
+    "crop": [
+      38,
+      49,
+      350,
+      47
+    ]
+  },
+  "team-kormos": {
+    "id": "team-kormos",
+    "entityId": "kormos",
+    "name": "Kormos",
+    "group": "cohort",
+    "source": "/logos/teams/kormos.png",
+    "light": "/logos/normalized/team-kormos-light.svg",
+    "dark": "/logos/normalized/team-kormos-dark.svg",
+    "ratio": 3.8333,
+    "mode": "dark-background",
+    "crop": [
+      25,
+      26,
+      368,
+      96
+    ]
+  },
+  "team-lavarage": {
+    "id": "team-lavarage",
+    "entityId": "lavarage",
+    "name": "Lavarage",
+    "group": "cohort",
+    "source": "/logos/teams/lavarage.png",
+    "light": "/logos/normalized/team-lavarage-light.svg",
+    "dark": "/logos/normalized/team-lavarage-dark.svg",
+    "ratio": 7.1731,
+    "mode": "dark-background",
+    "crop": [
+      28,
+      45,
+      373,
+      52
+    ]
+  },
+  "team-leaps-finance": {
+    "id": "team-leaps-finance",
+    "entityId": "leaps-finance",
+    "name": "Leaps Finance",
+    "group": "cohort",
+    "source": "/logos/teams/leaps-finance.png",
+    "light": "/logos/normalized/team-leaps-finance-light.svg",
+    "dark": "/logos/normalized/team-leaps-finance-dark.svg",
+    "ratio": 3.6958,
+    "mode": "dark-background",
+    "crop": [
+      137,
+      157,
+      1397,
+      378
+    ]
+  },
+  "team-legion": {
+    "id": "team-legion",
+    "entityId": "legion",
+    "name": "Legion",
+    "group": "cohort",
+    "source": "/logos/teams/legion.png",
+    "light": "/logos/normalized/team-legion-light.svg",
+    "dark": "/logos/normalized/team-legion-dark.svg",
+    "ratio": 4.9143,
+    "mode": "dark-background",
+    "crop": [
+      38,
+      38,
+      344,
+      70
+    ]
+  },
+  "team-lootgo": {
+    "id": "team-lootgo",
+    "entityId": "lootgo",
+    "name": "Lootgo",
+    "group": "cohort",
+    "source": "/logos/teams/lootgo.png",
+    "light": "/logos/normalized/team-lootgo-light.svg",
+    "dark": "/logos/normalized/team-lootgo-dark.svg",
+    "ratio": 3.9229,
+    "mode": "dark-background",
+    "crop": [
+      110,
+      172,
+      1424,
+      363
+    ]
+  },
+  "team-melee-markets": {
+    "id": "team-melee-markets",
+    "entityId": "melee-markets",
+    "name": "Melee Markets",
+    "group": "cohort",
+    "source": "/logos/teams/melee-markets.png",
+    "light": "/logos/normalized/team-melee-markets-light.svg",
+    "dark": "/logos/normalized/team-melee-markets-dark.svg",
+    "ratio": 3.4236,
+    "mode": "dark-background",
+    "crop": [
+      168,
+      136,
+      1366,
+      399
+    ]
+  },
+  "team-neutral-trade": {
+    "id": "team-neutral-trade",
+    "entityId": "neutral-trade",
+    "name": "Neutral Trade",
+    "group": "cohort",
+    "source": "/logos/teams/neutral-trade.png",
+    "light": "/logos/normalized/team-neutral-trade-light.svg",
+    "dark": "/logos/normalized/team-neutral-trade-dark.svg",
+    "ratio": 3.129,
+    "mode": "dark-background",
+    "crop": [
+      54,
+      62,
+      1480,
+      473
+    ]
+  },
+  "team-omnipair": {
+    "id": "team-omnipair",
+    "entityId": "omnipair",
+    "name": "Omnipair",
+    "group": "cohort",
+    "source": "/logos/teams/omnipair.png",
+    "light": "/logos/normalized/team-omnipair-light.svg",
+    "dark": "/logos/normalized/team-omnipair-dark.svg",
+    "ratio": 3.8466,
+    "mode": "dark-background",
+    "crop": [
+      80,
+      157,
+      1454,
+      378
+    ]
+  },
+  "team-one-arena": {
+    "id": "team-one-arena",
+    "entityId": "one-arena",
+    "name": "One Arena",
+    "group": "cohort",
+    "source": "/logos/teams/one-arena.png",
+    "light": "/logos/normalized/team-one-arena-light.svg",
+    "dark": "/logos/normalized/team-one-arena-dark.svg",
+    "ratio": 4.3033,
+    "mode": "dark-background",
+    "crop": [
+      56,
+      112,
+      1433,
+      333
+    ]
+  },
+  "team-oro": {
+    "id": "team-oro",
+    "entityId": "oro",
+    "name": "Oro",
+    "group": "cohort",
+    "source": "/logos/teams/oro.png",
+    "light": "/logos/normalized/team-oro-light.svg",
+    "dark": "/logos/normalized/team-oro-dark.svg",
+    "ratio": 2.7572,
+    "mode": "dark-background",
+    "crop": [
+      285,
+      82,
+      1249,
+      453
+    ]
+  },
+  "team-rekt": {
+    "id": "team-rekt",
+    "entityId": "rekt",
+    "name": "Rekt",
+    "group": "cohort",
+    "source": "/logos/teams/rekt.png",
+    "light": "/logos/normalized/team-rekt-light.svg",
+    "dark": "/logos/normalized/team-rekt-dark.svg",
+    "ratio": 2.2872,
+    "mode": "dark-background",
+    "crop": [
+      998,
+      215,
+      2795,
+      1222
+    ]
+  },
+  "team-sagapad": {
+    "id": "team-sagapad",
+    "entityId": "sagapad",
+    "name": "SagaPad",
+    "group": "cohort",
+    "source": "/logos/teams/sagapad.png",
+    "light": "/logos/normalized/team-sagapad-light.svg",
+    "dark": "/logos/normalized/team-sagapad-dark.svg",
+    "ratio": 3.4753,
+    "mode": "dark-background",
+    "crop": [
+      94,
+      61,
+      1338,
+      385
+    ]
+  },
+  "team-sendai": {
+    "id": "team-sendai",
+    "entityId": "sendai",
+    "name": "SendAI",
+    "group": "cohort",
+    "source": "/logos/teams/sendai.png",
+    "light": "/logos/normalized/team-sendai-light.svg",
+    "dark": "/logos/normalized/team-sendai-dark.svg",
+    "ratio": 5.4316,
+    "mode": "dark-background",
+    "crop": [
+      116,
+      138,
+      1271,
+      234
+    ]
+  },
+  "team-solomon-labs": {
+    "id": "team-solomon-labs",
+    "entityId": "solomon-labs",
+    "name": "Solomon Labs",
+    "group": "cohort",
+    "source": "/logos/teams/solomon-labs.png",
+    "light": "/logos/normalized/team-solomon-labs-light.svg",
+    "dark": "/logos/normalized/team-solomon-labs-dark.svg",
+    "ratio": 3.6478,
+    "mode": "dark-background",
+    "crop": [
+      53,
+      129,
+      1481,
+      406
+    ]
+  },
+  "team-spout": {
+    "id": "team-spout",
+    "entityId": "spout",
+    "name": "Spout",
+    "group": "cohort",
+    "source": "/logos/teams/spout.png",
+    "light": "/logos/normalized/team-spout-light.svg",
+    "dark": "/logos/normalized/team-spout-dark.svg",
+    "ratio": 3.9524,
+    "mode": "dark-background",
+    "crop": [
+      40,
+      157,
+      1494,
+      378
+    ]
+  },
+  "team-stardotfun": {
+    "id": "team-stardotfun",
+    "entityId": "stardotfun",
+    "name": "Stardotfun",
+    "group": "cohort",
+    "source": "/logos/teams/stardotfun.png",
+    "light": "/logos/normalized/team-stardotfun-light.svg",
+    "dark": "/logos/normalized/team-stardotfun-dark.svg",
+    "ratio": 2.8292,
+    "mode": "dark-background",
+    "crop": [
+      275,
+      90,
+      1259,
+      445
+    ]
+  },
+  "team-titan-exchange": {
+    "id": "team-titan-exchange",
+    "entityId": "titan-exchange",
+    "name": "Titan Exchange",
+    "group": "cohort",
+    "source": "/logos/teams/titan-exchange.png",
+    "light": "/logos/normalized/team-titan-exchange-light.svg",
+    "dark": "/logos/normalized/team-titan-exchange-dark.svg",
+    "ratio": 3.1976,
+    "mode": "dark-background",
+    "crop": [
+      191,
+      115,
+      1343,
+      420
+    ]
+  },
+  "team-totalis": {
+    "id": "team-totalis",
+    "entityId": "totalis",
+    "name": "Totalis",
+    "group": "cohort",
+    "source": "/logos/teams/totalis.png",
+    "light": "/logos/normalized/team-totalis-light.svg",
+    "dark": "/logos/normalized/team-totalis-dark.svg",
+    "ratio": 3.1693,
+    "mode": "dark-background",
+    "crop": [
+      111,
+      86,
+      1423,
+      449
+    ]
+  },
+  "team-trepa": {
+    "id": "team-trepa",
+    "entityId": "trepa",
+    "name": "Trepa",
+    "group": "cohort",
+    "source": "/logos/teams/trepa.png",
+    "light": "/logos/normalized/team-trepa-light.svg",
+    "dark": "/logos/normalized/team-trepa-dark.svg",
+    "ratio": 3.4778,
+    "mode": "dark-background",
+    "crop": [
+      122,
+      129,
+      1412,
+      406
+    ]
+  },
+  "team-unruggable": {
+    "id": "team-unruggable",
+    "entityId": "unruggable",
+    "name": "Unruggable",
+    "group": "cohort",
+    "source": "/logos/official/unruggable.svg",
+    "light": "/logos/normalized/team-unruggable-light.svg",
+    "dark": "/logos/normalized/team-unruggable-dark.svg",
+    "ratio": 6.4444,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      116,
+      18
+    ]
+  },
+  "team-watch-fun": {
+    "id": "team-watch-fun",
+    "entityId": "watch-fun",
+    "name": "watch.fun",
+    "group": "cohort",
+    "source": "/logos/teams/watch-fun.png",
+    "light": "/logos/normalized/team-watch-fun-light.svg",
+    "dark": "/logos/normalized/team-watch-fun-dark.svg",
+    "ratio": 3.7234,
+    "mode": "dark-background",
+    "crop": [
+      35,
+      27,
+      350,
+      94
+    ]
+  },
+  "team-xitadel": {
+    "id": "team-xitadel",
+    "entityId": "xitadel",
+    "name": "Xitadel",
+    "group": "cohort",
+    "source": "/logos/teams/xitadel.png",
+    "light": "/logos/normalized/team-xitadel-light.svg",
+    "dark": "/logos/normalized/team-xitadel-dark.svg",
+    "ratio": 3.9304,
+    "mode": "dark-background",
+    "crop": [
+      123,
+      176,
+      1411,
+      359
+    ]
+  },
+  "team-zynta": {
+    "id": "team-zynta",
+    "entityId": "zynta",
+    "name": "Zynta",
+    "group": "cohort",
+    "source": "/logos/teams/zynta.png",
+    "light": "/logos/normalized/team-zynta-light.svg",
+    "dark": "/logos/normalized/team-zynta-dark.svg",
+    "ratio": 3.409,
+    "mode": "dark-background",
+    "crop": [
+      117,
+      78,
+      1292,
+      379
+    ]
+  },
+  "partner-deel": {
+    "id": "partner-deel",
+    "entityId": "deel",
+    "name": "Deel",
+    "group": "perks",
+    "source": "/logos/partners/deel.png",
+    "light": "/logos/normalized/partner-deel-light.svg",
+    "dark": "/logos/normalized/partner-deel-dark.svg",
+    "ratio": 2.7826,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      640,
+      230
+    ]
+  },
+  "partner-redotpay": {
+    "id": "partner-redotpay",
+    "entityId": "redotpay",
+    "name": "RedotPay",
+    "group": "perks",
+    "source": "/logos/partners/redotpay.svg",
+    "light": "/logos/normalized/partner-redotpay-light.svg",
+    "dark": "/logos/normalized/partner-redotpay-dark.svg",
+    "ratio": 5.4736,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4357,
+      796
+    ]
+  },
+  "partner-adevar-labs": {
+    "id": "partner-adevar-labs",
+    "entityId": "adevar-labs",
+    "name": "Adevar Labs",
+    "group": "perks",
+    "source": "/logos/partners/adevar-labs.svg",
+    "light": "/logos/normalized/partner-adevar-labs-light.svg",
+    "dark": "/logos/normalized/partner-adevar-labs-dark.svg",
+    "ratio": 3.5122,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1728,
+      492
+    ]
+  },
+  "partner-v12": {
+    "id": "partner-v12",
+    "entityId": "v12",
+    "name": "v12",
+    "group": "perks",
+    "source": "/logos/partners/v12.png",
+    "light": "/logos/normalized/partner-v12-light.svg",
+    "dark": "/logos/normalized/partner-v12-dark.svg",
+    "ratio": 2.321,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      376,
+      162
+    ]
+  },
+  "partner-raydium": {
+    "id": "partner-raydium",
+    "entityId": "raydium",
+    "name": "Raydium",
+    "group": "perks",
+    "source": "/logos/partners/raydium.svg",
+    "light": "/logos/normalized/partner-raydium-light.svg",
+    "dark": "/logos/normalized/partner-raydium-dark.svg",
+    "ratio": 3.6313,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1231,
+      339
+    ]
+  },
+  "partner-exo-technologies": {
+    "id": "partner-exo-technologies",
+    "entityId": "exo-technologies",
+    "name": "Exo Technologies",
+    "group": "perks",
+    "source": "/logos/partners/exo-technologies.svg",
+    "light": "/logos/normalized/partner-exo-technologies-light.svg",
+    "dark": "/logos/normalized/partner-exo-technologies-dark.svg",
+    "ratio": 2.1734,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      2782,
+      1280
+    ]
+  },
+  "partner-uniblock": {
+    "id": "partner-uniblock",
+    "entityId": "uniblock",
+    "name": "Uniblock",
+    "group": "perks",
+    "source": "/logos/partners/uniblock.png",
+    "light": "/logos/normalized/partner-uniblock-light.svg",
+    "dark": "/logos/normalized/partner-uniblock-dark.svg",
+    "ratio": 5.2033,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      640,
+      123
+    ]
+  },
+  "partner-solflare": {
+    "id": "partner-solflare",
+    "entityId": "solflare",
+    "name": "Solflare",
+    "group": "perks",
+    "source": "/logos/partners/solflare.svg",
+    "light": "/logos/normalized/partner-solflare-light.svg",
+    "dark": "/logos/normalized/partner-solflare-dark.svg",
+    "ratio": 4.1678,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1217,
+      292
+    ]
+  },
+  "partner-altitude": {
+    "id": "partner-altitude",
+    "entityId": "altitude",
+    "name": "Altitude",
+    "group": "perks",
+    "source": "/logos/partners/altitude.png",
+    "light": "/logos/normalized/partner-altitude-light.svg",
+    "dark": "/logos/normalized/partner-altitude-dark.svg",
+    "ratio": 6.3846,
+    "mode": "dark-background",
+    "crop": [
+      135,
+      130,
+      1079,
+      169
+    ]
+  },
+  "partner-elfa-ai": {
+    "id": "partner-elfa-ai",
+    "entityId": "elfa-ai",
+    "name": "Elfa AI",
+    "group": "perks",
+    "source": "/logos/partners/elfa-ai.png",
+    "light": "/logos/normalized/partner-elfa-ai-light.svg",
+    "dark": "/logos/normalized/partner-elfa-ai-dark.svg",
+    "ratio": 3.0476,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      512,
+      168
+    ]
+  },
+  "partner-lifi": {
+    "id": "partner-lifi",
+    "entityId": "lifi",
+    "name": "Li.Fi",
+    "group": "perks",
+    "source": "/logos/partners/li-fi.png",
+    "light": "/logos/normalized/partner-lifi-light.svg",
+    "dark": "/logos/normalized/partner-lifi-dark.svg",
+    "ratio": 2.6015,
+    "mode": "dark-background",
+    "crop": [
+      159,
+      56,
+      679,
+      261
+    ]
+  },
+  "partner-orca": {
+    "id": "partner-orca",
+    "entityId": "orca",
+    "name": "Orca",
+    "group": "perks",
+    "source": "/logos/partners/orca.svg",
+    "light": "/logos/normalized/partner-orca-light.svg",
+    "dark": "/logos/normalized/partner-orca-dark.svg",
+    "ratio": 3.8907,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1210,
+      311
+    ]
+  },
+  "partner-vulsight": {
+    "id": "partner-vulsight",
+    "entityId": "vulsight",
+    "name": "Vulsight",
+    "group": "perks",
+    "source": "/logos/partners/vulsight.png",
+    "light": "/logos/normalized/partner-vulsight-light.svg",
+    "dark": "/logos/normalized/partner-vulsight-dark.svg",
+    "ratio": 1.0667,
+    "mode": "alpha",
+    "crop": [
+      0,
+      2,
+      640,
+      600
+    ]
+  },
+  "partner-goatfish": {
+    "id": "partner-goatfish",
+    "entityId": "goatfish",
+    "name": "Goatfish",
+    "group": "perks",
+    "source": "/logos/partners/goatfish.svg",
+    "light": "/logos/normalized/partner-goatfish-light.svg",
+    "dark": "/logos/normalized/partner-goatfish-dark.svg",
+    "ratio": 4.8826,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1372,
+      281
+    ]
+  },
+  "partner-quicknode": {
+    "id": "partner-quicknode",
+    "entityId": "quicknode",
+    "name": "QuickNode",
+    "group": "perks",
+    "source": "/logos/partners/quicknode.svg",
+    "light": "/logos/normalized/partner-quicknode-light.svg",
+    "dark": "/logos/normalized/partner-quicknode-dark.svg",
+    "ratio": 6.322,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1296,
+      205
+    ]
+  },
+  "partner-metaplex": {
+    "id": "partner-metaplex",
+    "entityId": "metaplex",
+    "name": "Metaplex",
+    "group": "perks",
+    "source": "/logos/partners/metaplex.svg",
+    "light": "/logos/normalized/partner-metaplex-light.svg",
+    "dark": "/logos/normalized/partner-metaplex-dark.svg",
+    "ratio": 10.2537,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1374,
+      134
+    ]
+  },
+  "partner-sunrise": {
+    "id": "partner-sunrise",
+    "entityId": "sunrise",
+    "name": "Sunrise",
+    "group": "perks",
+    "source": "/logos/partners/sunrise.png",
+    "light": "/logos/normalized/partner-sunrise-light.svg",
+    "dark": "/logos/normalized/partner-sunrise-dark.svg",
+    "ratio": 3.5041,
+    "mode": "dark-background",
+    "crop": [
+      73,
+      55,
+      855,
+      244
+    ]
+  },
+  "partner-primary-labs": {
+    "id": "partner-primary-labs",
+    "entityId": "primary-labs",
+    "name": "Primary Labs",
+    "group": "perks",
+    "source": "/logos/partners/primary-labs.png",
+    "light": "/logos/normalized/partner-primary-labs-light.svg",
+    "dark": "/logos/normalized/partner-primary-labs-dark.svg",
+    "ratio": 4.6715,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      640,
+      137
+    ]
+  },
+  "partner-superteamtalent": {
+    "id": "partner-superteamtalent",
+    "entityId": "superteamtalent",
+    "name": "Superteam Talent",
+    "group": "perks",
+    "source": "/logos/partners/superteam-talent.png",
+    "light": "/logos/normalized/partner-superteamtalent-light.svg",
+    "dark": "/logos/normalized/partner-superteamtalent-dark.svg",
+    "ratio": 5.6211,
+    "mode": "dark-background",
+    "crop": [
+      147,
+      219,
+      905,
+      161
+    ]
+  },
+  "partner-cdsecurity": {
+    "id": "partner-cdsecurity",
+    "entityId": "cdsecurity",
+    "name": "CD Security",
+    "group": "perks",
+    "source": "/logos/partners/cd-security.png",
+    "light": "/logos/normalized/partner-cdsecurity-light.svg",
+    "dark": "/logos/normalized/partner-cdsecurity-dark.svg",
+    "ratio": 1.0,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      997,
+      997
+    ]
+  },
+  "partner-little-unusual": {
+    "id": "partner-little-unusual",
+    "entityId": "little-unusual",
+    "name": "Little Unusual",
+    "group": "perks",
+    "source": "/logos/partners/little-unusual.svg",
+    "light": "/logos/normalized/partner-little-unusual-light.svg",
+    "dark": "/logos/normalized/partner-little-unusual-dark.svg",
+    "ratio": 3.4699,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4039,
+      1164
+    ]
+  },
+  "partner-magicblock": {
+    "id": "partner-magicblock",
+    "entityId": "magicblock",
+    "name": "MagicBlock",
+    "group": "perks",
+    "source": "/logos/partners/magicblock.svg",
+    "light": "/logos/normalized/partner-magicblock-light.svg",
+    "dark": "/logos/normalized/partner-magicblock-dark.svg",
+    "ratio": 5.5556,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1600,
+      288
+    ]
+  },
+  "partner-klipz": {
+    "id": "partner-klipz",
+    "entityId": "klipz",
+    "name": "Klipz",
+    "group": "perks",
+    "source": "/logos/partners/klipz.png",
+    "light": "/logos/normalized/partner-klipz-light.svg",
+    "dark": "/logos/normalized/partner-klipz-dark.svg",
+    "ratio": 3.3158,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      567,
+      171
+    ]
+  },
+  "partner-outlaw": {
+    "id": "partner-outlaw",
+    "entityId": "outlaw",
+    "name": "Outlaw",
+    "group": "perks",
+    "source": "/logos/partners/outlaw.svg",
+    "light": "/logos/normalized/partner-outlaw-light.svg",
+    "dark": "/logos/normalized/partner-outlaw-dark.svg",
+    "ratio": 4.1541,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4420,
+      1064
+    ]
+  },
+  "partner-pando-outsourcing": {
+    "id": "partner-pando-outsourcing",
+    "entityId": "pando-outsourcing",
+    "name": "Pando Infinity",
+    "group": "perks",
+    "source": "/logos/partners/pando-outsourcing.svg",
+    "light": "/logos/normalized/partner-pando-outsourcing-light.svg",
+    "dark": "/logos/normalized/partner-pando-outsourcing-dark.svg",
+    "ratio": 1.0273,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1583,
+      1541
+    ]
+  },
+  "partner-jupiter": {
+    "id": "partner-jupiter",
+    "entityId": "jupiter",
+    "name": "Jupiter",
+    "group": "perks",
+    "source": "/logos/partners/jupiter.svg",
+    "light": "/logos/normalized/partner-jupiter-light.svg",
+    "dark": "/logos/normalized/partner-jupiter-dark.svg",
+    "ratio": 3.2065,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      3835,
+      1196
+    ]
+  },
+  "partner-meteora": {
+    "id": "partner-meteora",
+    "entityId": "meteora",
+    "name": "Meteora",
+    "group": "perks",
+    "source": "/logos/partners/meteora.svg",
+    "light": "/logos/normalized/partner-meteora-light.svg",
+    "dark": "/logos/normalized/partner-meteora-dark.svg",
+    "ratio": 4.3204,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1335,
+      309
+    ]
+  },
+  "partner-early-edge": {
+    "id": "partner-early-edge",
+    "entityId": "early-edge",
+    "name": "EarlyEdge",
+    "group": "perks",
+    "source": "/logos/partners/early-edge.svg",
+    "light": "/logos/normalized/partner-early-edge-light.svg",
+    "dark": "/logos/normalized/partner-early-edge-dark.svg",
+    "ratio": 9.3041,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1377,
+      148
+    ]
+  },
+  "partner-airfoil": {
+    "id": "partner-airfoil",
+    "entityId": "airfoil",
+    "name": "Airfoil",
+    "group": "perks",
+    "source": "/logos/partners/airfoil.svg",
+    "light": "/logos/normalized/partner-airfoil-light.svg",
+    "dark": "/logos/normalized/partner-airfoil-dark.svg",
+    "ratio": 3.4926,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      709,
+      203
+    ]
+  },
+  "partner-the-sense": {
+    "id": "partner-the-sense",
+    "entityId": "the-sense",
+    "name": "The Sense",
+    "group": "perks",
+    "source": "/logos/partners/the-sense.svg",
+    "light": "/logos/normalized/partner-the-sense-light.svg",
+    "dark": "/logos/normalized/partner-the-sense-dark.svg",
+    "ratio": 4.0731,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4069,
+      999
+    ]
+  },
+  "partner-zellic": {
+    "id": "partner-zellic",
+    "entityId": "zellic",
+    "name": "Zellic",
+    "group": "perks",
+    "source": "/logos/partners/zellic.svg",
+    "light": "/logos/normalized/partner-zellic-light.svg",
+    "dark": "/logos/normalized/partner-zellic-dark.svg",
+    "ratio": 3.4607,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      308,
+      89
+    ]
+  },
+  "partner-blueshift": {
+    "id": "partner-blueshift",
+    "entityId": "blueshift",
+    "name": "Blueshift",
+    "group": "perks",
+    "source": "/logos/partners/blueshift.svg",
+    "light": "/logos/normalized/partner-blueshift-light.svg",
+    "dark": "/logos/normalized/partner-blueshift-dark.svg",
+    "ratio": 6.936,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      867,
+      125
+    ]
+  },
+  "partner-triton": {
+    "id": "partner-triton",
+    "entityId": "triton",
+    "name": "Triton",
+    "group": "perks",
+    "source": "/logos/partners/triton.svg",
+    "light": "/logos/normalized/partner-triton-light.svg",
+    "dark": "/logos/normalized/partner-triton-dark.svg",
+    "ratio": 4.5152,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4601,
+      1019
+    ]
+  },
+  "partner-humandone": {
+    "id": "partner-humandone",
+    "entityId": "humandone",
+    "name": "Humandone",
+    "group": "perks",
+    "source": "/logos/partners/humandone.svg",
+    "light": "/logos/normalized/partner-humandone-light.svg",
+    "dark": "/logos/normalized/partner-humandone-dark.svg",
+    "ratio": 7.7692,
+    "mode": "alpha",
+    "crop": [
+      3,
+      0,
+      1313,
+      169
+    ]
+  },
+  "partner-birdeye-data-services": {
+    "id": "partner-birdeye-data-services",
+    "entityId": "birdeye-data-services",
+    "name": "Birdeye Data Services",
+    "group": "perks",
+    "source": "/logos/partners/birdeye-data-services.svg",
+    "light": "/logos/normalized/partner-birdeye-data-services-light.svg",
+    "dark": "/logos/normalized/partner-birdeye-data-services-dark.svg",
+    "ratio": 4.0957,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4239,
+      1035
+    ]
+  },
+  "partner-circulox": {
+    "id": "partner-circulox",
+    "entityId": "circulox",
+    "name": "Circulox",
+    "group": "perks",
+    "source": "/logos/partners/circulox.svg",
+    "light": "/logos/normalized/partner-circulox-light.svg",
+    "dark": "/logos/normalized/partner-circulox-dark.svg",
+    "ratio": 3.0652,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4043,
+      1319
+    ]
+  },
+  "partner-helius": {
+    "id": "partner-helius",
+    "entityId": "helius",
+    "name": "Helius",
+    "group": "perks",
+    "source": "/logos/partners/helius.svg",
+    "light": "/logos/normalized/partner-helius-light.svg",
+    "dark": "/logos/normalized/partner-helius-dark.svg",
+    "ratio": 4.75,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      190,
+      40
+    ]
+  },
+  "partner-reap": {
+    "id": "partner-reap",
+    "entityId": "reap",
+    "name": "Reap",
+    "group": "perks",
+    "source": "/logos/partners/reap.svg",
+    "light": "/logos/normalized/partner-reap-light.svg",
+    "dark": "/logos/normalized/partner-reap-dark.svg",
+    "ratio": 4.5601,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      4136,
+      907
+    ]
+  },
+  "partner-para": {
+    "id": "partner-para",
+    "entityId": "para",
+    "name": "Para",
+    "group": "perks",
+    "source": "/logos/partners/para.png",
+    "light": "/logos/normalized/partner-para-light.svg",
+    "dark": "/logos/normalized/partner-para-dark.svg",
+    "ratio": 3.9752,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      640,
+      161
+    ]
+  },
+  "partner-aws": {
+    "id": "partner-aws",
+    "entityId": "aws",
+    "name": "AWS",
+    "group": "perks",
+    "source": "/logos/partners/aws.svg",
+    "light": "/logos/normalized/partner-aws-light.svg",
+    "dark": "/logos/normalized/partner-aws-dark.svg",
+    "ratio": 1.6742,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1547,
+      924
+    ]
+  },
+  "partner-squads": {
+    "id": "partner-squads",
+    "entityId": "squads",
+    "name": "Squads",
+    "group": "perks",
+    "source": "/logos/partners/squads.svg",
+    "light": "/logos/normalized/partner-squads-light.svg",
+    "dark": "/logos/normalized/partner-squads-dark.svg",
+    "ratio": 5.0932,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      5027,
+      987
+    ]
+  },
+  "partner-alchemy": {
+    "id": "partner-alchemy",
+    "entityId": "alchemy",
+    "name": "Alchemy",
+    "group": "perks",
+    "source": "/logos/partners/alchemy.svg",
+    "light": "/logos/normalized/partner-alchemy-light.svg",
+    "dark": "/logos/normalized/partner-alchemy-dark.svg",
+    "ratio": 4.6802,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      5415,
+      1157
+    ]
+  }
+}

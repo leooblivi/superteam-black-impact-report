@@ -4,15 +4,16 @@ import {ExternalLink,Plus,Minus} from 'lucide-react';
 import annual from './annual-data.json';
 import BlackContribution from './black-contribution';
 
+const entries=annual.entries.filter(e=>e.href!=='#event-unchained'&&!/unchained/i.test(e.title));
 const day=date=>new Date(date+'T12:00:00Z').toLocaleDateString('en-GB',{day:'numeric',month:'short',timeZone:'UTC'});
 export default function AnnualReview(){
   const [month,setMonth]=useState('2026-04'),[expanded,setExpanded]=useState(false);
-  const items=annual.entries.filter(e=>e.date.startsWith(month));
+  const items=entries.filter(e=>e.date.startsWith(month));
   const label=new Date(month+'-01T12:00:00Z').toLocaleDateString('en-GB',{month:'long',year:'numeric',timeZone:'UTC'});
   return <section className="section annual-review" id="year">
     <div className="section-heading"><div><span className="eyebrow">2026 · The year in view</span><h2>From the first hello<br/>to a global network.</h2></div><p>A year of building, supporting and showing up. Explore the milestones, founder conversations and gatherings month by month.</p></div>
     <div className="annual-months" role="group" aria-label="Explore 2026 by month">{annual.months.map(m=>{
-      const count=annual.entries.filter(e=>e.date.startsWith(m.id)).length;
+      const count=entries.filter(e=>e.date.startsWith(m.id)).length;
       return <button key={m.id} aria-pressed={month===m.id} onClick={()=>{setMonth(m.id);setExpanded(false)}} className={month===m.id?'selected':''} aria-controls="annual-month-results"><strong>{m.label}</strong>{count>0&&<span>{count} dated entries</span>}</button>;
     })}</div>
     <div className="annual-month-heading"><h3>{label}</h3>{items.length>0&&<span>{items.length} documented entries</span>}</div>
