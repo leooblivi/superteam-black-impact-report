@@ -48,3 +48,21 @@ const podcast=JSON.parse(fs.readFileSync('app/index-podcast-data.json','utf8'));
 assert.equal(new Set(podcast.episodes.map(p=>p.videoId)).size,podcast.episodes.length,'Duplicate podcast video');
 for(const p of podcast.episodes){assert.ok(d.teams.some(t=>t.id===p.teamId),'Podcast must match cohort: '+p.teamId);assert.match(p.videoId,/^[\w-]{11}$/);assert.equal(new URL(p.url).searchParams.get('v'),p.videoId);assert.equal(p.inPeriod,inPeriod(p.date),'Podcast date scope: '+p.teamId);assert.ok(fs.existsSync('public'+p.poster),p.poster);}
 console.log('Verified '+podcast.episodes.filter(p=>p.inPeriod).length+' period podcast interviews and '+podcast.episodes.filter(p=>!p.inPeriod).length+' earlier interviews.');
+
+// Publisher reposts must never inflate the unique film library.
+const {mergeMedia,mediaKey}=await import('../app/media-records.mjs');
+const social=JSON.parse(fs.readFileSync('app/social-media-data.json','utf8'));
+const library=mergeMedia(d.videos,social.videos);
+assert.equal(new Set(library.map(mediaKey)).size,library.length);
+assert.equal(mergeMedia([d.videos[0]],[{...d.videos[0],id:'repost',source:'https://x.com/test/status/1'}]).length,1);
+assert.ok(mergeMedia([d.videos[0]],[{...d.videos[0],source:'https://x.com/test/status/1'}])[0].relatedSources.includes('https://x.com/test/status/1'));
+for(const video of social.videos){
+ assert.ok(inPeriod(video.date));
+ assert.equal(new Date(Number((BigInt(video.postId)>>22n)+1288834974657n)).toISOString().slice(0,10),video.date);
+ assert.ok(fs.existsSync('public'+video.poster));
+ assert.equal(new URL(video.playbackUrl).hostname,'video.twimg.com');
+ assert.ok(video.channel==='creator'||video.channel==='team'||video.channel==='black'||video.channel==='ecosystem');
+ for(const id of video.teamIds)assert.ok(d.teams.some(t=>t.id===id));
+}
+assert.ok(library.every((v,i)=>!i||library[i-1].date>=v.date));
+console.log('Verified '+library.length+' unique films with publisher credits and local posters.');

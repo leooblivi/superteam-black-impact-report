@@ -1,0 +1,253 @@
+{
+  "reviewed": "2026-12-03",
+  "pagesPerAccount": 12,
+  "accounts": [
+    {
+      "handle": "arbital_xyz",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2026-08-21"
+    },
+    {
+      "handle": "archerexchange_",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-03-06"
+    },
+    {
+      "handle": "cesto_co",
+      "pages": 12,
+      "candidates": 1,
+      "oldest": "2026-03-31"
+    },
+    {
+      "handle": "cfldotfun",
+      "pages": 5,
+      "candidates": 2,
+      "oldest": null
+    },
+    {
+      "handle": "crediblefin",
+      "pages": 12,
+      "candidates": 4,
+      "oldest": "2026-03-24"
+    },
+    {
+      "handle": "dabbanetwork",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2025-12-19"
+    },
+    {
+      "handle": "decharge__",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2025-12-02"
+    },
+    {
+      "handle": "derpetual",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-09-16"
+    },
+    {
+      "handle": "encifherio",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2025-05-28"
+    },
+    {
+      "handle": "flint_trade_",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-11-27"
+    },
+    {
+      "handle": "getrektapp",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-11-13"
+    },
+    {
+      "handle": "hawkfi_",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2026-08-12"
+    },
+    {
+      "handle": "joyrideexchange",
+      "pages": 12,
+      "candidates": 3,
+      "oldest": "2026-04-14"
+    },
+    {
+      "handle": "jurassicfi",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-10-23"
+    },
+    {
+      "handle": "kormos_fi",
+      "pages": 2,
+      "candidates": 2,
+      "oldest": "2025-09-29"
+    },
+    {
+      "handle": "lavaragexyz",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2026-06-11"
+    },
+    {
+      "handle": "leaps_finance",
+      "pages": 12,
+      "candidates": 1,
+      "oldest": "2026-11-19"
+    },
+    {
+      "handle": "legiondotcc",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2026-01-12"
+    },
+    {
+      "handle": "lootgo_official",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2025-11-04"
+    },
+    {
+      "handle": "meleemarkets",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-08-24"
+    },
+    {
+      "handle": "nikkideyy",
+      "pages": 12,
+      "candidates": 3,
+      "oldest": "2026-09-29"
+    },
+    {
+      "handle": "omnipair",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2025-06-25"
+    },
+    {
+      "handle": "orogoldapp",
+      "pages": 7,
+      "candidates": 0,
+      "oldest": "2025-09-30"
+    },
+    {
+      "handle": "rosentica",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-10-13"
+    },
+    {
+      "handle": "sagapad_icm",
+      "pages": 10,
+      "candidates": 8,
+      "oldest": null
+    },
+    {
+      "handle": "sendaifun",
+      "pages": 1,
+      "candidates": 0,
+      "oldest": "2025-04-28"
+    },
+    {
+      "handle": "solomon_labs",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2026-10-01"
+    },
+    {
+      "handle": "spoutfi",
+      "pages": 12,
+      "candidates": 3,
+      "oldest": "2026-05-09"
+    },
+    {
+      "handle": "stardotfun",
+      "pages": 7,
+      "candidates": 0,
+      "oldest": null
+    },
+    {
+      "handle": "thesensedotsol",
+      "pages": 12,
+      "candidates": 15,
+      "oldest": "2025-08-13"
+    },
+    {
+      "handle": "titan_exchange",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2024-11-30"
+    },
+    {
+      "handle": "totalistrading",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-10-29"
+    },
+    {
+      "handle": "tradeneutral",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-06-04"
+    },
+    {
+      "handle": "trepa_io",
+      "pages": 12,
+      "candidates": 2,
+      "oldest": "2025-12-15"
+    },
+    {
+      "handle": "unruggable_io",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-11-05"
+    },
+    {
+      "handle": "usedecal",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-11-10"
+    },
+    {
+      "handle": "watchdotfun",
+      "pages": 12,
+      "candidates": 0,
+      "oldest": "2026-09-18"
+    },
+    {
+      "handle": "xitadel_fi",
+      "pages": 12,
+      "candidates": 3,
+      "oldest": "2026-02-23"
+    },
+    {
+      "handle": "zyntafinance",
+      "pages": 12,
+      "candidates": 1,
+      "oldest": "2025-09-03"
+    }
+  ],
+  "missingRosterHandles": [
+    {
+      "id": "all-perps",
+      "name": "All Perps"
+    },
+    {
+      "id": "energy-substantiation",
+      "name": "Energy Substantiation"
+    }
+  ],
+  "candidateCount": 60,
+  "candidateVideos": 22,
+  "coverage": "Bounded public review: up to 12 cursor pages per known roster account, plus creator profiles and linked original posts. Not an exhaustive X archive."
+}

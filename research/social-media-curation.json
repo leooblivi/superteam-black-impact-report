@@ -1,0 +1,554 @@
+{
+  "reviewed": "2026-12-03",
+  "videos": [
+    {
+      "postId": "2128088364486439006",
+      "author": "HawkFi_",
+      "title": "HawkFi · turning LP challenges into strategy",
+      "channel": "team",
+      "teamIds": [
+        "hawkfi"
+      ],
+      "source": "https://x.com/HawkFi_/status/2128088364486439006",
+      "relatedSources": [
+        "https://x.com/HawkFi_/status/2128088366684258756"
+      ],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2125575602245947556",
+      "author": "crediblefin",
+      "title": "Credible · stablecoins to bank payouts",
+      "channel": "team",
+      "teamIds": [
+        "credible-finance"
+      ],
+      "source": "https://x.com/crediblefin/status/2125575602245947556",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2123416004260720900",
+      "author": "leaps_finance",
+      "title": "Introducing Leaps Finance",
+      "channel": "team",
+      "teamIds": [
+        "leaps-finance"
+      ],
+      "source": "https://x.com/leaps_finance/status/2123416004260720900",
+      "relatedSources": [
+        "https://x.com/superteam/status/2123438729251758425"
+      ],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2025768255819038956",
+      "author": "xitadel_fi",
+      "title": "Xitadel · a different approach to fundraising",
+      "channel": "team",
+      "teamIds": [
+        "xitadel"
+      ],
+      "source": "https://x.com/xitadel_fi/status/2025768255819038956",
+      "relatedSources": [
+        "https://x.com/xitadel_fi/status/2047352497501831491",
+        "https://x.com/xitadel_fi/status/2047352309420851496"
+      ],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2122653634110624191",
+      "author": "JoyrideExchange",
+      "title": "Joyride · options are here",
+      "channel": "team",
+      "teamIds": [
+        "joyride-exchange"
+      ],
+      "source": "https://x.com/JoyrideExchange/status/2122653634110624191",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2119757540779241574",
+      "author": "JoyrideExchange",
+      "title": "Joyride heads to Breakpoint",
+      "channel": "team",
+      "teamIds": [
+        "joyride-exchange"
+      ],
+      "source": "https://x.com/JoyrideExchange/status/2119757540779241574",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2123463258325828005",
+      "author": "nikkideyy",
+      "title": "Nikki meets Leaps · options explained",
+      "channel": "creator",
+      "teamIds": [
+        "leaps-finance"
+      ],
+      "source": "https://x.com/nikkideyy/status/2123463258325828005",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2117225888962183229",
+      "author": "nikkideyy",
+      "title": "Nikki meets Solomon · a productive dollar",
+      "channel": "creator",
+      "teamIds": [
+        "solomon-labs"
+      ],
+      "source": "https://x.com/nikkideyy/status/2117225888962183229",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2112137130592100396",
+      "author": "nikkideyy",
+      "title": "Nikki meets HawkFi · automated LP strategies",
+      "channel": "creator",
+      "teamIds": [
+        "hawkfi"
+      ],
+      "source": "https://x.com/nikkideyy/status/2112137130592100396",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2100569008470970568",
+      "author": "nikkideyy",
+      "title": "Nikki meets Credible · cross-border payments",
+      "channel": "creator",
+      "teamIds": [
+        "credible-finance"
+      ],
+      "source": "https://x.com/nikkideyy/status/2100569008470970568",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2092972245773848751",
+      "author": "nikkideyy",
+      "title": "Nikki meets Cesto · invest in ideas",
+      "channel": "creator",
+      "teamIds": [
+        "cesto"
+      ],
+      "source": "https://x.com/nikkideyy/status/2092972245773848751",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2089706632225915148",
+      "author": "nikkideyy",
+      "title": "Nikki meets Jurassic · fossils onchain",
+      "channel": "creator",
+      "teamIds": [
+        "jurassic"
+      ],
+      "source": "https://x.com/nikkideyy/status/2089706632225915148",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2087542852926722469",
+      "author": "nikkideyy",
+      "title": "Nikki meets One Arena · collectibles in play",
+      "channel": "creator",
+      "teamIds": [
+        "one-arena"
+      ],
+      "source": "https://x.com/nikkideyy/status/2087542852926722469",
+      "relatedSources": [],
+      "basis": "Independent creator coverage of a roster team; no production commission inferred."
+    },
+    {
+      "postId": "2047331847584231894",
+      "author": "SuperteamBlack",
+      "title": "Introducing Superteam Black",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2047331847584231894",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2047354795141562644",
+      "author": "solana",
+      "title": "Meet Superteam Black · shared by Solana",
+      "channel": "ecosystem",
+      "teamIds": [],
+      "source": "https://x.com/solana/status/2047354795141562644",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2102550260417511790",
+      "author": "SuperteamBlack",
+      "title": "Frontier · the trading tournament",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2102550260417511790",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2105284502088298614",
+      "author": "SuperteamBlack",
+      "title": "Frontier heads to Singapore",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2105284502088298614",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2103403108802163071",
+      "author": "SuperteamBlack",
+      "title": "Black’s advice to Colosseum builders",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2103403108802163071",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2103417598281158659",
+      "author": "SuperteamMY",
+      "title": "Consumer Day · builders across APAC",
+      "channel": "ecosystem",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamMY/status/2103417598281158659",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2099327105427488833",
+      "author": "SuperteamMY",
+      "title": "Solana Summit APAC · Singapore invitation",
+      "channel": "ecosystem",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamMY/status/2099327105427488833",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2049324235009704363",
+      "author": "reapglobal",
+      "title": "Reap · supporting Black founders",
+      "channel": "ecosystem",
+      "teamIds": [],
+      "source": "https://x.com/reapglobal/status/2049324235009704363",
+      "relatedSources": [],
+      "basis": "Original attached video. Black connection is explicit in this post or the linked acknowledgment."
+    },
+    {
+      "postId": "2124098979147427880",
+      "author": "SuperteamBlack",
+      "title": "London gathering recap film",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2124098979147427880",
+      "relatedSources": [],
+      "basis": "Existing film; deduplicate by native video ID."
+    },
+    {
+      "postId": "2102225959420322153",
+      "author": "SuperteamBlack",
+      "title": "Summit founder invitation",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2102225959420322153",
+      "relatedSources": [],
+      "basis": "Existing film; deduplicate by native video ID."
+    },
+    {
+      "postId": "2092279580031881308",
+      "author": "SuperteamBlack",
+      "title": "Spout founder film",
+      "channel": "black",
+      "teamIds": [],
+      "source": "https://x.com/SuperteamBlack/status/2092279580031881308",
+      "relatedSources": [],
+      "basis": "Existing film; deduplicate by native video ID."
+    }
+  ],
+  "addedMentions": [
+    {
+      "author": "HawkFi_",
+      "date": "2026-12-02",
+      "title": "HawkFi credits Superteam Black for its founder video filmed at Solana Summit.",
+      "source": "https://x.com/HawkFi_/status/2128088366684258756",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "crediblefin",
+      "date": "2026-11-25",
+      "title": "Credible shares its conversation with Black about connecting stablecoins to business bank payouts.",
+      "source": "https://x.com/crediblefin/status/2125575602245947556",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "thesensedotsol",
+      "date": "2026-11-21",
+      "title": "SENSE shares its work on Black’s London gathering film.",
+      "source": "https://x.com/thesensedotsol/status/2124236958520189176",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "JoyrideExchange",
+      "date": "2026-11-17",
+      "title": "Joyride shares its options video and thanks Superteam and Black.",
+      "source": "https://x.com/JoyrideExchange/status/2122653634110624191",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "crediblefin",
+      "date": "2026-11-15",
+      "title": "Credible joins Black’s London gathering to kick off Breakpoint week.",
+      "source": "https://x.com/crediblefin/status/2122001372296237124",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "JoyrideExchange",
+      "date": "2026-11-09",
+      "title": "Joyride shares its Breakpoint invitation alongside Black’s London gathering announcement.",
+      "source": "https://x.com/JoyrideExchange/status/2119757540779241574",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "leaps_finance",
+      "date": "2026-10-15",
+      "title": "Leaps identifies Superteam Black among the supporters of its onchain liquidity team.",
+      "source": "https://x.com/leaps_finance/status/2110583688585228341",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "gray_chromatic",
+      "date": "2026-10-09",
+      "title": "An ecosystem roundup includes Black’s work during Singapore conference week.",
+      "source": "https://x.com/gray_chromatic/status/2108448278283174238",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "Lavaragexyz",
+      "date": "2026-10-06",
+      "title": "Lavarage thanks Black, Australia and Singapore for its Solana Consumer Day stage appearance.",
+      "source": "https://x.com/Lavaragexyz/status/2107488897311949262",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "solana_devs",
+      "date": "2026-10-06",
+      "title": "Solana Developers spotlights Ship on Solana: Builders Hour with Superteam and Black at TOKEN2049.",
+      "source": "https://x.com/solana_devs/status/2107484936378921446",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "Lavaragexyz",
+      "date": "2026-10-05",
+      "title": "Lavarage announces its Consumer Day appearance and thanks the Black, Australia and Singapore teams.",
+      "source": "https://x.com/Lavaragexyz/status/2107121905639797200",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "thesensedotsol",
+      "date": "2026-10-01",
+      "title": "SENSE shares Black’s Frontier film ahead of Solana Summit Singapore.",
+      "source": "https://x.com/thesensedotsol/status/2105686160572063836",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "SuperteamMY",
+      "date": "2026-09-25",
+      "title": "Superteam Malaysia shares the APAC Consumer Day film with Black and regional cohosts.",
+      "source": "https://x.com/SuperteamMY/status/2103417598281158659",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "thesensedotsol",
+      "date": "2026-09-23",
+      "title": "SENSE shares Black’s Frontier trading tournament film.",
+      "source": "https://x.com/thesensedotsol/status/2102809264138149957",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "thesensedotsol",
+      "date": "2026-09-22",
+      "title": "SENSE credits its video team while sharing Black’s Summit invitation film.",
+      "source": "https://x.com/thesensedotsol/status/2102473471590846794",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "SuperteamMY",
+      "date": "2026-09-14",
+      "title": "Superteam Malaysia announces Solana Summit APAC with Black, Australia and Singapore.",
+      "source": "https://x.com/SuperteamMY/status/2099327105427488833",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "SpoutFi",
+      "date": "2026-08-25",
+      "title": "Spout shares Black’s founder film about borrowing against tokenized stocks.",
+      "source": "https://x.com/SpoutFi/status/2092307879470440706",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "ZyntaFinance",
+      "date": "2026-06-11",
+      "title": "Zynta announces joining Superteam Black while building settlement infrastructure.",
+      "source": "https://x.com/ZyntaFinance/status/2065029107193180417",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "solomon_labs",
+      "date": "2026-06-10",
+      "title": "Solomon announces joining Superteam Black as it builds USDv.",
+      "source": "https://x.com/solomon_labs/status/2064789326982971632",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "sagapad_icm",
+      "date": "2026-05-29",
+      "title": "SagaPad recognizes the mentorship available to Black’s founding cohort.",
+      "source": "https://x.com/sagapad_icm/status/2060276558758130175",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "SpoutFi",
+      "date": "2026-05-13",
+      "title": "Spout reflects on presenting its product to Black’s team in Miami.",
+      "source": "https://x.com/SpoutFi/status/2054600083157467205",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "sagapad_icm",
+      "date": "2026-05-07",
+      "title": "SagaPad shares Black’s Office Hours for founders building on Solana.",
+      "source": "https://x.com/sagapad_icm/status/2052356307798139165",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "superteam",
+      "date": "2026-05-06",
+      "title": "Superteam shares Black’s Colosseum Frontier workshop with Mert from Helius.",
+      "source": "https://x.com/superteam/status/2052071504360464424",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "oxranga",
+      "date": "2026-04-30",
+      "title": "A founder announces a Miami Consumer Day appearance with Black, Superteam and Superteam USA.",
+      "source": "https://x.com/oxranga/status/2049901487732539844",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "reapglobal",
+      "date": "2026-04-29",
+      "title": "Reap announces its partnership and welcome offer for Black founders.",
+      "source": "https://x.com/reapglobal/status/2049324235009704363",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "lootgo_official",
+      "date": "2026-04-24",
+      "title": "LootGo credits Black with valuable connections, honest feedback and access to founder perks.",
+      "source": "https://x.com/lootgo_official/status/2047565194575147418",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "thesensedotsol",
+      "date": "2026-04-24",
+      "title": "SENSE credits its collaboration with Black on the program’s launch film.",
+      "source": "https://x.com/thesensedotsol/status/2047532224040640599",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "sagapad_icm",
+      "date": "2026-04-24",
+      "title": "SagaPad joins Black’s founding cohort and highlights mentorship, distribution and founder perks.",
+      "source": "https://x.com/sagapad_icm/status/2047510285477421356",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "cfldotfun",
+      "date": "2026-04-24",
+      "title": "CFL celebrates joining Black’s initial cohort and thanks the program team.",
+      "source": "https://x.com/cfldotfun/status/2047465547949064652",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "Kormos_fi",
+      "date": "2026-04-23",
+      "title": "Kormos announces joining the Superteam Black cohort.",
+      "source": "https://x.com/Kormos_fi/status/2047380145942544812",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "solana",
+      "date": "2026-04-23",
+      "title": "Solana introduces Superteam Black’s founder success program.",
+      "source": "https://x.com/solana/status/2047354795141562644",
+      "kind": "Ecosystem",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "xitadel_fi",
+      "date": "2026-04-23",
+      "title": "Xitadel thanks Black for its promotional video and welcomes joining the initial cohort.",
+      "source": "https://x.com/xitadel_fi/status/2047352309420851496",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    },
+    {
+      "author": "omnipair",
+      "date": "2026-04-23",
+      "title": "Omnipair credits Black with growth mentorship, creative guidance, RPC credits and operational perks.",
+      "source": "https://x.com/omnipair/status/2047343378694648050",
+      "kind": "Team",
+      "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+    }
+  ],
+  "excluded": [
+    {
+      "source": "https://x.com/gray_chromatic/status/2108448278283174238",
+      "reason": "Broad ecosystem roundup retained as an X mention, rather than a dedicated cohort film."
+    },
+    {
+      "source": "https://x.com/xitadel_fi/status/2047352497501831491",
+      "reason": "Acknowledgment retained as provenance for the linked original video; related thanks post already added to the wall."
+    }
+  ]
+}

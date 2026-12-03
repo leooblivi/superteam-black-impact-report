@@ -1,90 +1,27 @@
 [
   {
-    "author": "superteam",
-    "date": "2026-11-16",
-    "title": "incredible to see the strength of the @SuperteamBlack cohort in their first year!! \n\nonward & upward",
-    "source": "https://x.com/superteam/status/2122398559362482347",
-    "kind": "Ecosystem",
-    "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
-  },
-  {
-    "author": "sagapad_icm",
-    "date": "2026-11-04",
-    "title": "SagaPad thanks Superteam Black for its guidance and support after being featured at Solana Summit India.",
-    "source": "https://x.com/sagapad_icm/status/2117916406754775534",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\sagapad.html; original post ID timestamp validated.",
-    "context": "original",
-    "kind": "Mention"
-  },
-  {
-    "author": "VulsightSec",
-    "date": "2026-09-02",
-    "title": "Vulsight confirms complimentary senior-led reviews and discounted audits for Superteam Black teams.",
-    "source": "https://x.com/VulsightSec/status/2095168236769739080",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\VulsightSec-page4.html; original post ID timestamp validated.",
-    "context": "quote of SuperteamBlack",
-    "kind": "Mention"
-  },
-  {
-    "author": "SuperteamTalent",
-    "date": "2026-10-26",
-    "title": "Superteam Talent announces its partnership connecting Black founders with ecosystem talent.",
-    "source": "https://x.com/SuperteamTalent/status/2114686056373125163",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-SuperteamTalent.html; original post ID timestamp validated.",
-    "context": "twiscan original",
-    "kind": "Mention"
+    "author": "HawkFi_",
+    "date": "2026-12-02",
+    "title": "HawkFi credits Superteam Black for its founder video filmed at Solana Summit.",
+    "source": "https://x.com/HawkFi_/status/2128088366684258756",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
     "author": "crediblefin",
-    "date": "2026-10-07",
-    "title": "Credible reflects on participating in Ship on Solana: Builders Hour with Superteam and Superteam Black.",
-    "source": "https://x.com/crediblefin/status/2107821394251899026",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-crediblefin.html; original post ID timestamp validated.",
-    "context": "twiscan original",
-    "kind": "Mention"
+    "date": "2026-11-25",
+    "title": "Credible shares its conversation with Black about connecting stablecoins to business bank payouts.",
+    "source": "https://x.com/crediblefin/status/2125575602245947556",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "0xjakesaga",
-    "date": "2026-11-04",
-    "title": "SagaPad founder Jake on the operator guidance, mentors and partner perks available through Superteam Black.",
-    "source": "https://x.com/0xjakesaga/status/2117785822993043685",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\sagapad.html; original post ID timestamp validated.",
-    "context": "quoted original",
-    "kind": "Mention"
-  },
-  {
-    "author": "arbital_xyz",
-    "date": "2026-08-25",
-    "title": "Arbital celebrates joining Superteam Black.",
-    "source": "https://x.com/arbital_xyz/status/2092160936538992810",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\nt-arbital.html; original post ID timestamp validated.",
-    "context": "quote of SuperteamBlack",
-    "kind": "Mention"
-  },
-  {
-    "author": "farhaj",
-    "date": "2026-11-16",
-    "title": "Was great to jam! Long Superteam Black",
-    "source": "https://x.com/farhaj/status/2122430757905817993",
-    "kind": "Reply",
-    "evidence": "Quoted reply to @SaigonButcher and @SuperteamBlack in STB post2122433167948759213; research/stb-nitter.html"
-  },
-  {
-    "author": "SuperteamAU",
-    "date": "2026-10-09",
-    "title": "HONOURED TO HAVE CO-HOSTED SOLANA SUMMIT SINGAPORE 🇸🇬🇦🇺\n\nAlongside @SuperteamSG and @SuperteamBlack ",
-    "source": "https://x.com/SuperteamAU/status/2108485183045521427",
+    "author": "thesensedotsol",
+    "date": "2026-11-21",
+    "title": "SENSE shares its work on Black’s London gathering film.",
+    "source": "https://x.com/thesensedotsol/status/2124236958520189176",
     "kind": "Ecosystem",
-    "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
-  },
-  {
-    "author": "legiondotcc",
-    "date": "2026-08-04",
-    "title": "Legion announces that it is part of Superteam Black.",
-    "source": "https://x.com/legiondotcc/status/2084563254781546882",
-    "evidence": "Public original post/reply and body checked in research\\legion-mentions-page.html; original post ID timestamp validated.",
-    "context": "quote of SuperteamBlack",
-    "kind": "Mention"
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
     "author": "adityashetts",
@@ -104,11 +41,77 @@
   },
   {
     "author": "SaigonButcher",
+    "date": "2026-11-19",
+    "title": "Congrats to Leaps Finance for going live. Earn $/ yield upfront selling covered calls. \n\nThese guys are part of Wintermute & Delphi program as well as members of @SuperteamBlack Harvest volatility. 🐐",
+    "source": "https://x.com/SaigonButcher/status/2123430266282856890",
+    "kind": "Mention",
+    "evidence": "Verified original post in archived STB repost inventory: stb-nitter.html"
+  },
+  {
+    "author": "sunnyteehee",
+    "date": "2026-11-18",
+    "title": "thanks to this guy, we now have @SuperteamBlack cases to keep these amazing Solana badges safe.",
+    "source": "https://x.com/sunnyteehee/status/2123014873118593373",
+    "kind": "Mention",
+    "evidence": "Verified original post in archived STB repost inventory: stb-nitter.html"
+  },
+  {
+    "author": "JoyrideExchange",
+    "date": "2026-11-17",
+    "title": "Joyride shares its options video and thanks Superteam and Black.",
+    "source": "https://x.com/JoyrideExchange/status/2122653634110624191",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "farhaj",
+    "date": "2026-11-16",
+    "title": "Was great to jam! Long Superteam Black",
+    "source": "https://x.com/farhaj/status/2122430757905817993",
+    "kind": "Reply",
+    "evidence": "Quoted reply to @SaigonButcher and @SuperteamBlack in STB post2122433167948759213; research/stb-nitter.html"
+  },
+  {
+    "author": "superteam",
+    "date": "2026-11-16",
+    "title": "incredible to see the strength of the @SuperteamBlack cohort in their first year!! \n\nonward & upward",
+    "source": "https://x.com/superteam/status/2122398559362482347",
+    "kind": "Ecosystem",
+    "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
+  },
+  {
+    "author": "SaigonButcher",
     "date": "2026-11-16",
     "title": "Day 1 of Breakpoint was an absolute banger. \n\nSolana is now on mainnet as 1.0. \n\nGot to meet IRL & w",
     "source": "https://x.com/SaigonButcher/status/2122392772896506335",
     "kind": "Program team",
     "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
+  },
+  {
+    "author": "sagapad_icm",
+    "date": "2026-11-16",
+    "title": "A pre-Breakpoint gathering before Breakpoint is elite scheduling.\n\nLondon's about to be full of builders pitching each other in the coffee line ☕\n\nSee you at Olympia, Black fam 🖤",
+    "source": "https://x.com/sagapad_icm/status/2122196854997946710",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\london-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2121939747761271224"
+  },
+  {
+    "author": "crediblefin",
+    "date": "2026-11-15",
+    "title": "Credible joins Black’s London gathering to kick off Breakpoint week.",
+    "source": "https://x.com/crediblefin/status/2122001372296237124",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "banescusebi",
+    "date": "2026-11-15",
+    "title": "awesome event! thank you 🙏🏻",
+    "source": "https://x.com/banescusebi/status/2121955981701898247",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\london-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2121939747761271224"
   },
   {
     "author": "CDSecurity_io",
@@ -119,6 +122,126 @@
     "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
   },
   {
+    "author": "JoyrideExchange",
+    "date": "2026-11-09",
+    "title": "Joyride shares its Breakpoint invitation alongside Black’s London gathering announcement.",
+    "source": "https://x.com/JoyrideExchange/status/2119757540779241574",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "sagapad_icm",
+    "date": "2026-11-04",
+    "title": "SagaPad thanks Superteam Black for its guidance and support after being featured at Solana Summit India.",
+    "source": "https://x.com/sagapad_icm/status/2117916406754775534",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\sagapad.html; original post ID timestamp validated.",
+    "context": "original",
+    "kind": "Mention"
+  },
+  {
+    "author": "0xjakesaga",
+    "date": "2026-11-04",
+    "title": "SagaPad founder Jake on the operator guidance, mentors and partner perks available through Superteam Black.",
+    "source": "https://x.com/0xjakesaga/status/2117785822993043685",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\sagapad.html; original post ID timestamp validated.",
+    "context": "quoted original",
+    "kind": "Mention"
+  },
+  {
+    "author": "SuperteamTalent",
+    "date": "2026-10-26",
+    "title": "Superteam Talent announces its partnership connecting Black founders with ecosystem talent.",
+    "source": "https://x.com/SuperteamTalent/status/2114686056373125163",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-SuperteamTalent.html; original post ID timestamp validated.",
+    "context": "twiscan original",
+    "kind": "Mention"
+  },
+  {
+    "author": "ItsShad0wWalker",
+    "date": "2026-10-23",
+    "title": "Vulsight on meeting Solana builders in Singapore and supporting Superteam Black teams with security reviews.",
+    "source": "https://x.com/ItsShad0wWalker/status/2113596837081055684",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\ItsShad0wWalker-page3.html; original post ID timestamp validated.",
+    "context": "original",
+    "kind": "Mention"
+  },
+  {
+    "author": "leaps_finance",
+    "date": "2026-10-15",
+    "title": "Leaps identifies Superteam Black among the supporters of its onchain liquidity team.",
+    "source": "https://x.com/leaps_finance/status/2110583688585228341",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "ItsShad0wWalker",
+    "date": "2026-10-14",
+    "title": "A Singapore recap mentioning conversations with Superteam Black and the Solana ecosystem.",
+    "source": "https://x.com/ItsShad0wWalker/status/2110299590398267752",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\ItsShad0wWalker-page3.html; original post ID timestamp validated.",
+    "context": "original",
+    "kind": "Mention"
+  },
+  {
+    "author": "inno_sol",
+    "date": "2026-10-11",
+    "title": "An ecosystem roundup highlights Black co-hosting Solana Summit Singapore and appearing at the TOKEN2049 Startup Stage.",
+    "source": "https://x.com/inno_sol/status/2109271574180409546",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-SuperteamSG.html; original post ID timestamp validated.",
+    "context": "twiscan original",
+    "kind": "Mention"
+  },
+  {
+    "author": "SuperteamAU",
+    "date": "2026-10-09",
+    "title": "HONOURED TO HAVE CO-HOSTED SOLANA SUMMIT SINGAPORE 🇸🇬🇦🇺\n\nAlongside @SuperteamSG and @SuperteamBlack ",
+    "source": "https://x.com/SuperteamAU/status/2108485183045521427",
+    "kind": "Ecosystem",
+    "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
+  },
+  {
+    "author": "gray_chromatic",
+    "date": "2026-10-09",
+    "title": "An ecosystem roundup includes Black’s work during Singapore conference week.",
+    "source": "https://x.com/gray_chromatic/status/2108448278283174238",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "crediblefin",
+    "date": "2026-10-07",
+    "title": "Credible reflects on participating in Ship on Solana: Builders Hour with Superteam and Superteam Black.",
+    "source": "https://x.com/crediblefin/status/2107821394251899026",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-crediblefin.html; original post ID timestamp validated.",
+    "context": "twiscan original",
+    "kind": "Mention"
+  },
+  {
+    "author": "Lavaragexyz",
+    "date": "2026-10-06",
+    "title": "Lavarage thanks Black, Australia and Singapore for its Solana Consumer Day stage appearance.",
+    "source": "https://x.com/Lavaragexyz/status/2107488897311949262",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "solana_devs",
+    "date": "2026-10-06",
+    "title": "Solana Developers spotlights Ship on Solana: Builders Hour with Superteam and Black at TOKEN2049.",
+    "source": "https://x.com/solana_devs/status/2107484936378921446",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "SuperteamAU",
+    "date": "2026-10-06",
+    "title": "Superteam Australia celebrates opening Solana Summit Singapore alongside the Black and Singapore teams.",
+    "source": "https://x.com/SuperteamAU/status/2107311455880261638",
+    "evidence": "Public original post/reply and body checked in research\\stb-nitter-older.html; original post ID timestamp validated.",
+    "context": "quoted original",
+    "kind": "Mention"
+  },
+  {
     "author": "SuperteamAU",
     "date": "2026-10-06",
     "title": "DOORS ARE OPEN 🇸🇬\n\nSolana Summit Singapore is officially live, and we're proud to co-host it with @S",
@@ -127,12 +250,211 @@
     "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
   },
   {
+    "author": "Lavaragexyz",
+    "date": "2026-10-05",
+    "title": "Lavarage announces its Consumer Day appearance and thanks the Black, Australia and Singapore teams.",
+    "source": "https://x.com/Lavaragexyz/status/2107121905639797200",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "thesensedotsol",
+    "date": "2026-10-01",
+    "title": "SENSE shares Black’s Frontier film ahead of Solana Summit Singapore.",
+    "source": "https://x.com/thesensedotsol/status/2105686160572063836",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "SuperteamMY",
+    "date": "2026-09-25",
+    "title": "Superteam Malaysia shares the APAC Consumer Day film with Black and regional cohosts.",
+    "source": "https://x.com/SuperteamMY/status/2103417598281158659",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "gray_chromatic",
+    "date": "2026-09-25",
+    "title": "An ecosystem spotlight features Credible and recognizes support from Superteam India and Superteam Black.",
+    "source": "https://x.com/gray_chromatic/status/2103278957999304743",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-crediblefin.html; original post ID timestamp validated.",
+    "context": "twiscan original",
+    "kind": "Mention"
+  },
+  {
+    "author": "thesensedotsol",
+    "date": "2026-09-24",
+    "title": "Wow congrats teammm",
+    "source": "https://x.com/thesensedotsol/status/2103182082830971380",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
+    "author": "MoneyCrptBunny",
+    "date": "2026-09-24",
+    "title": "Real infrastructure support that actually moves the needle for early teams.",
+    "source": "https://x.com/MoneyCrptBunny/status/2103151775499125076",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
+    "author": "JosipVolarevic2",
+    "date": "2026-09-24",
+    "title": "absolutely cracked milestone.\n\n10M next 🫡",
+    "source": "https://x.com/JosipVolarevic2/status/2103141095018565780",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
+    "author": "Leon_Defi",
+    "date": "2026-09-24",
+    "title": "finally some real utility",
+    "source": "https://x.com/Leon_Defi/status/2103132598549749840",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
     "author": "SaigonButcher",
     "date": "2026-09-24",
     "title": "Big thanks to all of our partners & perk providers. In this market, every dollar matters because ear",
     "source": "https://x.com/SaigonButcher/status/2103129277726413234",
     "kind": "Program team",
     "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
+  },
+  {
+    "author": "SuperteamAR",
+    "date": "2026-09-24",
+    "title": "big thank you to the contributors",
+    "source": "https://x.com/SuperteamAR/status/2103077821375725660",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
+    "author": "superteam",
+    "date": "2026-09-24",
+    "title": "builders are winning 🫡",
+    "source": "https://x.com/superteam/status/2103068449522204919",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
+    "author": "SuperteamAU",
+    "date": "2026-09-24",
+    "title": "This is huge!",
+    "source": "https://x.com/SuperteamAU/status/2103055517203767466",
+    "kind": "Reply",
+    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
+    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+  },
+  {
+    "author": "thesensedotsol",
+    "date": "2026-09-23",
+    "title": "SENSE shares Black’s Frontier trading tournament film.",
+    "source": "https://x.com/thesensedotsol/status/2102809264138149957",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "thesensedotsol",
+    "date": "2026-09-22",
+    "title": "SENSE credits its video team while sharing Black’s Summit invitation film.",
+    "source": "https://x.com/thesensedotsol/status/2102473471590846794",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "sunnyteehee",
+    "date": "2026-09-18",
+    "title": "Sunny thanks Black, Australia and Singapore for bringing Solana Summit APAC to Singapore.",
+    "source": "https://x.com/sunnyteehee/status/2100909011365417139",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-sunnyteehee.html; original post ID timestamp validated.",
+    "context": "twiscan original",
+    "kind": "Mention"
+  },
+  {
+    "author": "SuperteamMY",
+    "date": "2026-09-14",
+    "title": "Superteam Malaysia announces Solana Summit APAC with Black, Australia and Singapore.",
+    "source": "https://x.com/SuperteamMY/status/2099327105427488833",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "ItsShad0wWalker",
+    "date": "2026-09-02",
+    "title": "Vulsight team member welcomes hands-on security support for Black founders.",
+    "source": "https://x.com/ItsShad0wWalker/status/2095168912736534982",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\ItsShad0wWalker-page3.html; original post ID timestamp validated.",
+    "context": "quote of SuperteamBlack",
+    "kind": "Mention"
+  },
+  {
+    "author": "VulsightSec",
+    "date": "2026-09-02",
+    "title": "Vulsight confirms complimentary senior-led reviews and discounted audits for Superteam Black teams.",
+    "source": "https://x.com/VulsightSec/status/2095168236769739080",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\VulsightSec-page4.html; original post ID timestamp validated.",
+    "context": "quote of SuperteamBlack",
+    "kind": "Mention"
+  },
+  {
+    "author": "VulsightSec",
+    "date": "2026-09-02",
+    "title": "Vulsight announces security reviews, cohort audit pricing and direct researcher access for Black teams.",
+    "source": "https://x.com/VulsightSec/status/2095167460840181849",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\VulsightSec-page4.html; original post ID timestamp validated.",
+    "context": "original",
+    "kind": "Mention"
+  },
+  {
+    "author": "SpoutFi",
+    "date": "2026-08-25",
+    "title": "Spout shares Black’s founder film about borrowing against tokenized stocks.",
+    "source": "https://x.com/SpoutFi/status/2092307879470440706",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "arbital_xyz",
+    "date": "2026-08-25",
+    "title": "Arbital celebrates joining Superteam Black.",
+    "source": "https://x.com/arbital_xyz/status/2092160936538992810",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\nt-arbital.html; original post ID timestamp validated.",
+    "context": "quote of SuperteamBlack",
+    "kind": "Mention"
+  },
+  {
+    "author": "legiondotcc",
+    "date": "2026-08-04",
+    "title": "Legion announces that it is part of Superteam Black.",
+    "source": "https://x.com/legiondotcc/status/2084563254781546882",
+    "evidence": "Public original post/reply and body checked in research\\legion-mentions-page.html; original post ID timestamp validated.",
+    "context": "quote of SuperteamBlack",
+    "kind": "Mention"
+  },
+  {
+    "author": "trepa_io",
+    "date": "2026-07-31",
+    "title": "Trepa announces joining the Superteam Black cohort in July. The team later discontinued the product in August.",
+    "source": "https://x.com/trepa_io/status/2083207323842204104",
+    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-trepa_io.html; original post ID timestamp validated.",
+    "context": "twiscan original",
+    "kind": "Mention"
+  },
+  {
+    "author": "watchdotfun",
+    "date": "2026-07-31",
+    "title": "The legendary curator behind the Rolex \"Bruce Wayne\" GMT-Master II is none other than @SuperteamBlack Lead - @SaigonButcher .\n\nGrab your tickets before his drop goes live 👇🏼",
+    "source": "https://x.com/watchdotfun/status/2083145753875337251",
+    "kind": "Mention",
+    "evidence": "Verified original post in archived STB repost inventory: stb-nitter-page4.html"
   },
   {
     "author": "Josh_E_Wa",
@@ -159,189 +481,131 @@
     "evidence": "Observed original post in STB public repost inventory; not a follower-count claim"
   },
   {
-    "author": "SaigonButcher",
-    "date": "2026-11-19",
-    "title": "Congrats to Leaps Finance for going live. Earn $/ yield upfront selling covered calls. \n\nThese guys are part of Wintermute & Delphi program as well as members of @SuperteamBlack Harvest volatility. 🐐",
-    "source": "https://x.com/SaigonButcher/status/2123430266282856890",
-    "kind": "Mention",
-    "evidence": "Verified original post in archived STB repost inventory: stb-nitter.html"
+    "author": "ZyntaFinance",
+    "date": "2026-06-11",
+    "title": "Zynta announces joining Superteam Black while building settlement infrastructure.",
+    "source": "https://x.com/ZyntaFinance/status/2065029107193180417",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "sunnyteehee",
-    "date": "2026-11-18",
-    "title": "thanks to this guy, we now have @SuperteamBlack cases to keep these amazing Solana badges safe.",
-    "source": "https://x.com/sunnyteehee/status/2123014873118593373",
-    "kind": "Mention",
-    "evidence": "Verified original post in archived STB repost inventory: stb-nitter.html"
-  },
-  {
-    "author": "watchdotfun",
-    "date": "2026-07-31",
-    "title": "The legendary curator behind the Rolex \"Bruce Wayne\" GMT-Master II is none other than @SuperteamBlack Lead - @SaigonButcher .\n\nGrab your tickets before his drop goes live 👇🏼",
-    "source": "https://x.com/watchdotfun/status/2083145753875337251",
-    "kind": "Mention",
-    "evidence": "Verified original post in archived STB repost inventory: stb-nitter-page4.html"
-  },
-  {
-    "author": "ItsShad0wWalker",
-    "date": "2026-10-23",
-    "title": "Vulsight on meeting Solana builders in Singapore and supporting Superteam Black teams with security reviews.",
-    "source": "https://x.com/ItsShad0wWalker/status/2113596837081055684",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\ItsShad0wWalker-page3.html; original post ID timestamp validated.",
-    "context": "original",
-    "kind": "Mention"
-  },
-  {
-    "author": "ItsShad0wWalker",
-    "date": "2026-10-14",
-    "title": "A Singapore recap mentioning conversations with Superteam Black and the Solana ecosystem.",
-    "source": "https://x.com/ItsShad0wWalker/status/2110299590398267752",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\ItsShad0wWalker-page3.html; original post ID timestamp validated.",
-    "context": "original",
-    "kind": "Mention"
-  },
-  {
-    "author": "inno_sol",
-    "date": "2026-10-11",
-    "title": "An ecosystem roundup highlights Black co-hosting Solana Summit Singapore and appearing at the TOKEN2049 Startup Stage.",
-    "source": "https://x.com/inno_sol/status/2109271574180409546",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-SuperteamSG.html; original post ID timestamp validated.",
-    "context": "twiscan original",
-    "kind": "Mention"
-  },
-  {
-    "author": "SuperteamAU",
-    "date": "2026-10-06",
-    "title": "Superteam Australia celebrates opening Solana Summit Singapore alongside the Black and Singapore teams.",
-    "source": "https://x.com/SuperteamAU/status/2107311455880261638",
-    "evidence": "Public original post/reply and body checked in research\\stb-nitter-older.html; original post ID timestamp validated.",
-    "context": "quoted original",
-    "kind": "Mention"
-  },
-  {
-    "author": "gray_chromatic",
-    "date": "2026-09-25",
-    "title": "An ecosystem spotlight features Credible and recognizes support from Superteam India and Superteam Black.",
-    "source": "https://x.com/gray_chromatic/status/2103278957999304743",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-crediblefin.html; original post ID timestamp validated.",
-    "context": "twiscan original",
-    "kind": "Mention"
-  },
-  {
-    "author": "sunnyteehee",
-    "date": "2026-09-18",
-    "title": "Sunny thanks Black, Australia and Singapore for bringing Solana Summit APAC to Singapore.",
-    "source": "https://x.com/sunnyteehee/status/2100909011365417139",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-sunnyteehee.html; original post ID timestamp validated.",
-    "context": "twiscan original",
-    "kind": "Mention"
-  },
-  {
-    "author": "ItsShad0wWalker",
-    "date": "2026-09-02",
-    "title": "Vulsight team member welcomes hands-on security support for Black founders.",
-    "source": "https://x.com/ItsShad0wWalker/status/2095168912736534982",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\ItsShad0wWalker-page3.html; original post ID timestamp validated.",
-    "context": "quote of SuperteamBlack",
-    "kind": "Mention"
-  },
-  {
-    "author": "VulsightSec",
-    "date": "2026-09-02",
-    "title": "Vulsight announces security reviews, cohort audit pricing and direct researcher access for Black teams.",
-    "source": "https://x.com/VulsightSec/status/2095167460840181849",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\VulsightSec-page4.html; original post ID timestamp validated.",
-    "context": "original",
-    "kind": "Mention"
-  },
-  {
-    "author": "trepa_io",
-    "date": "2026-07-31",
-    "title": "Trepa announces joining the Superteam Black cohort in July. The team later discontinued the product in August.",
-    "source": "https://x.com/trepa_io/status/2083207323842204104",
-    "evidence": "Public original post/reply and body checked in research\\mentions-v9\\tw-trepa_io.html; original post ID timestamp validated.",
-    "context": "twiscan original",
-    "kind": "Mention"
-  },
-  {
-    "author": "banescusebi",
-    "date": "2026-11-15",
-    "title": "awesome event! thank you 🙏🏻",
-    "source": "https://x.com/banescusebi/status/2121955981701898247",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\london-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2121939747761271224"
+    "author": "solomon_labs",
+    "date": "2026-06-10",
+    "title": "Solomon announces joining Superteam Black as it builds USDv.",
+    "source": "https://x.com/solomon_labs/status/2064789326982971632",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
     "author": "sagapad_icm",
-    "date": "2026-11-16",
-    "title": "A pre-Breakpoint gathering before Breakpoint is elite scheduling.\n\nLondon's about to be full of builders pitching each other in the coffee line ☕\n\nSee you at Olympia, Black fam 🖤",
-    "source": "https://x.com/sagapad_icm/status/2122196854997946710",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\london-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2121939747761271224"
+    "date": "2026-05-29",
+    "title": "SagaPad recognizes the mentorship available to Black’s founding cohort.",
+    "source": "https://x.com/sagapad_icm/status/2060276558758130175",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "SpoutFi",
+    "date": "2026-05-13",
+    "title": "Spout reflects on presenting its product to Black’s team in Miami.",
+    "source": "https://x.com/SpoutFi/status/2054600083157467205",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "sagapad_icm",
+    "date": "2026-05-07",
+    "title": "SagaPad shares Black’s Office Hours for founders building on Solana.",
+    "source": "https://x.com/sagapad_icm/status/2052356307798139165",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
     "author": "superteam",
-    "date": "2026-09-24",
-    "title": "builders are winning 🫡",
-    "source": "https://x.com/superteam/status/2103068449522204919",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "date": "2026-05-06",
+    "title": "Superteam shares Black’s Colosseum Frontier workshop with Mert from Helius.",
+    "source": "https://x.com/superteam/status/2052071504360464424",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "oxranga",
+    "date": "2026-04-30",
+    "title": "A founder announces a Miami Consumer Day appearance with Black, Superteam and Superteam USA.",
+    "source": "https://x.com/oxranga/status/2049901487732539844",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "reapglobal",
+    "date": "2026-04-29",
+    "title": "Reap announces its partnership and welcome offer for Black founders.",
+    "source": "https://x.com/reapglobal/status/2049324235009704363",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "lootgo_official",
+    "date": "2026-04-24",
+    "title": "LootGo credits Black with valuable connections, honest feedback and access to founder perks.",
+    "source": "https://x.com/lootgo_official/status/2047565194575147418",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
     "author": "thesensedotsol",
-    "date": "2026-09-24",
-    "title": "Wow congrats teammm",
-    "source": "https://x.com/thesensedotsol/status/2103182082830971380",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "date": "2026-04-24",
+    "title": "SENSE credits its collaboration with Black on the program’s launch film.",
+    "source": "https://x.com/thesensedotsol/status/2047532224040640599",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "MoneyCrptBunny",
-    "date": "2026-09-24",
-    "title": "Real infrastructure support that actually moves the needle for early teams.",
-    "source": "https://x.com/MoneyCrptBunny/status/2103151775499125076",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "author": "sagapad_icm",
+    "date": "2026-04-24",
+    "title": "SagaPad joins Black’s founding cohort and highlights mentorship, distribution and founder perks.",
+    "source": "https://x.com/sagapad_icm/status/2047510285477421356",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "SuperteamAR",
-    "date": "2026-09-24",
-    "title": "big thank you to the contributors",
-    "source": "https://x.com/SuperteamAR/status/2103077821375725660",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "author": "cfldotfun",
+    "date": "2026-04-24",
+    "title": "CFL celebrates joining Black’s initial cohort and thanks the program team.",
+    "source": "https://x.com/cfldotfun/status/2047465547949064652",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "Leon_Defi",
-    "date": "2026-09-24",
-    "title": "finally some real utility",
-    "source": "https://x.com/Leon_Defi/status/2103132598549749840",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "author": "Kormos_fi",
+    "date": "2026-04-23",
+    "title": "Kormos announces joining the Superteam Black cohort.",
+    "source": "https://x.com/Kormos_fi/status/2047380145942544812",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "SuperteamAU",
-    "date": "2026-09-24",
-    "title": "This is huge!",
-    "source": "https://x.com/SuperteamAU/status/2103055517203767466",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "author": "solana",
+    "date": "2026-04-23",
+    "title": "Solana introduces Superteam Black’s founder success program.",
+    "source": "https://x.com/solana/status/2047354795141562644",
+    "kind": "Ecosystem",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   },
   {
-    "author": "JosipVolarevic2",
-    "date": "2026-09-24",
-    "title": "absolutely cracked milestone.\n\n10M next 🫡",
-    "source": "https://x.com/JosipVolarevic2/status/2103141095018565780",
-    "kind": "Reply",
-    "evidence": "Reply visibly attached to official Superteam Black post in research\\mentions-v9\\perks-replies.html",
-    "replyTo": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    "author": "xitadel_fi",
+    "date": "2026-04-23",
+    "title": "Xitadel thanks Black for its promotional video and welcomes joining the initial cohort.",
+    "source": "https://x.com/xitadel_fi/status/2047352309420851496",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
+  },
+  {
+    "author": "omnipair",
+    "date": "2026-04-23",
+    "title": "Omnipair credits Black with growth mentorship, creative guidance, RPC credits and operational perks.",
+    "source": "https://x.com/omnipair/status/2047343378694648050",
+    "kind": "Team",
+    "evidence": "Original public post reviewed 3 December 2026; paraphrased summary. Quote-post context retained where applicable."
   }
 ]
