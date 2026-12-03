@@ -15,3 +15,7 @@
 
 /* Provider lanes use dark tiles, including entries without an external link. */
 .partner-marquee .partner-set>a .partner-logo,.partner-marquee .partner-set>a .brand-symbol{color:#eff1e9}.partner-marquee .partner-set>a{opacity:1}.partner-marquee .partner-set>a:hover .brand-symbol{opacity:.75}.city-preview-brand .logo{width:145px;height:42px;max-width:100%}.city-preview-brand .brand-symbol-ink{mask-position:left center;-webkit-mask-position:left center}
+
+.city-timeline.year-logo-board{padding:32px 5% 40px;color:#182016;border-top:0;border-bottom:0}
+.city-timeline .year-month-rail button:focus-visible,.city-timeline a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:650px){.city-timeline.year-logo-board{padding:24px 22px 30px}}

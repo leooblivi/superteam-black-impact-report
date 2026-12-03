@@ -5,6 +5,10 @@ Annual edition in progress, reviewed 3 December 2026. Framework: 1 January–31 
 Live: https://superteam-black-impact-report.vercel.app/
 Repo: https://github.com/leooblivi/superteam-black-impact-report (public)
 
+## Latest layout update — 3 December 2026
+
+Based on `0128344` (latest main), preserving the transparent logos, hero motion, project studio and event globe. Removed the “Explore project wins” hero action and 2026 navigation link. The standalone “The year in view” section is hidden; its logo board and 12-month rail now render in The wins city's Timeline view beside City and List. Period, activity-type and text filters cover the existing timeline; all currently visible entries, source links and detail popovers are retained. Unchained remains hidden as in the approved main revision; underlying annual evidence is unchanged. Empty months stay blank. `app/year-logo-board.js` is the active timeline, not the older `app/annual-review.js`.
+
 ## Typical perk model — 3 December 2026
 
 `app/perk-capacity-model.json`, `app/perk-capacity-math.mjs` and `app/perk-capacity.js` replace the hardcoded $2.368M credit-only card with the owner's typical model. Free credits/services/cashback total $83,700 per eligible team; owner-confirmed modeled savings are Zellic $10,000 plus Little Unusual $3,000. Total: $96,700 × a fixed 37-team baseline = $3,577,900. The baseline is intentionally separate from the current 39-team roster.
