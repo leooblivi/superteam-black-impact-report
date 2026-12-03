@@ -1,5 +1,12 @@
 # Local report revision — 3 December 2026
 
+## Latest polish — synchronized plain-title sheen
+
+Plain title now uses a transparent alpha mask (`public/concepts/logo-type-plain-mask.png`) and a moving gradient instead of a flat image. The plain wordmark and ANNUAL REPORT share `hero-sheen-sync`, 14-second duration, zero delay. Sheen sweeps while the plain phase is visible; collage transition remains unchanged. Pause/resume freezes both gradients plus the title crossfade. Reduced motion keeps a static plain title. Renderer regenerates the mask with the artwork.
+
+Browser checked identical background positions/durations on both title lines and shared paused state. Production build passed. This is the follow-up polish to the released podcast/hero revision.
+
+
 ## Release update — two-step podcast selection and hero navigation
 
 Supersedes the autoplay behavior described below. Playlist row click now selects a record and shows its sleeve/cover without creating an iframe. The large play button on the left starts playback. Switching rows removes the previous player and returns to cover mode. Browser verified Oro selection (zero iframe), explicit play (correct Mvhc7TYqq4k embed), then Legion selection (player removed).

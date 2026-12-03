@@ -14,6 +14,7 @@ for word,top,maxheight in [('SUPERTEAM',35,430),('BLACK',350,590)]:
  f=ImageFont.truetype('.logo-work/archivo-heavy.ttf',size);box=f.getbbox(word)
  d.text(((W-box[2]+box[0])/2-box[0],top-box[1]),word,font=f,fill=255)
 plain=Image.new('RGB',(W,H),(244,245,239));plain.paste((18,23,17),(0,0),mask);plain.save(out/'logo-type-plain.png',optimize=True)
+plain_mask=Image.new('RGBA',(W,H),(255,255,255,0));plain_mask.putalpha(mask);plain_mask.save(out/'logo-type-plain-mask.png',optimize=True)
 allowed=np.asarray(mask.resize((W//S,H//S),Image.Resampling.BOX))>240
 occupied=np.zeros_like(allowed);ys,xs=np.where(allowed);rng=random.Random(2603)
 brands=[b for b in json.loads((root/'app/brand-assets.json').read_text()).values() if b['group'] in ['cohort','perks']]
