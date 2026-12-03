@@ -132,7 +132,7 @@
       "id": "totalis-annual-yc-investment",
       "date": "2026-04-13",
       "title": "Totalis · Reported $500K YC investment settled in USDC",
-      "summary": "Totalis reported receiving Y Combinator’s $500,000 investment in USDC on Solana. Black’s role in securing this investment has not been confirmed.",
+      "summary": "Totalis reported receiving Y Combinator’s $500,000 investment in USDC on Solana.",
       "kind": "Team milestone",
       "source": "https://www.totalis.trade/blogs/yc-500k-usdc",
       "teamId": "totalis"
@@ -1524,5 +1524,5 @@
       "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
     }
   ],
-  "coverageNote": "2026 year-to-date edition, reviewed 3 December. Earlier company outcomes and late-year activity are still being documented. Financial cards retain their stated reporting intervals."
+  "coverageNote": "2026 year-to-date edition, reviewed 3 December. Financial cards retain their stated reporting intervals."
 }

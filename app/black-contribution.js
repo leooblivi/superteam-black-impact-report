@@ -9,6 +9,7 @@ export function getWinContribution(teamId,winId){
 
 export default function BlackContribution({teamId,winId}){
   const {actions}=getWinContribution(teamId,winId);
+  if(!actions.length)return null;
   return <aside className={'black-contribution'+(!actions.length?' contribution-pending':'')} aria-label="How Black helped">
     <div className="contribution-heading"><h5>How Black helped</h5>{!actions.length&&<span className="contribution-basis">To confirm</span>}</div>
     {actions.length?actions.map(action=><div className="contribution-action" key={action.id}>
