@@ -8,6 +8,6 @@ Nikki’s coverage is credited to the creator, not presented as commissioned Bla
 
 Titles and mention summaries are original paraphrases. Raw post text, HTML and API payloads remain in ignored `.media-work/`. No new financial results or win counts are inferred from video scripts or social testimonials. The original 76 Black-post inventory and all financial rollups remain unchanged.
 
-The hero’s support-announcement tile was replaced by “17 countries”, as directly requested by the program owner. This is an owner-supplied figure, not a total computed from the event map.
+The hero’s support-announcement tile was replaced by “17+ countries”, as directly requested by the program owner. This is an owner-supplied figure, not a total computed from the event map.
 
 Validation: production build; impact, annual and attribution checks; unique native video IDs and post timestamps; all existing X mentions preserved; desktop source filters and 390px card bounds. In the local Chrome check, X videos switched to the existing original-post fallback, including a previously published film. CDN range requests returned 206 video/mp4 for the sampled HawkFi, Nikki and London streams, so successful inline playback is not claimed.
