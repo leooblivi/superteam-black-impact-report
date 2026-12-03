@@ -9,3 +9,9 @@
 @media(prefers-reduced-motion:reduce){.hero-motion-toggle{display:none}}
 .hero-network-motion{isolation:auto;mix-blend-mode:multiply}.hero-network-motion>video,.hero-network-motion>img{mix-blend-mode:normal}
 .year-month-logos>span,.year-month-logos>span.light{width:100%;height:23px;max-width:85px}.year-month-logos .brand-symbol-ink{mask-position:left center;-webkit-mask-position:left center}
+
+/* The former annual board lives inside the city Updates view. */
+.city-updates-board{background:#e9ece3;color:#171d17;padding:30px;max-width:none;margin:0}.city-section .city-updates-board .year-board-heading{color:#171d17}.city-section .city-updates-board .year-month-rail button{color:#171d17}.city-section .city-updates-board .year-month-rail button.selected{color:#f0f2e9}.city-section .city-updates-board .year-tile-main{color:inherit}.city-toolbar:has(>.city-view:only-child){justify-content:flex-end}.city-updates-board .year-board-expand{color:#171d17;border-color:#929b87}@media(max-width:800px){.city-updates-board{padding:18px 12px}.city-toolbar .city-view{flex-shrink:0}}
+
+/* Provider lanes use dark tiles, including entries without an external link. */
+.partner-marquee .partner-set>a .partner-logo,.partner-marquee .partner-set>a .brand-symbol{color:#eff1e9}.partner-marquee .partner-set>a{opacity:1}.partner-marquee .partner-set>a:hover .brand-symbol{opacity:.75}.city-preview-brand .logo{width:145px;height:42px;max-width:100%}.city-preview-brand .brand-symbol-ink{mask-position:left center;-webkit-mask-position:left center}

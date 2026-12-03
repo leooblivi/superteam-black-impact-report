@@ -1,7 +1,7 @@
 'use client';
 
 import {useEffect,useRef,useState} from 'react';
-import {X,Menu,Search,Plus,Minus,ExternalLink,Play,Building2,Download} from 'lucide-react';
+import {X,Menu,Search,Plus,Minus,ExternalLink,Play,ArrowUpRight,Download} from 'lucide-react';
 import D from './impact-data.json';
 import E from './directories-data.json';
 import CityPanorama from './city-panorama';
@@ -9,8 +9,8 @@ import TweetWall from './tweet-wall';
 import IndexPodcast from './index-podcast';
 import EventSections from './event-explorer';
 import BlackContribution from './black-contribution';
-import AnnualReview from './year-logo-board';
 import HeroMark from './hero-motion';
+import HeroLogoTitle from './hero-logo-title';
 import BrandLogo from './brand-logo';
 import ReadingDetails,{publicHref} from './reading-details';
 import WinStory from './win-story';
@@ -76,6 +76,6 @@ function SourcesPanel({close}){
 
 export default function ImpactReport(){
   const [team,setTeam]=useState(null),[rollup,setRollup]=useState(null),[menu,setMenu]=useState(false),[sources,setSources]=useState(false);
-  const links=[['year','2026'],['wins','Wins'],['irl','Events'],['media','Media'],['podcast','Podcast'],['perks','Perks'],['mentors','Mentors'],['cohort','Cohort']];
-  return <><header className="header"><Brand/><nav aria-label="Report sections">{links.map(([id,title])=><a key={id} href={'#'+id}>{title}</a>)}</nav><div className="header-right"><button className="icon-button menu-button" aria-label="Toggle navigation" aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X size={23}/>:<Menu size={23}/>}</button></div></header>{menu&&<nav className="mobile-nav" aria-label="Mobile navigation">{links.map(([id,title])=><a key={id} href={'#'+id} onClick={()=>setMenu(false)}>{title}</a>)}</nav>}<main><section className="hero" id="top"><div className="hero-main"><div className="hero-copy"><h1 className="report-title"><span>SUPERTEAM</span><span>BLACK</span><span>ANNUAL REPORT</span></h1><p className="hero-duration">2026 · ANNUAL IMPACT REPORT</p><div className="hero-actions"><a className="button primary" href="#wins"><Building2 size={18}/>Explore project wins</a><a className="text-button" href="#media"><Play size={16}/>Watch founder stories</a></div></div><HeroMark/></div><div className="hero-stats"><a href="#cohort"><b>{D.teams.length}</b><span>cohort teams</span></a><a href="#perks"><b>$1.2M+</b><span>perks redeemed</span></a><a href="#media"><b>50+</b><span>STB videos</span></a><a href="#perks"><b>50+</b><span>support announcements</span></a></div></section><AnnualReview/><CityPanorama data={D} open={setTeam} Logo={Logo} metricValue={metricValue} metricName={metricName}/><Media/><IndexPodcast openTeam={setTeam}/><TweetWall Embed={XEmbed}/><Perks/><Mentors/><EventSections photos={D.photos}/><Cohort open={setTeam}/><Partners/><footer className="footer"><div><Brand/><span>2026 annual report</span></div><div><a href="#top">Back to top</a></div></footer></main>{team&&<TeamPanel team={team} close={()=>setTeam(null)}/>} {rollup&&<MetricsPanel rollup={rollup} close={()=>setRollup(null)}/>} {sources&&<SourcesPanel close={()=>setSources(false)}/>}</>;
+  const links=[['irl','Events'],['media','Media'],['podcast','Podcast'],['perks','Perks'],['mentors','Mentors'],['cohort','Cohort']];
+  return <><header className="header"><Brand/><nav aria-label="Report sections">{links.map(([id,title])=><a key={id} href={'#'+id}>{title}</a>)}</nav><div className="header-right"><button className="icon-button menu-button" aria-label="Toggle navigation" aria-expanded={menu} onClick={()=>setMenu(!menu)}>{menu?<X size={23}/>:<Menu size={23}/>}</button></div></header>{menu&&<nav className="mobile-nav" aria-label="Mobile navigation">{links.map(([id,title])=><a key={id} href={'#'+id} onClick={()=>setMenu(false)}>{title}</a>)}</nav>}<main><section className="hero" id="top"><div className="hero-main"><div className="hero-copy"><HeroLogoTitle/><div className="hero-actions hero-section-links"><a className="button primary" href="#podcast"><Play size={16}/>Listen to The Index</a><a className="button secondary" href="#perks">Explore perks<ArrowUpRight size={16}/></a><a className="text-button" href="#irl">Our events<ArrowUpRight size={16}/></a><a className="text-button" href="#media"><Play size={16}/>Founder stories</a></div></div><HeroMark/></div><div className="hero-stats"><a href="#cohort"><b>{D.teams.length}</b><span>cohort teams</span></a><a href="#perks"><b>$1.2M+</b><span>perks redeemed</span></a><a href="#media"><b>50+</b><span>STB videos</span></a><a href="#perks"><b>50+</b><span>support announcements</span></a></div></section><CityPanorama data={D} open={setTeam} Logo={Logo} metricValue={metricValue} metricName={metricName}/><Media/><IndexPodcast openTeam={setTeam}/><TweetWall Embed={XEmbed}/><Perks/><Mentors/><EventSections photos={D.photos}/><Cohort open={setTeam}/><Partners/><footer className="footer"><div><Brand/><span>2026 annual report</span></div><div><a href="#top">Back to top</a></div></footer></main>{team&&<TeamPanel team={team} close={()=>setTeam(null)}/>} {rollup&&<MetricsPanel rollup={rollup} close={()=>setRollup(null)}/>} {sources&&<SourcesPanel close={()=>setSources(false)}/>}</>;
 }

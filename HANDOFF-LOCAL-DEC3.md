@@ -1,5 +1,27 @@
 # Local report revision — 3 December 2026
 
+## Latest update — alternating logo typography and vinyl podcast library
+
+Local changes after production 0128344; NOT pushed/deployed. Includes the pending city/header/provider revisions below.
+
+- User approved the dense logo-type hero concept, then requested alternating it over the actual title. `app/hero-logo-title.js` now overlays exactly aligned plain and collage images (2560x850), crossfading every 14s. Both raster layers use identical Archivo 900 letterforms. No silhouette/outline is drawn in the collage. Visible ANNUAL REPORT stays below, with accessible full h1 text. Pause/resume control and reduced-motion static plain version included. Existing hero network video stays at right.
+- `scripts/render-logo-type-dense.py`: alpha-aware packing places all 79 verified cohort/provider identities in 618 placements. Logos nest into transparent areas; mixed orientation and size follows contours. Outputs under `public/concepts/`; original first draft retained for history. Dense standalone review: /concepts/hero-logo-type.html. Main title uses logo-type-plain.png and logo-type-dense-artwork.png. Python renderer needs Pillow/numpy; Archivo heavy font and masks from earlier brand pipeline. Original font preparation uses fontTools/brotli; workspace-only brotli install is in ignored .logo-work/python.
+- Rebuilt `app/index-podcast.js` as a vinyl library. All 13 episodes render in a fixed-height native vertical scroll playlist on the right, no expand button, no count/category/year labels. Each row is a CSS vinyl disc with the real logo, team name, duration and play control. Left idle artwork is a poster sleeve plus large grooved record; clicking starts the existing privacy-enhanced YouTube player. Clicking any playlist entry selects and requests autoplay immediately, replacing iframe key/video id. Team and original YouTube links remain compact beneath the player.
+- `app/record-library.css` is LAST stylesheet, after brand-edition.css; includes record design and hero crossfade/layout. Mobile stacks player and scroll list; reduced motion disables disc/equalizer/title animations.
+- Browser verified loaded hero images, alternate opacity states, pause/resume, proper title width (54% desktop / full mobile CSS), all 13 tracks in DOM, native playlist overflow (545px viewport vs 1131px content), scrolling to final watch.fun entry and correct _gtKrFj0yS0 embed. Desktop visual pass. Playback still depends on YouTube availability/browser autoplay permission; visible native controls and original YouTube link remain. No fresh mobile visual pass for this revision.
+
+
+## Latest update — consolidated city and logo fixes
+
+Local changes after production commit 0128344; not yet pushed/deployed.
+
+- Removed Wins and 2026 from desktop/mobile header links, and removed hero Explore project wins CTA.
+- Removed the standalone annual section. All monthly cards remain in the new Updates view within Wins City (City / List / Updates). Embedded YearLogoBoard retains 12 month controls, 5 initial cards, expand-to-all, source links and hover details. October verified 30 cards after expansion. These entries include perks, interviews, workshops and events; they are not relabeled as team wins.
+- Removed the redundant team name beside the existing wordmark in city support preview. Enlarged the wordmark; accessible label/title retain identity.
+- Fixed provider marquee: both linked and unlinked providers use ivory ink on the dark lane, rather than almost invisible dark ink.
+- Existing city art, evidence data, attribution and hero film unchanged.
+
+
 ## Latest update — transparent brand system and hero film
 
 This revision supersedes the logo and hero descriptions below. Local only; no push or deployment.
