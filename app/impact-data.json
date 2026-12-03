@@ -258,6 +258,34 @@
       ],
       "wins": [
         {
+          "teamId": "archer-exchange",
+          "id": "archer-exchange-annual-social-2128146438333005948",
+          "date": "2026-12-02",
+          "publishedDate": "2026-12-02",
+          "category": "Partnership",
+          "title": "Launched on Tread",
+          "summary": "Archer connected its orderbook to Tread’s trading and market-making tools.",
+          "source": "https://x.com/ArcherExchange_/status/2128146438333005948",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
+          "teamId": "archer-exchange",
+          "id": "archer-exchange-annual-social-2125604135097766172",
+          "date": "2026-11-25",
+          "publishedDate": "2026-11-25",
+          "category": "Partnership",
+          "title": "DFlow integration went live",
+          "summary": "Archer announced that DFlow could access its orderbook liquidity across Solana apps, wallets and trading terminals.",
+          "source": "https://x.com/ArcherExchange_/status/2125604135097766172",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
           "id": "archer-exchange-win-0",
           "title": "Crossed $1B in cumulative trading volume",
           "summary": "Archer reported more than $1B traded since launch, eight months earlier.",
@@ -785,7 +813,36 @@
           "title": "xitter.gq"
         }
       ],
-      "wins": [],
+      "wins": [
+        {
+          "teamId": "crypto-fantasy-league-cfl",
+          "id": "crypto-fantasy-league-cfl-annual-social-2054592592231428196",
+          "date": "2026-05-13",
+          "publishedDate": "2026-05-13",
+          "category": "Product",
+          "title": "Launched CFL Terminal",
+          "summary": "CFL introduced a terminal showing token and stock gainers and losers in real time.",
+          "source": "https://x.com/cfldotfun/status/2054592592231428196",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
+          "teamId": "crypto-fantasy-league-cfl",
+          "id": "crypto-fantasy-league-cfl-annual-social-2054230157217702023",
+          "date": "2026-05-12",
+          "publishedDate": "2026-05-12",
+          "category": "Product",
+          "title": "Launched on World Money",
+          "summary": "CFL launched its multiplayer trading product on World Money.",
+          "source": "https://x.com/cfldotfun/status/2054230157217702023",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        }
+      ],
       "logoDark": false,
       "logoSource": "https://x.com/cfldotfun",
       "logoFromTwitter": true,
@@ -1133,6 +1190,20 @@
           "metrics": [],
           "status": "documented",
           "datePrecision": null
+        },
+        {
+          "teamId": "decal",
+          "id": "decal-annual-social-2061811783749304403",
+          "date": "2026-06-02",
+          "publishedDate": "2026-06-02",
+          "category": "Product",
+          "title": "Launched Decal Treasury",
+          "summary": "Decal launched an automated treasury feature linking returns on idle cash to merchant loyalty rewards.",
+          "source": "https://x.com/useDecal/status/2061811783749304403",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
         }
       ],
       "logoDark": false,
@@ -1386,6 +1457,34 @@
           ],
           "status": "documented",
           "datePrecision": null
+        },
+        {
+          "teamId": "encifher",
+          "id": "encifher-annual-social-2027028384451383587",
+          "date": "2026-02-26",
+          "publishedDate": "2026-02-26",
+          "category": "Product",
+          "title": "Added private TRON bridging",
+          "summary": "Encifher announced private bridging between TRON and six other supported chains.",
+          "source": "https://x.com/encifherio/status/2027028384451383587",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
+          "teamId": "encifher",
+          "id": "encifher-annual-social-2023766206877208987",
+          "date": "2026-02-17",
+          "publishedDate": "2026-02-17",
+          "category": "Product",
+          "title": "Launched Encrypt V2 cross-chain bridging",
+          "summary": "Encifher launched Encrypt V2 with private bridging across Solana, Polygon, BNB Chain, Base, Arbitrum and Ethereum.",
+          "source": "https://x.com/encifherio/status/2023766206877208987",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
         }
       ],
       "logoDark": false,
@@ -1433,6 +1532,36 @@
       "photos": []
     },
     {
+      "id": "energy-substantiation",
+      "name": "Energy Substantiation",
+      "description": "A tokenization platform bringing physically backed spot energy commodities onchain, starting with crude oil.",
+      "country": null,
+      "website": null,
+      "twitter": null,
+      "profileSource": "https://app.notion.com/42a1b9df1f248114ad68f743fd9972d0",
+      "logo": null,
+      "logoStatus": "unavailable",
+      "logoSource": null,
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "A tokenization platform bringing physically backed spot energy commodities onchain, starting with crude oil.",
+        "source": "https://app.notion.com/42a1b9df1f248114ad68f743fd9972d0"
+      },
+      "reviewedSources": [
+        {
+          "source": "https://app.notion.com/42a1b9df1f248114ad68f743fd9972d0",
+          "reviewed": "2026-12-03"
+        }
+      ],
+      "wins": [],
+      "metrics": [],
+      "joined": null,
+      "researchNotes": [],
+      "photos": []
+    },
+    {
       "id": "flint-superis-labs",
       "name": "Flint/ Superis Labs",
       "description": "An onchain trading venue building spot and perpetual markets on Solana.",
@@ -1471,6 +1600,19 @@
         }
       ],
       "wins": [
+        {
+          "teamId": "flint-superis-labs",
+          "id": "flint-annual-competition-final",
+          "date": "2026-11-27",
+          "publishedDate": "2026-11-27",
+          "category": "Traction",
+          "title": "Finalized its devnet competition with 21 winners",
+          "summary": "Flint published its final competition leaderboard, allocating a 10,000 USDC prize pool across 21 traders. The trading competition used devnet funds; this is not real-money trading volume.",
+          "source": "https://x.com/flint_trade_/status/2126291905214320875",
+          "evidence": null,
+          "metrics": [],
+          "status": "documented"
+        },
         {
           "id": "flint-superis-labs-win-0",
           "title": "8,376 traders tested perpetuals devnet",
@@ -2922,6 +3064,20 @@
       ],
       "wins": [
         {
+          "teamId": "neutral-trade",
+          "id": "neutral-annual-1ndex-listing",
+          "date": "2026-12-01",
+          "publishedDate": "2026-12-01",
+          "datePrecision": "publication",
+          "category": "Partnership",
+          "title": "Announced strategy listings on 1ndex by 1Token",
+          "summary": "Neutral Trade announced that its 16 live strategies were listed on 1ndex, 1Token’s strategy discovery platform. The article’s listing snapshot is dated 26 November.",
+          "source": "https://www.neutral.trade/blog/neutral-trade-strategies-on-1ndex-by-1token",
+          "evidence": null,
+          "metrics": [],
+          "status": "documented"
+        },
+        {
           "id": "neutral-trade-win-1",
           "title": "SOL Yield Vault went live",
           "summary": "Neutral Trade launched its first SOL-denominated vault, run by Xanthas, accepting SOL and wSOL.",
@@ -2962,6 +3118,21 @@
           ],
           "status": "documented",
           "datePrecision": null
+        },
+        {
+          "teamId": "neutral-trade",
+          "id": "neutral-annual-yzi-investment",
+          "date": "2026-09-01",
+          "publishedDate": "2026-09-01",
+          "datePrecision": "publication",
+          "category": "Funding",
+          "title": "Reported an investment from YZi Labs",
+          "summary": "Neutral Trade reported a new investment from YZi Labs through EASY Residency Cohort 4 in its August recap.",
+          "source": "https://www.neutral.trade/blog/august-2026-monthly-update",
+          "evidence": null,
+          "metrics": [],
+          "status": "documented",
+          "fundingAmountDisclosure": "undisclosed"
         }
       ],
       "logoDark": false,
@@ -3272,6 +3443,20 @@
       ],
       "wins": [
         {
+          "teamId": "one-arena",
+          "id": "one-arena-annual-social-2127797380783427813",
+          "date": "2026-12-01",
+          "publishedDate": "2026-12-01",
+          "category": "Product",
+          "title": "Launched the One Arena Advent Calendar",
+          "summary": "One Arena launched an in-app Advent Calendar with daily rewards and a campaign running through 24 December.",
+          "source": "https://x.com/Rosentica/status/2127797380783427813",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
           "id": "one-arena-win-1",
           "title": "Pack Royale went live",
           "summary": "Rosentica announced its multiplayer pack-battle mode. The September 25 team post is embedded with its date in a founder interview.",
@@ -3401,6 +3586,20 @@
         }
       ],
       "wins": [
+        {
+          "teamId": "oro",
+          "id": "oro-annual-social-2110036125943517213",
+          "date": "2026-10-13",
+          "publishedDate": "2026-10-13",
+          "category": "Partnership",
+          "title": "GOLD went live on Umbra",
+          "summary": "Oro announced private onchain holding and trading of GOLD through Umbra.",
+          "source": "https://x.com/orogoldapp/status/2110036125943517213",
+          "evidence": null,
+          "sourceAccess": "Original company post read via its public timeline; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
         {
           "id": "oro-win-1",
           "title": "Dividends by Oro launched",
@@ -3706,6 +3905,20 @@
         }
       ],
       "wins": [
+        {
+          "teamId": "solomon-labs",
+          "id": "solomon-labs-annual-social-2126365946004553749",
+          "date": "2026-11-27",
+          "publishedDate": "2026-11-27",
+          "category": "Partnership",
+          "title": "USDv went live on Project 0",
+          "summary": "Solomon announced that USDv was available on Project 0, extending its stablecoin integrations.",
+          "source": "https://x.com/solomon_labs/status/2126365946004553749",
+          "evidence": null,
+          "sourceAccess": "Original company social announcement; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
         {
           "id": "solomon-labs-win-0",
           "title": "USDv reached $8.8M circulating supply",
@@ -4109,6 +4322,20 @@
       ],
       "wins": [
         {
+          "teamId": "titan-exchange",
+          "id": "titan-exchange-annual-social-2123489284313215198",
+          "date": "2026-11-19",
+          "publishedDate": "2026-11-19",
+          "category": "Product",
+          "title": "Added leveraged ANT markets",
+          "summary": "Titan launched Ocelot’s leveraged ANT instruments, with 3x long and 2x short markets.",
+          "source": "https://x.com/Titan_Exchange/status/2123489284313215198",
+          "evidence": null,
+          "sourceAccess": "Original company social announcement; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
           "id": "titan-exchange-win-2",
           "title": "Integrated Exponent risk tranches",
           "summary": "Titan enabled native minting and redemption of Senior and Junior tranches from Exponent markets.",
@@ -4230,6 +4457,48 @@
         }
       ],
       "wins": [
+        {
+          "teamId": "totalis",
+          "id": "totalis-annual-social-2127794866822561809",
+          "date": "2026-12-01",
+          "publishedDate": "2026-12-01",
+          "category": "Product",
+          "title": "Opened Totalis to everyone",
+          "summary": "Totalis opened public access to HIP-4 outcome markets, combos and its improved RFQ trading experience.",
+          "source": "https://x.com/totalistrading/status/2127794866822561809",
+          "evidence": null,
+          "sourceAccess": "Original company social announcement; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
+          "teamId": "totalis",
+          "id": "totalis-annual-social-2123252753229090851",
+          "date": "2026-11-19",
+          "publishedDate": "2026-11-19",
+          "category": "Product",
+          "title": "Launched RFQ trading on HIP-4 markets",
+          "summary": "Totalis launched request-for-quote execution on HIP-4 outcome markets.",
+          "source": "https://x.com/totalistrading/status/2123252753229090851",
+          "evidence": null,
+          "sourceAccess": "Original company social announcement; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
+        {
+          "teamId": "totalis",
+          "id": "totalis-annual-social-2123076777966698799",
+          "date": "2026-11-18",
+          "publishedDate": "2026-11-18",
+          "category": "Partnership",
+          "title": "Ares integrated Totalis combos",
+          "summary": "Totalis announced that its HIP-4 combos were live on Ares.",
+          "source": "https://x.com/totalistrading/status/2123076777966698799",
+          "evidence": null,
+          "sourceAccess": "Original company social announcement; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
+        },
         {
           "id": "totalis-win-2",
           "title": "Outcome rewards and 172 markets live",
@@ -4410,6 +4679,78 @@
       "photos": []
     },
     {
+      "id": "unruggable",
+      "name": "Unruggable",
+      "description": "Hardware and software wallet for Solana.",
+      "country": "United Kingdom",
+      "website": null,
+      "twitter": "https://x.com/unruggable_io",
+      "profileSource": "https://app.notion.com/42a1b9df1f2481b4a259f69b886b9a0e",
+      "logo": "/logos/annual/unruggable.jpg",
+      "logoStatus": "official_profile_image",
+      "logoSource": "https://pbs.twimg.com/profile_images/2115587452622479360/lxQhBTQP_400x400.jpg",
+      "status": "listed",
+      "statusNote": null,
+      "statusSource": null,
+      "latest": {
+        "text": "Hardware and software wallet for Solana.",
+        "source": "https://app.notion.com/42a1b9df1f2481b4a259f69b886b9a0e"
+      },
+      "reviewedSources": [
+        {
+          "source": "https://app.notion.com/42a1b9df1f2481b4a259f69b886b9a0e",
+          "reviewed": "2026-12-03"
+        }
+      ],
+      "wins": [
+        {
+          "teamId": "unruggable",
+          "id": "unruggable-annual-strategic-funding",
+          "date": "2026-11-05",
+          "publishedDate": "2026-11-05",
+          "category": "Funding",
+          "title": "Raised $500K in strategic funding",
+          "summary": "Unruggable announced $500,000 in strategic funding led by Colosseum and investors across the Solana ecosystem.",
+          "source": "https://x.com/unruggable_io/status/2118389947933597960",
+          "evidence": null,
+          "metrics": [
+            {
+              "id": "unruggable-strategic-capital-2026-11-05",
+              "teamId": "unruggable",
+              "teamName": "Unruggable",
+              "entity": "Unruggable",
+              "metricType": "capital_raised",
+              "amount": 500000,
+              "unit": "USD",
+              "periodType": "event",
+              "asOf": "2026-11-05",
+              "source": "https://x.com/unruggable_io/status/2118389947933597960",
+              "deduplicationKey": "unruggable-strategic-2026"
+            }
+          ],
+          "status": "documented"
+        }
+      ],
+      "metrics": [
+        {
+          "id": "unruggable-strategic-capital-2026-11-05",
+          "teamId": "unruggable",
+          "teamName": "Unruggable",
+          "entity": "Unruggable",
+          "metricType": "capital_raised",
+          "amount": 500000,
+          "unit": "USD",
+          "periodType": "event",
+          "asOf": "2026-11-05",
+          "source": "https://x.com/unruggable_io/status/2118389947933597960",
+          "deduplicationKey": "unruggable-strategic-2026"
+        }
+      ],
+      "joined": null,
+      "researchNotes": [],
+      "photos": []
+    },
+    {
       "id": "watch-fun",
       "name": "watch.fun",
       "description": "Collectible watch drops and distribution on Solana.",
@@ -4515,6 +4856,20 @@
           "metrics": [],
           "status": "documented",
           "datePrecision": null
+        },
+        {
+          "teamId": "xitadel",
+          "id": "xitadel-annual-social-2055211599263371426",
+          "date": "2026-05-15",
+          "publishedDate": "2026-05-15",
+          "category": "Traction",
+          "title": "Completed its first lending-token lifecycle",
+          "summary": "Xitadel reported completing funding, activation, maturity and redemption for its first lending-token lifecycle, with $330,000 in lending and 68,165 swaps.",
+          "source": "https://x.com/xitadel_fi/status/2055211599263371426",
+          "evidence": null,
+          "sourceAccess": "Original company social announcement; publication date verified from the X status timestamp.",
+          "metrics": [],
+          "status": "documented"
         }
       ],
       "logoDark": false,
@@ -10691,6 +11046,19 @@
       "deduplicationKey": "totalis-yc-2026"
     },
     {
+      "id": "unruggable-strategic-capital-2026-11-05",
+      "teamId": "unruggable",
+      "teamName": "Unruggable",
+      "entity": "Unruggable",
+      "metricType": "capital_raised",
+      "amount": 500000,
+      "unit": "USD",
+      "periodType": "event",
+      "asOf": "2026-11-05",
+      "source": "https://x.com/unruggable_io/status/2118389947933597960",
+      "deduplicationKey": "unruggable-strategic-2026"
+    },
+    {
       "amount": 320000000,
       "unit": "USD",
       "metricType": "payment_volume",
@@ -10710,10 +11078,10 @@
     {
       "id": "capital",
       "title": "Verified cohort funding",
-      "amount": 6500000,
+      "amount": 7000000,
       "unit": "USD",
       "basis": "Disclosed 2026 company investments",
-      "scope": "3 verified funding events · Black’s fundraising role is shown separately",
+      "scope": "4 verified funding events · Black’s fundraising role is shown separately",
       "metrics": [
         {
           "entity": "Credible Finance",
@@ -10758,6 +11126,19 @@
           "source": "https://www.totalis.trade/blogs/yc-500k-usdc",
           "datePrecision": "publication",
           "deduplicationKey": "totalis-yc-2026"
+        },
+        {
+          "id": "unruggable-strategic-capital-2026-11-05",
+          "teamId": "unruggable",
+          "teamName": "Unruggable",
+          "entity": "Unruggable",
+          "metricType": "capital_raised",
+          "amount": 500000,
+          "unit": "USD",
+          "periodType": "event",
+          "asOf": "2026-11-05",
+          "source": "https://x.com/unruggable_io/status/2118389947933597960",
+          "deduplicationKey": "unruggable-strategic-2026"
         }
       ]
     },
@@ -11002,7 +11383,7 @@
     {
       "id": "2026-02",
       "label": "Feb",
-      "teamWins": 0,
+      "teamWins": 2,
       "programPosts": 0,
       "perkUpdates": 0,
       "reviewStatus": "limited_sources"
@@ -11026,7 +11407,7 @@
     {
       "id": "2026-05",
       "label": "May",
-      "teamWins": 1,
+      "teamWins": 4,
       "programPosts": 6,
       "perkUpdates": 3,
       "reviewStatus": "partial_sources"
@@ -11034,7 +11415,7 @@
     {
       "id": "2026-06",
       "label": "Jun",
-      "teamWins": 0,
+      "teamWins": 1,
       "programPosts": 6,
       "perkUpdates": 1,
       "reviewStatus": "partial_sources"
@@ -11058,7 +11439,7 @@
     {
       "id": "2026-09",
       "label": "Sept",
-      "teamWins": 17,
+      "teamWins": 18,
       "programPosts": 22,
       "perkUpdates": 2,
       "reviewStatus": "partial_sources"
@@ -11066,7 +11447,7 @@
     {
       "id": "2026-10",
       "label": "Oct",
-      "teamWins": 18,
+      "teamWins": 19,
       "programPosts": 9,
       "perkUpdates": 3,
       "reviewStatus": "partial_sources"
@@ -11074,7 +11455,7 @@
     {
       "id": "2026-11",
       "label": "Nov",
-      "teamWins": 14,
+      "teamWins": 21,
       "programPosts": 5,
       "perkUpdates": 1,
       "reviewStatus": "partial_sources"
@@ -11082,7 +11463,7 @@
     {
       "id": "2026-12",
       "label": "Dec",
-      "teamWins": 0,
+      "teamWins": 4,
       "programPosts": 0,
       "perkUpdates": 0,
       "reviewStatus": "in_progress"

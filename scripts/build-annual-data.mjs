@@ -7,6 +7,8 @@ const a=read('research/annual-additions.json');
 const p=read('app/index-podcast-data.json');
 const unique=(rows,key)=>[...new Map(rows.map(row=>[key(row),row])).values()];
 const inPeriod=date=>date>=a.start&&date<=a.asOf;
+for(const team of a.teams||[])if(!d.teams.some(t=>t.id===team.id))d.teams.push(team);
+d.teams.sort((x,y)=>x.name.localeCompare(y.name));
 for(const team of d.teams){
   team.wins=unique([...team.wins,...a.teamWins.filter(w=>w.teamId===team.id)],w=>w.id).sort((x,y)=>y.date.localeCompare(x.date));
   team.metrics=unique([...team.metrics,...team.wins.flatMap(w=>w.metrics)],m=>m.id);
@@ -49,6 +51,11 @@ const entries=unique([
 ],r=>r.source+'|'+r.kind+'|'+r.date).filter(r=>inPeriod(r.date)).sort((x,y)=>x.date.localeCompare(y.date)||x.title.localeCompare(y.title));
 write('app/annual-data.json',{year:a.year,start:a.start,end:a.end,asOf:a.asOf,status:a.status,publicLaunchDate:a.publicLaunchDate,months,entries,events:a.events,workshops:a.workshops,coverageNote:'2026 year-to-date edition, reviewed 3 December. Financial cards retain their stated reporting intervals.'});
 const c=read('app/black-contributions.json');
+for(const win of a.teamWins){
+  if(c.wins[win.id])continue;
+  const actionIds=Object.values(c.actions).filter(action=>action.teamId===win.teamId&&action.scope==='team').map(action=>action.id);
+  c.wins[win.id]={teamId:win.teamId,actionIds,status:actionIds.length?'documented':'needs_confirmation'};
+}
 c.actions['totalis-launch-amplification']={id:'totalis-launch-amplification',teamId:'totalis',category:'Launch amplification',text:'Black operators Anh and Shek publicly shared Totalis’s Solana launch.',basis:'public_source',scope:'milestone',sources:[{url:'https://x.com/SaigonButcher/status/2059059881702007013',label:'Anh’s launch post',date:'2026-05-25'},{url:'https://x.com/shek_dev/status/2059242527547633733',label:'Shek’s launch post',date:'2026-05-26'}]};
 c.wins['totalis-annual-yc-investment']={teamId:'totalis',actionIds:[],status:'needs_confirmation',detailRequest:'Investment preceded Black’s public launch. Do not infer fundraising assistance.'};
 c.wins['totalis-annual-solana-launch']={teamId:'totalis',actionIds:['totalis-launch-amplification'],status:'documented'};

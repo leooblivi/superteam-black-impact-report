@@ -1,0 +1,380 @@
+{
+  "reviewedOn": "2026-12-03",
+  "source": "https://app.notion.com/p/Superteam-Black-Teams-Public-bde7f38d01294f84962b078105c2e124",
+  "policy": "Profile funding fields lack round dates and may be cumulative. Use dated original social announcements or primary company/investor sources before adding annual funding. Preserve separate token sales, project fundraising and operating volumes.",
+  "teams": [
+    {
+      "name": "All Perps",
+      "profileUrl": "https://app.notion.com/3e31b9df1f2480a0a751e6f610531156",
+      "socialUrl": null,
+      "reviewStatus": "no_social_in_roster",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Arbital",
+      "profileUrl": "https://app.notion.com/3f71b9df1f248062a677d8968c70b1ef",
+      "socialUrl": "https://x.com/arbital_xyz",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 18,
+      "readVia": "https://www.nitter.gq/arbital_xyz",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Archer Exchange",
+      "profileUrl": "https://app.notion.com/3601b9df1f2480b989c8c02355b71d1c",
+      "socialUrl": "https://x.com/archerexchange_",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 10,
+      "readVia": "https://www.nitter.gq/archerexchange_",
+      "includedNewMilestones": [
+        "archer-exchange-annual-social-2125604135097766172",
+        "archer-exchange-annual-social-2128146438333005948"
+      ]
+    },
+    {
+      "name": "Cesto",
+      "profileUrl": "https://app.notion.com/3d71b9df1f2480309a3bf358d592f1b3",
+      "socialUrl": "https://x.com/cesto_co",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 19,
+      "readVia": "https://www.nitter.gq/cesto_co",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Credible Finance",
+      "profileUrl": "https://app.notion.com/38e1b9df1f248093965fd638f99adf69",
+      "socialUrl": "https://x.com/Crediblefin",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 10,
+      "readVia": "https://www.nitter.gq/Crediblefin",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Crypto Fantasy League (CFL)",
+      "profileUrl": "https://app.notion.com/a6da1ff8b4f04307a52f7df36e6e8a2c",
+      "socialUrl": "https://x.com/cfldotfun",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 13,
+      "readVia": "https://www.nitter.gq/cfldotfun",
+      "includedNewMilestones": [
+        "crypto-fantasy-league-cfl-annual-social-2054230157217702023",
+        "crypto-fantasy-league-cfl-annual-social-2054592592231428196"
+      ]
+    },
+    {
+      "name": "Dabba",
+      "profileUrl": "https://app.notion.com/9a88626982a848c38bc3122fc83bcf8e",
+      "socialUrl": "https://x.com/DabbaNetwork",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 16,
+      "readVia": "https://www.nitter.gq/DabbaNetwork",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Decal",
+      "profileUrl": "https://app.notion.com/3601b9df1f2480798ea0e33846c933c1",
+      "socialUrl": "https://x.com/usedecal",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 23,
+      "readVia": "https://www.nitter.gq/usedecal",
+      "includedNewMilestones": [
+        "decal-annual-social-2061811783749304403"
+      ]
+    },
+    {
+      "name": "Decharge",
+      "profileUrl": "https://app.notion.com/b395e6c938a54578a2922bb1fc438dbf",
+      "socialUrl": "https://x.com/DeCharge",
+      "reviewStatus": "timeline_unavailable",
+      "reviewedPublicPostCount": 0,
+      "readVia": "https://www.nitter.gq/DeCharge",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Derpetual",
+      "profileUrl": "https://app.notion.com/3d91b9df1f24807ea821ddd1ad11b6f1",
+      "socialUrl": "https://x.com/derpetual",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 4,
+      "readVia": "https://www.nitter.gq/derpetual",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Encifher",
+      "profileUrl": "https://app.notion.com/61c7ac71c66543edb520602ce79444f2",
+      "socialUrl": "https://x.com/Encifherio",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 10,
+      "readVia": "https://www.nitter.gq/Encifherio",
+      "includedNewMilestones": [
+        "encifher-annual-social-2023766206877208987",
+        "encifher-annual-social-2027028384451383587"
+      ]
+    },
+    {
+      "name": "Energy Substantiation",
+      "profileUrl": "https://app.notion.com/42a1b9df1f248114ad68f743fd9972d0",
+      "socialUrl": null,
+      "reviewStatus": "no_social_in_roster",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Flint/ Superis Labs",
+      "profileUrl": "https://app.notion.com/3761b9df1f2480e8a8dccd8363d3330c",
+      "socialUrl": "https://x.com/flint_trade_",
+      "reviewStatus": "official_handle_from_existing_research_read",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "HawkFi",
+      "profileUrl": "https://app.notion.com/39e1b9df1f2480179469cad940513924",
+      "socialUrl": "https://x.com/hawkfi_",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 13,
+      "readVia": "https://www.nitter.gq/hawkfi_",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Joyride Exchange",
+      "profileUrl": "https://app.notion.com/38e1b9df1f248033a9abf1888101c65d",
+      "socialUrl": "https://x.com/joyrideexchange",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 21,
+      "readVia": "https://www.nitter.gq/joyrideexchange",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Jurassic",
+      "profileUrl": "https://app.notion.com/3731b9df1f24806fbb9ed30ecb3af1a7",
+      "socialUrl": "https://x.com/JurassicFi",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 12,
+      "readVia": "https://www.nitter.gq/JurassicFi",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Kormos",
+      "profileUrl": "https://app.notion.com/d9cda915c4e541ec833424ed5453cc97",
+      "socialUrl": "https://x.com/Kormos_fi",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 11,
+      "readVia": "https://www.nitter.gq/Kormos_fi",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Lavarage",
+      "profileUrl": "https://app.notion.com/3c18c5cb12284602aac93456efaae814",
+      "socialUrl": "https://x.com/Lavaragexyz",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 5,
+      "readVia": "https://www.nitter.gq/Lavaragexyz",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Leaps Finance",
+      "profileUrl": "https://app.notion.com/3761b9df1f248003a7b4df91991a68ba",
+      "socialUrl": "https://x.com/leaps_finance",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 19,
+      "readVia": "https://www.nitter.gq/leaps_finance",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Legion",
+      "profileUrl": "https://app.notion.com/3ae1b9df1f24806e8c45c213079d716b",
+      "socialUrl": "https://x.com/legiondotcc",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 14,
+      "readVia": "https://www.nitter.gq/legiondotcc",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Lootgo",
+      "profileUrl": "https://app.notion.com/9850acbfa9d148d0a4385e2562f99b33",
+      "socialUrl": "https://x.com/lootgo_official",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 21,
+      "readVia": "https://www.nitter.gq/lootgo_official",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Melee Markets",
+      "profileUrl": "https://app.notion.com/18addfea050f40668077e89c98750cb0",
+      "socialUrl": "https://x.com/meleemarkets",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 20,
+      "readVia": "https://www.nitter.gq/meleemarkets",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Neutral Trade",
+      "profileUrl": "https://app.notion.com/3601b9df1f24807ca9f0dc7eeba24870",
+      "socialUrl": "https://x.com/TradeNeutral",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 14,
+      "readVia": "https://www.nitter.gq/TradeNeutral",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Omnipair",
+      "profileUrl": "https://app.notion.com/6b0eac6d38854220aed65ef4426bf667",
+      "socialUrl": "https://x.com/omnipair",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 9,
+      "readVia": "https://www.nitter.gq/omnipair",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "One Arena",
+      "profileUrl": "https://app.notion.com/3d71b9df1f24804da0c6fae124fff05c",
+      "socialUrl": "https://x.com/rosentica",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 17,
+      "readVia": "https://www.nitter.gq/rosentica",
+      "includedNewMilestones": [
+        "one-arena-annual-social-2127797380783427813"
+      ]
+    },
+    {
+      "name": "Oro",
+      "profileUrl": "https://app.notion.com/f0901be4ad5248bd8a7596a5dbde284b",
+      "socialUrl": "https://x.com/orogoldapp",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 14,
+      "readVia": "https://www.nitter.gq/orogoldapp",
+      "includedNewMilestones": [
+        "oro-annual-social-2110036125943517213"
+      ]
+    },
+    {
+      "name": "Rekt",
+      "profileUrl": "https://app.notion.com/8713e5bd89bb4b8da7cc8074ca4b8099",
+      "socialUrl": "https://x.com/GetRektApp",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 13,
+      "readVia": "https://www.nitter.gq/GetRektApp",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "SagaPad",
+      "profileUrl": "https://app.notion.com/346a6d64d5f34aa2a43f96a8f0012f1d",
+      "socialUrl": "https://x.com/sagapad_icm",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 12,
+      "readVia": "https://www.nitter.gq/sagapad_icm",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "SendAI",
+      "profileUrl": "https://app.notion.com/fd2b30ae78754366a4c82a910c3f5367",
+      "socialUrl": "https://x.com/sendaifun",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 9,
+      "readVia": "https://www.nitter.gq/sendaifun",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Solomon Labs",
+      "profileUrl": "https://app.notion.com/3601b9df1f24808d861fddc757079c6d",
+      "socialUrl": "https://x.com/solomon_labs",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 19,
+      "readVia": "https://www.nitter.gq/solomon_labs",
+      "includedNewMilestones": [
+        "solomon-labs-annual-social-2126365946004553749"
+      ]
+    },
+    {
+      "name": "Spout",
+      "profileUrl": "https://app.notion.com/48bd1b4e38404df09a2f54356f508883",
+      "socialUrl": "https://x.com/spoutfi",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 17,
+      "readVia": "https://www.nitter.gq/spoutfi",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Stardotfun",
+      "profileUrl": "https://app.notion.com/cc58a4915f524a58a1e9b7d727479eda",
+      "socialUrl": "https://x.com/stardotfun",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 17,
+      "readVia": "https://www.nitter.gq/stardotfun",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Titan Exchange",
+      "profileUrl": "https://app.notion.com/3641b9df1f24802b9dd9e9ca4bac3fbb",
+      "socialUrl": "https://x.com/titan_exchange",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 14,
+      "readVia": "https://www.nitter.gq/titan_exchange",
+      "includedNewMilestones": [
+        "titan-exchange-annual-social-2123489284313215198"
+      ]
+    },
+    {
+      "name": "Totalis",
+      "profileUrl": "https://app.notion.com/3641b9df1f2480e8b311c15224ed9187",
+      "socialUrl": "https://x.com/totalistrading",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 16,
+      "readVia": "https://www.nitter.gq/totalistrading",
+      "includedNewMilestones": [
+        "totalis-annual-social-2127794866822561809",
+        "totalis-annual-social-2123252753229090851",
+        "totalis-annual-social-2123076777966698799"
+      ]
+    },
+    {
+      "name": "Trepa",
+      "profileUrl": "https://app.notion.com/3ad1b9df1f2480c4a2deee8579c79a61",
+      "socialUrl": "https://x.com/trepa_io",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 21,
+      "readVia": "https://www.nitter.gq/trepa_io",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Unruggable",
+      "profileUrl": "https://app.notion.com/42a1b9df1f2481b4a259f69b886b9a0e",
+      "socialUrl": "https://x.com/unruggable_io",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 24,
+      "readVia": "https://www.nitter.gq/unruggable_io",
+      "includedNewMilestones": [
+        "unruggable-annual-strategic-funding"
+      ]
+    },
+    {
+      "name": "watch.fun",
+      "profileUrl": "https://app.notion.com/36c1b9df1f248053b1cecc5ae3cc8f35",
+      "socialUrl": "https://x.com/watchdotfun",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 23,
+      "readVia": "https://www.nitter.gq/watchdotfun",
+      "includedNewMilestones": []
+    },
+    {
+      "name": "Xitadel",
+      "profileUrl": "https://app.notion.com/2e2069dad6844f509409f47f0b1df724",
+      "socialUrl": "https://x.com/xitadel_fi",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 29,
+      "readVia": "https://www.nitter.gq/xitadel_fi",
+      "includedNewMilestones": [
+        "xitadel-annual-social-2055211599263371426"
+      ]
+    },
+    {
+      "name": "Zynta",
+      "profileUrl": "https://app.notion.com/3791b9df1f248097aca7cde9007d13fd",
+      "socialUrl": "https://x.com/ZyntaFinance",
+      "reviewStatus": "latest_timeline_read",
+      "reviewedPublicPostCount": 20,
+      "readVia": "https://www.nitter.gq/ZyntaFinance",
+      "includedNewMilestones": []
+    }
+  ],
+  "reviewScope": "First accessible public timeline page per linked account, including pinned posts. This is not an exhaustive annual archive. Original post IDs determine dates; future posts, predictions, proposed raises and previous-year results are excluded."
+}

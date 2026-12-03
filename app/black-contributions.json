@@ -615,6 +615,112 @@
         "totalis-launch-amplification"
       ],
       "status": "documented"
+    },
+    "archer-exchange-annual-social-2125604135097766172": {
+      "teamId": "archer-exchange",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "archer-exchange-annual-social-2128146438333005948": {
+      "teamId": "archer-exchange",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "crypto-fantasy-league-cfl-annual-social-2054230157217702023": {
+      "teamId": "crypto-fantasy-league-cfl",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "crypto-fantasy-league-cfl-annual-social-2054592592231428196": {
+      "teamId": "crypto-fantasy-league-cfl",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "decal-annual-social-2061811783749304403": {
+      "teamId": "decal",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "encifher-annual-social-2023766206877208987": {
+      "teamId": "encifher",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "encifher-annual-social-2027028384451383587": {
+      "teamId": "encifher",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "oro-annual-social-2110036125943517213": {
+      "teamId": "oro",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "one-arena-annual-social-2127797380783427813": {
+      "teamId": "one-arena",
+      "actionIds": [
+        "one-arena-launch-support"
+      ],
+      "status": "documented"
+    },
+    "neutral-annual-1ndex-listing": {
+      "teamId": "neutral-trade",
+      "actionIds": [
+        "neutral-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "neutral-annual-yzi-investment": {
+      "teamId": "neutral-trade",
+      "actionIds": [
+        "neutral-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "flint-annual-competition-final": {
+      "teamId": "flint-superis-labs",
+      "actionIds": [
+        "flint-superis-labs-launch-support"
+      ],
+      "status": "documented"
+    },
+    "solomon-labs-annual-social-2126365946004553749": {
+      "teamId": "solomon-labs",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "totalis-annual-social-2127794866822561809": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "totalis-annual-social-2123252753229090851": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "totalis-annual-social-2123076777966698799": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "titan-exchange-annual-social-2123489284313215198": {
+      "teamId": "titan-exchange",
+      "actionIds": [
+        "titan-seeker-support",
+        "titan-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "xitadel-annual-social-2055211599263371426": {
+      "teamId": "xitadel",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "unruggable-annual-strategic-funding": {
+      "teamId": "unruggable",
+      "actionIds": [],
+      "status": "needs_confirmation"
     }
   }
 }

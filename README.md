@@ -31,7 +31,7 @@ Build output is out/. Routes /, /impact2026/ and /q32026report/ show the current
 
 Read [CONTINUE-HERE.md](CONTINUE-HERE.md) for source files, design and evidence rules. [DEPLOYMENT.md](DEPLOYMENT.md) identifies the existing Vercel project. [Annual source review](research/annual-report-evidence.md) explains additions and remaining coverage gaps.
 
-The annual draft contains 37 cohort teams, 65 dated milestones, 58 numeric measures, 76 observed original Black posts, 40 curated public mentions/replies, 19 dated support updates, 12 mentors, 7 event stories, 4 early Frontier workshops and 13 Index interviews. The month controls cover January–December. Earlier company outcomes and late-year activity are still being documented; empty months do not mean zero activity.
+The annual draft contains 39 cohort teams, 84 dated milestones, 59 numeric measures, 76 observed original Black posts, 40 curated public mentions/replies, 19 dated support updates, 12 mentors, 7 event stories, 4 early Frontier workshops and 13 Index interviews. The month controls cover January–December. Social links were rechecked against the public Notion roster; original dated company announcements added 19 further milestones and two newly listed team profiles. Missing values stay visually blank; review flags remain in the research data.
 
 Update `research/annual-additions.json`, run `node scripts/build-impact-data.mjs`, then regenerate the contribution review with `node scripts/export-attribution.mjs`. Stable identifiers keep the existing milestones and attribution intact. Financial cards state their actual coverage; payment volume still covers July–October, and trading counters remain cumulative snapshots.
 

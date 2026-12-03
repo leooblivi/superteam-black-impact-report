@@ -17,7 +17,7 @@
     {
       "id": "2026-02",
       "label": "Feb",
-      "teamWins": 0,
+      "teamWins": 2,
       "programPosts": 0,
       "perkUpdates": 0,
       "reviewStatus": "limited_sources"
@@ -41,7 +41,7 @@
     {
       "id": "2026-05",
       "label": "May",
-      "teamWins": 1,
+      "teamWins": 4,
       "programPosts": 6,
       "perkUpdates": 3,
       "reviewStatus": "partial_sources"
@@ -49,7 +49,7 @@
     {
       "id": "2026-06",
       "label": "Jun",
-      "teamWins": 0,
+      "teamWins": 1,
       "programPosts": 6,
       "perkUpdates": 1,
       "reviewStatus": "partial_sources"
@@ -73,7 +73,7 @@
     {
       "id": "2026-09",
       "label": "Sept",
-      "teamWins": 17,
+      "teamWins": 18,
       "programPosts": 22,
       "perkUpdates": 2,
       "reviewStatus": "partial_sources"
@@ -81,7 +81,7 @@
     {
       "id": "2026-10",
       "label": "Oct",
-      "teamWins": 18,
+      "teamWins": 19,
       "programPosts": 9,
       "perkUpdates": 3,
       "reviewStatus": "partial_sources"
@@ -89,7 +89,7 @@
     {
       "id": "2026-11",
       "label": "Nov",
-      "teamWins": 14,
+      "teamWins": 21,
       "programPosts": 5,
       "perkUpdates": 1,
       "reviewStatus": "partial_sources"
@@ -97,13 +97,22 @@
     {
       "id": "2026-12",
       "label": "Dec",
-      "teamWins": 0,
+      "teamWins": 4,
       "programPosts": 0,
       "perkUpdates": 0,
       "reviewStatus": "in_progress"
     }
   ],
   "entries": [
+    {
+      "id": "encifher-annual-social-2023766206877208987",
+      "date": "2026-02-17",
+      "title": "Encifher · Launched Encrypt V2 cross-chain bridging",
+      "summary": "Encifher launched Encrypt V2 with private bridging across Solana, Polygon, BNB Chain, Base, Arbitrum and Ethereum.",
+      "kind": "Team milestone",
+      "source": "https://x.com/encifherio/status/2023766206877208987",
+      "teamId": "encifher"
+    },
     {
       "id": "Q5RhrbFvhz4",
       "date": "2026-02-17",
@@ -119,6 +128,15 @@
       "summary": "Current-cohort interview published before Black’s public launch; included as company context.",
       "kind": "Cohort interview",
       "source": "https://www.youtube.com/watch?v=Mvhc7TYqq4k"
+    },
+    {
+      "id": "encifher-annual-social-2027028384451383587",
+      "date": "2026-02-26",
+      "title": "Encifher · Added private TRON bridging",
+      "summary": "Encifher announced private bridging between TRON and six other supported chains.",
+      "kind": "Team milestone",
+      "source": "https://x.com/encifherio/status/2027028384451383587",
+      "teamId": "encifher"
     },
     {
       "id": "tZScKCTZ2w4",
@@ -260,12 +278,39 @@
       "kind": "Workshop"
     },
     {
+      "id": "crypto-fantasy-league-cfl-annual-social-2054230157217702023",
+      "date": "2026-05-12",
+      "title": "Crypto Fantasy League (CFL) · Launched on World Money",
+      "summary": "CFL launched its multiplayer trading product on World Money.",
+      "kind": "Team milestone",
+      "source": "https://x.com/cfldotfun/status/2054230157217702023",
+      "teamId": "crypto-fantasy-league-cfl"
+    },
+    {
       "id": "annual-post-2054441411735679011",
       "date": "2026-05-13",
       "title": "Consumer Day insights bounty",
       "summary": "Black promoted a $300 bounty for Consumer Day insights threads.",
       "kind": "Black update",
       "source": "https://x.com/SuperteamBlack/status/2054441411735679011"
+    },
+    {
+      "id": "crypto-fantasy-league-cfl-annual-social-2054592592231428196",
+      "date": "2026-05-13",
+      "title": "Crypto Fantasy League (CFL) · Launched CFL Terminal",
+      "summary": "CFL introduced a terminal showing token and stock gainers and losers in real time.",
+      "kind": "Team milestone",
+      "source": "https://x.com/cfldotfun/status/2054592592231428196",
+      "teamId": "crypto-fantasy-league-cfl"
+    },
+    {
+      "id": "xitadel-annual-social-2055211599263371426",
+      "date": "2026-05-15",
+      "title": "Xitadel · Completed its first lending-token lifecycle",
+      "summary": "Xitadel reported completing funding, activation, maturity and redemption for its first lending-token lifecycle, with $330,000 in lending and 68,165 swaps.",
+      "kind": "Team milestone",
+      "source": "https://x.com/xitadel_fi/status/2055211599263371426",
+      "teamId": "xitadel"
     },
     {
       "id": "annual-post-2057038399685398784",
@@ -317,6 +362,15 @@
       "summary": "Black recognized Solana Foundation mentors supporting its teams.",
       "kind": "Black update",
       "source": "https://x.com/SuperteamBlack/status/2060242653497991442"
+    },
+    {
+      "id": "decal-annual-social-2061811783749304403",
+      "date": "2026-06-02",
+      "title": "Decal · Launched Decal Treasury",
+      "summary": "Decal launched an automated treasury feature linking returns on idle cash to merchant loyalty rewards.",
+      "kind": "Team milestone",
+      "source": "https://x.com/useDecal/status/2061811783749304403",
+      "teamId": "decal"
     },
     {
       "id": "annual-post-2062749117886111832",
@@ -703,6 +757,15 @@
       "source": "https://www.youtube.com/watch?v=i-VuCneWrNQ"
     },
     {
+      "id": "neutral-annual-yzi-investment",
+      "date": "2026-09-01",
+      "title": "Neutral Trade · Reported an investment from YZi Labs",
+      "summary": "Neutral Trade reported a new investment from YZi Labs through EASY Residency Cohort 4 in its August recap.",
+      "kind": "Team milestone",
+      "source": "https://www.neutral.trade/blog/august-2026-monthly-update",
+      "teamId": "neutral-trade"
+    },
+    {
       "id": "titan-index-feature",
       "date": "2026-09-01",
       "title": "Titan founder feature",
@@ -1082,6 +1145,15 @@
       "teamId": "omnipair"
     },
     {
+      "id": "oro-annual-social-2110036125943517213",
+      "date": "2026-10-13",
+      "title": "Oro · GOLD went live on Umbra",
+      "summary": "Oro announced private onchain holding and trading of GOLD through Umbra.",
+      "kind": "Team milestone",
+      "source": "https://x.com/orogoldapp/status/2110036125943517213",
+      "teamId": "oro"
+    },
+    {
       "id": "altitude-founder-film",
       "date": "2026-10-14",
       "title": "Altitude founder film",
@@ -1291,6 +1363,15 @@
       "teamId": "lootgo"
     },
     {
+      "id": "unruggable-annual-strategic-funding",
+      "date": "2026-11-05",
+      "title": "Unruggable · Raised $500K in strategic funding",
+      "summary": "Unruggable announced $500,000 in strategic funding led by Colosseum and investors across the Solana ecosystem.",
+      "kind": "Team milestone",
+      "source": "https://x.com/unruggable_io/status/2118389947933597960",
+      "teamId": "unruggable"
+    },
+    {
       "id": "totalis-win-2",
       "date": "2026-11-09",
       "title": "Totalis · Outcome rewards and 172 markets live",
@@ -1372,6 +1453,15 @@
       "teamId": "derpetual"
     },
     {
+      "id": "totalis-annual-social-2123076777966698799",
+      "date": "2026-11-18",
+      "title": "Totalis · Ares integrated Totalis combos",
+      "summary": "Totalis announced that its HIP-4 combos were live on Ares.",
+      "kind": "Team milestone",
+      "source": "https://x.com/totalistrading/status/2123076777966698799",
+      "teamId": "totalis"
+    },
+    {
       "id": "cd-security-web2",
       "date": "2026-11-19",
       "title": "CD Security adds Web2 penetration testing",
@@ -1387,6 +1477,24 @@
       "kind": "Team milestone",
       "source": "https://x.com/leaps_finance/status/2123416004260720900",
       "teamId": "leaps-finance"
+    },
+    {
+      "id": "titan-exchange-annual-social-2123489284313215198",
+      "date": "2026-11-19",
+      "title": "Titan Exchange · Added leveraged ANT markets",
+      "summary": "Titan launched Ocelot’s leveraged ANT instruments, with 3x long and 2x short markets.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Titan_Exchange/status/2123489284313215198",
+      "teamId": "titan-exchange"
+    },
+    {
+      "id": "totalis-annual-social-2123252753229090851",
+      "date": "2026-11-19",
+      "title": "Totalis · Launched RFQ trading on HIP-4 markets",
+      "summary": "Totalis launched request-for-quote execution on HIP-4 outcome markets.",
+      "kind": "Team milestone",
+      "source": "https://x.com/totalistrading/status/2123252753229090851",
+      "teamId": "totalis"
     },
     {
       "id": "flint-superis-labs-win-0",
@@ -1422,6 +1530,69 @@
       "kind": "Team milestone",
       "source": "https://metrics.dabba.network/",
       "teamId": "dabba"
+    },
+    {
+      "id": "archer-exchange-annual-social-2125604135097766172",
+      "date": "2026-11-25",
+      "title": "Archer Exchange · DFlow integration went live",
+      "summary": "Archer announced that DFlow could access its orderbook liquidity across Solana apps, wallets and trading terminals.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ArcherExchange_/status/2125604135097766172",
+      "teamId": "archer-exchange"
+    },
+    {
+      "id": "flint-annual-competition-final",
+      "date": "2026-11-27",
+      "title": "Flint/ Superis Labs · Finalized its devnet competition with 21 winners",
+      "summary": "Flint published its final competition leaderboard, allocating a 10,000 USDC prize pool across 21 traders. The trading competition used devnet funds; this is not real-money trading volume.",
+      "kind": "Team milestone",
+      "source": "https://x.com/flint_trade_/status/2126291905214320875",
+      "teamId": "flint-superis-labs"
+    },
+    {
+      "id": "solomon-labs-annual-social-2126365946004553749",
+      "date": "2026-11-27",
+      "title": "Solomon Labs · USDv went live on Project 0",
+      "summary": "Solomon announced that USDv was available on Project 0, extending its stablecoin integrations.",
+      "kind": "Team milestone",
+      "source": "https://x.com/solomon_labs/status/2126365946004553749",
+      "teamId": "solomon-labs"
+    },
+    {
+      "id": "neutral-annual-1ndex-listing",
+      "date": "2026-12-01",
+      "title": "Neutral Trade · Announced strategy listings on 1ndex by 1Token",
+      "summary": "Neutral Trade announced that its 16 live strategies were listed on 1ndex, 1Token’s strategy discovery platform. The article’s listing snapshot is dated 26 November.",
+      "kind": "Team milestone",
+      "source": "https://www.neutral.trade/blog/neutral-trade-strategies-on-1ndex-by-1token",
+      "teamId": "neutral-trade"
+    },
+    {
+      "id": "one-arena-annual-social-2127797380783427813",
+      "date": "2026-12-01",
+      "title": "One Arena · Launched the One Arena Advent Calendar",
+      "summary": "One Arena launched an in-app Advent Calendar with daily rewards and a campaign running through 24 December.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Rosentica/status/2127797380783427813",
+      "teamId": "one-arena"
+    },
+    {
+      "id": "totalis-annual-social-2127794866822561809",
+      "date": "2026-12-01",
+      "title": "Totalis · Opened Totalis to everyone",
+      "summary": "Totalis opened public access to HIP-4 outcome markets, combos and its improved RFQ trading experience.",
+      "kind": "Team milestone",
+      "source": "https://x.com/totalistrading/status/2127794866822561809",
+      "teamId": "totalis"
+    },
+    {
+      "id": "archer-exchange-annual-social-2128146438333005948",
+      "date": "2026-12-02",
+      "title": "Archer Exchange · Launched on Tread",
+      "summary": "Archer connected its orderbook to Tread’s trading and market-making tools.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ArcherExchange_/status/2128146438333005948",
+      "teamId": "archer-exchange"
     }
   ],
   "events": [
