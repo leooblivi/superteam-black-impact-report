@@ -9,3 +9,6 @@
 @media(prefers-reduced-motion:reduce){.hero-motion-toggle{display:none}}
 .hero-network-motion{isolation:auto;mix-blend-mode:multiply}.hero-network-motion>video,.hero-network-motion>img{mix-blend-mode:normal}
 .year-month-logos>span,.year-month-logos>span.light{width:100%;height:23px;max-width:85px}.year-month-logos .brand-symbol-ink{mask-position:left center;-webkit-mask-position:left center}
+.city-timeline.year-logo-board{padding:32px 5% 40px;color:#182016;border-top:0;border-bottom:0}
+.city-timeline .year-month-rail button:focus-visible,.city-timeline a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
+@media(max-width:650px){.city-timeline.year-logo-board{padding:24px 22px 30px}}

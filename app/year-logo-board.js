@@ -27,13 +27,13 @@ function EntryTile({entry,featured=false}){
  </article>;
 }
 
-export default function YearLogoBoard(){
- const [month,setMonth]=useState('2026-04'),[expanded,setExpanded]=useState(false),items=records.filter(e=>e.date.startsWith(month));
- const label=new Date(month+'-01T12:00:00Z').toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
- return <section className="section year-logo-board" id="year"><div className="section-heading"><div><span className="eyebrow">2026</span><h2>The year in view.</h2></div><ReadingDetails label="About this timeline"><p>Documented milestones, conversations and gatherings. Black launched publicly on 23 April; earlier interviews provide company context.</p><p>Monthly counts indicate source coverage, not total activity.</p></ReadingDetails></div>
-  <div className="year-month-rail" role="group" aria-label="Explore 2026 by month">{annual.months.map(m=>{const updates=records.filter(e=>e.date.startsWith(m.id)),logos=[...new Map(updates.map(e=>[e.brand.logo,e.brand])).values()].slice(0,1);return <button key={m.id} aria-pressed={month===m.id} className={month===m.id?'selected':''} onClick={()=>{setMonth(m.id);setExpanded(false)}} aria-controls="annual-month-results"><span className="year-month-top"><strong>{m.label}</strong><small>{updates.length||'—'}</small></span><span className="year-month-logos" aria-hidden="true">{logos.length?logos.map(b=><span className={b.light?'light':''} key={b.logo}><BrandLogo item={b} label={false}/></span>):<i/>}</span></button>})}</div>
-  <div className="year-board-heading"><h3>{label}</h3><span>{String(annual.months.findIndex(m=>m.id===month)+1).padStart(2,'0')} / 12</span></div>
-  <div id="annual-month-results" className="year-logo-entries" aria-live="polite">{(expanded?items:items.slice(0,5)).map((e,i)=><EntryTile key={month+'-'+e.id+'-'+e.kind} entry={e} featured={i===0}/>)}{!items.length&&<div className="year-board-empty"><img src="/brand/superteam-black-mark.svg" alt=""/><span>Explore another month</span></div>}</div>
+export default function YearLogoBoard({month,onMonthChange,query,kind}){
+ const [expanded,setExpanded]=useState(false),items=records.filter(e=>(month==='all'||e.date.startsWith(month))&&(kind==='All activity'||e.kind===kind)&&`${e.title} ${e.summary||''}`.toLowerCase().includes(query.toLowerCase()));
+ const label=month==='all'?'2026 timeline':new Date(month+'-01T12:00:00Z').toLocaleDateString('en-GB',{month:'long',timeZone:'UTC'});
+ return <div className="year-logo-board city-timeline">
+  <div className="year-month-rail" role="group" aria-label="Explore 2026 by month">{annual.months.map(m=>{const updates=records.filter(e=>e.date.startsWith(m.id)),logos=[...new Map(updates.map(e=>[e.brand.logo,e.brand])).values()].slice(0,1);return <button key={m.id} aria-pressed={month===m.id} className={month===m.id?'selected':''} onClick={()=>{onMonthChange(m.id);setExpanded(false)}} aria-controls="annual-month-results"><span className="year-month-top"><strong>{m.label}</strong><small>{updates.length||'—'}</small></span><span className="year-month-logos" aria-hidden="true">{logos.length?logos.map(b=><span className={b.light?'light':''} key={b.logo}><BrandLogo item={b} label={false}/></span>):<i/>}</span></button>})}</div>
+  <div className="year-board-heading"><h3>{label}</h3>{month!=='all'&&<span>{String(annual.months.findIndex(m=>m.id===month)+1).padStart(2,'0')} / 12</span>}</div>
+  <div id="annual-month-results" className="year-logo-entries" aria-live="polite">{(expanded?items:items.slice(0,5)).map((e,i)=><EntryTile key={month+'-'+e.id+'-'+e.kind} entry={e} featured={i===0}/>)}</div>
   {items.length>5&&<button className="button secondary year-board-expand" aria-expanded={expanded} aria-controls="annual-month-results" onClick={()=>setExpanded(v=>!v)}>{expanded?<Minus size={15}/>:<Plus size={15}/>} {expanded?'Show less':`All ${items.length} updates`}</button>}
- </section>;
+ </div>;
 }
