@@ -466,11 +466,9 @@
   "directoryNamedMentors": 40,
   "perksCatalog": {
     "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
-    "totalEntries": 42,
+    "totalEntries": 41,
     "active": 41,
-    "paused": [
-      "Pando Outsourcing"
-    ],
+    "paused": [],
     "catalogAggregateDollarValue": null,
     "conclusion": "No aggregate dollar valuation is published in the public directory. Individual credit caps, conditional rebates, fee discounts and services are not additive as redeemed value.",
     "entries": [
@@ -689,15 +687,6 @@
         "category": "Legal",
         "summary": "Up to 90% off legal & advisory service plus $2,000 credit toward legal services and 1 hour consultation",
         "detail": "Discounted legal & advisory services (Entity structuring & company setup) & free credits"
-      },
-      {
-        "name": "Pando Outsourcing",
-        "source": "https://app.notion.com/6061c1c97728484193ba2972ae34492f",
-        "status": "Paused",
-        "type": "Service",
-        "category": "Dev Shops",
-        "summary": "Free tech audit + 20% off discounted Dev Shop services.",
-        "detail": "Free tech audit + 20% discount on dev shop services (see CRM for valuation details)."
       },
       {
         "name": "Jupiter",

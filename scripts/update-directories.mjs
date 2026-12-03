@@ -8,8 +8,8 @@ const arena=D.teams.find(t=>t.id==='one-arena');arena.logo='/logos/teams/one-are
 fs.writeFileSync('research/twitter-logo-manifest.json',JSON.stringify(manifest,null,2)+'\n');
 const mentors=read('research/mentors-public.json');
 const newPartners=fs.existsSync('research/new-partner-logos.json')?read('research/new-partner-logos.json'):[];
-const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'').replace('pandoutsourcing','pandofinity').replace('pandooutsourcing','pandofinity').replace('pandoinfinity','pandofinity');
-const partners=mentors.perksCatalog.entries.map(p=>{const old=D.partners.find(x=>norm(x.name)===norm(p.name)),added=newPartners.find(x=>x.name===p.name);return {...old,id:old?.id||norm(p.name),name:p.name==='Pando Outsourcing'?'Pando Infinity':p.name,logo:old?.logo||added?.localPath,logoDark:old?.logoDark||!!added,source:p.source,status:p.status};});
+const norm=s=>s.toLowerCase().replace(/[^a-z0-9]/g,'');
+const partners=mentors.perksCatalog.entries.map(p=>{const old=D.partners.find(x=>norm(x.name)===norm(p.name)),added=newPartners.find(x=>x.name===p.name);return {...old,id:old?.id||norm(p.name),name:p.name,logo:old?.logo||added?.localPath,logoDark:old?.logoDark||!!added,source:p.source,status:p.status};});
 D.partners=partners;
 const E={mentorSource:mentors.mentorDirectory,mentorTotal:mentors.directoryNamedMentors,mentors:mentors.mentors.map(m=>({id:m.id,name:m.name,role:m.role,org:m.org,source:m.source,x:m.x,portrait:m.portraitLocal,expertise:m.expertise})),perksCatalog:mentors.perksCatalog,artwork:{path:'/artwork/cohort-city-pinterest.jpg',source:'https://www.pinterest.com/pin/351351208439504534/',credit:'Artwork via Pinterest',references:['https://www.pinterest.com/pin/618330223810680156/','https://www.pinterest.com/pin/731553533264558737/']}};
 E.creditSubtotal=read('research/credit-subtotal.json');

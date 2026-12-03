@@ -1,0 +1,297 @@
+{
+  "source": "Owner-supplied Figma exports, Teams logo",
+  "imported": "2026-12-03",
+  "excluded": [
+    "outlaw_full_white 1.svg (duplicate Outlaw)"
+  ],
+  "notSupplied": [],
+  "providers": [
+    {
+      "id": "aws",
+      "name": "AWS",
+      "filename": "AWS.svg",
+      "source": "/logos/perks-figma/aws.svg",
+      "sha256": "516dd702c92b159dc5546e59be7a653fb34a2cc08ba9d96888c94ef4b4143997"
+    },
+    {
+      "id": "adevar-labs",
+      "name": "Adevar Labs",
+      "filename": "Adevar Labs.svg",
+      "source": "/logos/perks-figma/adevar-labs.svg",
+      "sha256": "9b2030d8d415c310c97b9e46be46232f4bf4a989e498bd1832199687e1ca7b84"
+    },
+    {
+      "id": "airfoil",
+      "name": "Airfoil",
+      "filename": "Airfoil.svg",
+      "source": "/logos/perks-figma/airfoil.svg",
+      "sha256": "1dea8da54d5e4587ebac777000d38042b0ead5fe2e5b0c518ca985c05ce97604"
+    },
+    {
+      "id": "alchemy",
+      "name": "Alchemy",
+      "filename": "Alchemy.svg",
+      "source": "/logos/perks-figma/alchemy.svg",
+      "sha256": "d9f6afb53920216002c93a6055c60c06c50f49c5a0c41fafd67488b7bd83774c"
+    },
+    {
+      "id": "altitude",
+      "name": "Altitude",
+      "filename": "Altitude.svg",
+      "source": "/logos/perks-figma/altitude.svg",
+      "sha256": "37863b294485cba3d15e7897c8ffdffb4c4fe61c39f4bf08d7edc99a0f4605e0"
+    },
+    {
+      "id": "birdeye-data-services",
+      "name": "Birdeye Data Services",
+      "filename": "Birdeye.svg",
+      "source": "/logos/perks-figma/birdeye-data-services.svg",
+      "sha256": "6748b802ee0e3ed254d678c5a1122cad6f53c211f6b000ad2877b498e2fa7a47"
+    },
+    {
+      "id": "blueshift",
+      "name": "Blueshift",
+      "filename": "Blueshift.svg",
+      "source": "/logos/perks-figma/blueshift.svg",
+      "sha256": "c60830e6a6ace050291dd025de4a17b95b128d92f47e4c26d34cd8ee35147752"
+    },
+    {
+      "id": "cdsecurity",
+      "name": "CD Security",
+      "filename": "CD Security.svg",
+      "source": "/logos/perks-figma/cdsecurity.svg",
+      "sha256": "d8bcde11bf46c71facad90b11eba937773cf9c7fdaf0c322385713d5c2642679"
+    },
+    {
+      "id": "circulox",
+      "name": "Circulox",
+      "filename": "Circulox.svg",
+      "source": "/logos/perks-figma/circulox.svg",
+      "sha256": "55163b41e37356e4f6eff8f6117c67dd11b337b7f6080b7ead032d3ca0d90f1f"
+    },
+    {
+      "id": "deel",
+      "name": "Deel",
+      "filename": "Deel.svg",
+      "source": "/logos/perks-figma/deel.svg",
+      "sha256": "8fa0c851115065b5aa47a9e1660f075fad1e5333726fdb7899f78683132ab27f"
+    },
+    {
+      "id": "early-edge",
+      "name": "EarlyEdge",
+      "filename": "Early Edge.svg",
+      "source": "/logos/perks-figma/early-edge.svg",
+      "sha256": "80da8e41a766ad5d12e0720d9aa22a2553101cfe743e0a265e9a51655498e988"
+    },
+    {
+      "id": "elfa-ai",
+      "name": "Elfa AI",
+      "filename": "Elfa AI.svg",
+      "source": "/logos/perks-figma/elfa-ai.svg",
+      "sha256": "746f011f6a4fdbc23925d3715cea4f92f7f39b166733c5311cdb76409d63b5b3"
+    },
+    {
+      "id": "exo-technologies",
+      "name": "Exo Technologies",
+      "filename": "Exo.svg",
+      "source": "/logos/perks-figma/exo-technologies.svg",
+      "sha256": "7c57b7513c5b1cbf9c3050109c5522764d155f7db269c9a1d1f8998390a64642"
+    },
+    {
+      "id": "goatfish",
+      "name": "Goatfish",
+      "filename": "Goatfish.svg",
+      "source": "/logos/perks-figma/goatfish.svg",
+      "sha256": "0f28a478d085e5f1e8459c1fab15ad5406dfb63a26bac9c0ed9e2c6a301ea7c1"
+    },
+    {
+      "id": "helius",
+      "name": "Helius",
+      "filename": "Helius.svg",
+      "source": "/logos/perks-figma/helius.svg",
+      "sha256": "e4dfcb89838d04bdbc9240f16cebda70d8ac4fe0b8fb99002587024c2c46ed7a"
+    },
+    {
+      "id": "humandone",
+      "name": "Humandone",
+      "filename": "Humandone.svg",
+      "source": "/logos/perks-figma/humandone.svg",
+      "sha256": "a1e07768bf3f34181b4d17e00f47303d640a65f2c7ab6daa8fc89fa87021774e"
+    },
+    {
+      "id": "jupiter",
+      "name": "Jupiter",
+      "filename": "Jupiter.svg",
+      "source": "/logos/perks-figma/jupiter.svg",
+      "sha256": "a2b04554bff5baa7bcde877c30e010b6aa545841be8bf9d7178f43b8cc8dc5c5"
+    },
+    {
+      "id": "klipz",
+      "name": "Klipz",
+      "filename": "Klipz.svg",
+      "source": "/logos/perks-figma/klipz.svg",
+      "sha256": "a4c02efc3194d4972514684bce2caad3e30617c0f323c8081d2f977d3d4e0e00"
+    },
+    {
+      "id": "lifi",
+      "name": "Li.Fi",
+      "filename": "Li.fi.svg",
+      "source": "/logos/perks-figma/lifi.svg",
+      "sha256": "81d0245bdef0cb7bb715d1d51fdde1c471bc889866e208f96c59ac639532374b"
+    },
+    {
+      "id": "little-unusual",
+      "name": "Little Unusual",
+      "filename": "Little Unusual.svg",
+      "source": "/logos/perks-figma/little-unusual.svg",
+      "sha256": "5694aa83182316bdb80f6a230bf03e94d4a068d9bd476cebc29ca0bd573833ed"
+    },
+    {
+      "id": "magicblock",
+      "name": "MagicBlock",
+      "filename": "Magic block.svg",
+      "source": "/logos/perks-figma/magicblock.svg",
+      "sha256": "8b64aed91ea1f66ca8e1aceae5da233ad9f832dcb92cc3aef4ec3dd79aab5c31"
+    },
+    {
+      "id": "metaplex",
+      "name": "Metaplex",
+      "filename": "Metaplex.svg",
+      "source": "/logos/perks-figma/metaplex.svg",
+      "sha256": "5f76aaa6b3683b9fe80112ffdfe308b30530afb3acd989efa8e2d2bca22f42b1"
+    },
+    {
+      "id": "meteora",
+      "name": "Meteora",
+      "filename": "Meteora.svg",
+      "source": "/logos/perks-figma/meteora.svg",
+      "sha256": "abe05bb4c52c004d0782c9ee7f25a4a9e0b8dd30db9ea309f296c40fea760f83"
+    },
+    {
+      "id": "orca",
+      "name": "Orca",
+      "filename": "Orca.svg",
+      "source": "/logos/perks-figma/orca.svg",
+      "sha256": "7217003ec83829623213fe2bdf7a3273fd8b8da59ba57ccd5452970df61b7e9f"
+    },
+    {
+      "id": "outlaw",
+      "name": "Outlaw",
+      "filename": "Outlaw.svg",
+      "source": "/logos/perks-figma/outlaw.svg",
+      "sha256": "6f1d1c6f12b565281a6e9642eb713bf407f4d1fe0db749ae3f4edb51492f10ff"
+    },
+    {
+      "id": "para",
+      "name": "Para",
+      "filename": "Para.svg",
+      "source": "/logos/perks-figma/para.svg",
+      "sha256": "22fda2096dc23f95e63047f3445b1e2e24e8e7571c7146a76bdb12633195b230"
+    },
+    {
+      "id": "primary-labs",
+      "name": "Primary Labs",
+      "filename": "Primary Labs.svg",
+      "source": "/logos/perks-figma/primary-labs.svg",
+      "sha256": "b3d6333bf2cddaeade2c0d52add2bd1e12fe0d88ca8e7215f2705a4c05a60f6d"
+    },
+    {
+      "id": "quicknode",
+      "name": "QuickNode",
+      "filename": "Quicknode.svg",
+      "source": "/logos/perks-figma/quicknode.svg",
+      "sha256": "dd04e3a3ec0edb9e94deb5e232c65c8a875bd38e51cf6ccd2c8e09dfba32d580"
+    },
+    {
+      "id": "raydium",
+      "name": "Raydium",
+      "filename": "Raydium.svg",
+      "source": "/logos/perks-figma/raydium.svg",
+      "sha256": "be821637ef9f3b92e4b52f6982ab2f530d4f214323d51758221910b3e59aca59"
+    },
+    {
+      "id": "reap",
+      "name": "Reap",
+      "filename": "Reap.svg",
+      "source": "/logos/perks-figma/reap.svg",
+      "sha256": "76ce217f3ea76402ff08923af09e8dba01a982b5bf601c0b3738ff5903893825"
+    },
+    {
+      "id": "redotpay",
+      "name": "RedotPay",
+      "filename": "Redotpay.svg",
+      "source": "/logos/perks-figma/redotpay.svg",
+      "sha256": "73a296fac90f56ba40b7e8ec61ad6611c8b83ad2185e49428df6f62c4d0a1df3"
+    },
+    {
+      "id": "superteamtalent",
+      "name": "Superteam Talent",
+      "filename": "ST Talent.svg",
+      "source": "/logos/perks-figma/superteamtalent.svg",
+      "sha256": "c96485d87a98e6d600382c6587c9f651e286c0c5d5dd26a481b3b5831d7f80f8"
+    },
+    {
+      "id": "solflare",
+      "name": "Solflare",
+      "filename": "Solflare.svg",
+      "source": "/logos/perks-figma/solflare.svg",
+      "sha256": "e9d80d2bca6767b3deee876f980fd5856d6dcc037058bfd3b19d94c1e054f785"
+    },
+    {
+      "id": "squads",
+      "name": "Squads",
+      "filename": "Squads.svg",
+      "source": "/logos/perks-figma/squads.svg",
+      "sha256": "42fe26cc528b96ffdeb394670f2aa0c4768ff1d291826298b3bfe262be7af315"
+    },
+    {
+      "id": "sunrise",
+      "name": "Sunrise",
+      "filename": "Sunrise.svg",
+      "source": "/logos/perks-figma/sunrise.svg",
+      "sha256": "9ecf3febbeac360244394a579c2300726ff5bcef414c3ac4693d3529c26327e9"
+    },
+    {
+      "id": "the-sense",
+      "name": "The Sense",
+      "filename": "TheSense.svg",
+      "source": "/logos/perks-figma/the-sense.svg",
+      "sha256": "e76fc01acf1397ff4f209fd437c4cdc7df445ab788d8dd4382a5e32539ac1ba5"
+    },
+    {
+      "id": "triton",
+      "name": "Triton",
+      "filename": "Triton.svg",
+      "source": "/logos/perks-figma/triton.svg",
+      "sha256": "4f5d9e786488912c236e409a8ce2cefbd96f7dad48b0a6b9e165bab93de8dd34"
+    },
+    {
+      "id": "uniblock",
+      "name": "Uniblock",
+      "filename": "Uniblock.svg",
+      "source": "/logos/perks-figma/uniblock.svg",
+      "sha256": "bd550f498a511407346af48bc76c953454ccf4c58729b7979b0f42638a1e1fde"
+    },
+    {
+      "id": "vulsight",
+      "name": "Vulsight",
+      "filename": "Vulsight.svg",
+      "source": "/logos/perks-figma/vulsight.svg",
+      "sha256": "c54b4293a93b154813f10ad75132ce9d6d6bc6612a130829a635f017dac0b5b6"
+    },
+    {
+      "id": "zellic",
+      "name": "Zellic",
+      "filename": "Zellic.svg",
+      "source": "/logos/perks-figma/zellic.svg",
+      "sha256": "c72af7ae7aa9ec6975ab9750550929868365e1fb8b8de6193a1f2527334fa570"
+    },
+    {
+      "id": "v12",
+      "name": "v12",
+      "filename": "v12.svg",
+      "source": "/logos/perks-figma/v12.svg",
+      "sha256": "373df32a0b27ca085b7b4552a0fab2131cdbf28578c2bf04531d97c5d0013877"
+    }
+  ]
+}

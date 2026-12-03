@@ -161,11 +161,9 @@
   ],
   "perksCatalog": {
     "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
-    "totalEntries": 42,
+    "totalEntries": 41,
     "active": 41,
-    "paused": [
-      "Pando Outsourcing"
-    ],
+    "paused": [],
     "catalogAggregateDollarValue": null,
     "conclusion": "No aggregate dollar valuation is published in the public directory. Individual credit caps, conditional rebates, fee discounts and services are not additive as redeemed value.",
     "entries": [
@@ -362,14 +360,6 @@
         "summary": "Up to 90% off legal & advisory service plus $2,000 credit toward legal services and 1 hour consultation"
       },
       {
-        "name": "Pando Outsourcing",
-        "source": "https://app.notion.com/6061c1c97728484193ba2972ae34492f",
-        "status": "Paused",
-        "type": "Service",
-        "category": "Dev Shops",
-        "summary": "Free tech audit + 20% off discounted Dev Shop services."
-      },
-      {
         "name": "Jupiter",
         "source": "https://app.notion.com/8c19cf83e44e4a3c88aaa32a0d29a4eb",
         "status": "Active",
@@ -383,7 +373,7 @@
         "status": "Active",
         "type": "Service",
         "category": "Liquidity",
-        "summary": "~10K worth of Bedrock\u2019s legal consult plus direct Liquidity & DeFi strategy support from Meteora\u2019s Investor Relations lead"
+        "summary": "~10K worth of Bedrock’s legal consult plus direct Liquidity & DeFi strategy support from Meteora’s Investor Relations lead"
       },
       {
         "name": "EarlyEdge",
@@ -455,7 +445,7 @@
         "status": "Active",
         "type": "Service",
         "category": "Legal",
-        "summary": "20\u201325% off incorporation, compliance, and treasury ops support."
+        "summary": "20–25% off incorporation, compliance, and treasury ops support."
       },
       {
         "name": "Helius",
@@ -521,11 +511,9 @@
     "status": "complete",
     "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
     "dataSource": "collection://fd588a92-5a66-4bae-b16e-00685686ea01",
-    "catalogEntries": 42,
+    "catalogEntries": 41,
     "activeEntries": 41,
-    "pausedEntries": [
-      "Pando Outsourcing"
-    ],
+    "pausedEntries": [],
     "currency": "USD",
     "creditCapsSubtotal": 64000,
     "displayLabel": "Up to $64K in listed credits per eligible team",
@@ -673,7 +661,7 @@
       ],
       "city": "London, United Kingdom",
       "date": "2026-11-14",
-      "time": "18:00\u201321:00 Europe/London",
+      "time": "18:00–21:00 Europe/London",
       "dateEvidenceStatus": "Primary visual confirmed by root: official Luma cover clearly reads NOVEMBER14 6:00PM. The Luma2026 event context establishes year2026. Three public event listings corroborate14November.",
       "dateSources": [
         "https://hashtagweb3.com/superteam",
@@ -692,7 +680,7 @@
       "artVisualInspectionStatus": "Root successfully downloaded and visually inspected the official cover; it reads NOVEMBER14 6:00PM. Event date confirmed from primary event artwork.",
       "localArtPath": "/events/superteam-black-london.jpg",
       "localArtFilesystemPath": "C:/Users/PC/OneDrive/Documents/ChatGPT/Superteam Black report/q3-2026-current-account/public/events/superteam-black-london.jpg",
-      "safeCaption": "Superteam Black in London \u00b7 14 November 2026 \u00b7 Breakpoint week",
+      "safeCaption": "Superteam Black in London · 14 November 2026 · Breakpoint week",
       "publicationCaption": "Photos published 15 November 2026 by Superteam Black",
       "photoSource": "https://x.com/SuperteamBlack/status/2121939747761271224",
       "photoPublishedDate": "2026-11-15",
@@ -724,7 +712,7 @@
       "dateEnd": "2026-11-17",
       "venue": "Olympia, Hammersmith Rd, London W14 8UX, UK",
       "organizer": "Solana Foundation",
-      "evidence": "Official Luma text explicitly states November15\u201317 atOlympiaLondon.",
+      "evidence": "Official Luma text explicitly states November15–17 atOlympiaLondon.",
       "differentiation": "Do not relabel the four STB gathering photos as main-conference Olympia photos or swap in the conference logo as if it were this side event's artwork. The official STB gathering Luma artwork is the most direct match."
     },
     "accessNotes": [

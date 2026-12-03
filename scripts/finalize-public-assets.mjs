@@ -8,5 +8,4 @@ for(const path of ['research/new-partner-logos.json','research/mentors-public.js
 }
 if(fs.existsSync('research/portrait-downloads-private.json'))fs.unlinkSync('research/portrait-downloads-private.json');
 const q=read('app/impact-data.json');
-const p=q.partners.find(p=>p.name==='Pando Infinity');if(p&&!p.logo){p.logo='/logos/partners/pando-outsourcing.svg';p.logoDark=false;}
 fs.writeFileSync('app/impact-data.json',JSON.stringify(q,null,2)+'\n');

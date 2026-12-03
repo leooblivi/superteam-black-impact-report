@@ -1,6 +1,6 @@
 {
-  "unique": 79,
-  "placements": 239,
+  "unique": 80,
+  "placements": 180,
   "missing": [],
   "brands": [
     {
@@ -8,335 +8,303 @@
       "name": "AWS",
       "x": 157,
       "y": 45,
-      "width": 64,
-      "height": 38
-    },
-    {
-      "id": "partner-cdsecurity",
-      "name": "CD Security",
-      "x": 353,
-      "y": 45,
-      "width": 37,
+      "width": 65,
       "height": 38
     },
     {
       "id": "partner-vulsight",
       "name": "Vulsight",
-      "x": 513,
+      "x": 353,
       "y": 45,
       "width": 41,
       "height": 38
     },
     {
-      "id": "partner-v12",
-      "name": "v12",
-      "x": 645,
+      "id": "team-arbital",
+      "name": "Arbital",
+      "x": 517,
       "y": 45,
-      "width": 90,
-      "height": 38
-    },
-    {
-      "id": "partner-pando-outsourcing",
-      "name": "Pando Infinity",
-      "x": 745,
-      "y": 45,
-      "width": 39,
-      "height": 38
-    },
-    {
-      "id": "partner-solflare",
-      "name": "Solflare",
-      "x": 893,
-      "y": 45,
-      "width": 158,
-      "height": 38
-    },
-    {
-      "id": "team-kormos",
-      "name": "Kormos",
-      "x": 1149,
-      "y": 45,
-      "width": 149,
-      "height": 38
-    },
-    {
-      "id": "team-hawkfi",
-      "name": "HawkFi",
-      "x": 1397,
-      "y": 45,
-      "width": 160,
-      "height": 36
-    },
-    {
-      "id": "partner-airfoil",
-      "name": "Airfoil",
-      "x": 1665,
-      "y": 45,
-      "width": 136,
+      "width": 45,
       "height": 38
     },
     {
       "id": "partner-exo-technologies",
       "name": "Exo Technologies",
-      "x": 2181,
+      "x": 645,
       "y": 45,
-      "width": 82,
+      "width": 84,
       "height": 38
     },
     {
-      "id": "team-arbital",
-      "name": "Arbital",
-      "x": 2369,
+      "id": "team-energy-substantiation",
+      "name": "Energy Substantiation",
+      "x": 893,
       "y": 45,
-      "width": 79,
+      "width": 160,
+      "height": 35
+    },
+    {
+      "id": "team-joyride-exchange",
+      "name": "Joyride Exchange",
+      "x": 1145,
+      "y": 45,
+      "width": 129,
+      "height": 38
+    },
+    {
+      "id": "partner-primary-labs",
+      "name": "Primary Labs",
+      "x": 1397,
+      "y": 45,
+      "width": 160,
+      "height": 34
+    },
+    {
+      "id": "partner-redotpay",
+      "name": "RedotPay",
+      "x": 1665,
+      "y": 45,
+      "width": 160,
+      "height": 29
+    },
+    {
+      "id": "partner-v12",
+      "name": "v12",
+      "x": 2181,
+      "y": 45,
+      "width": 88,
       "height": 38
     },
     {
       "id": "team-rekt",
       "name": "Rekt",
-      "x": 1973,
-      "y": 61,
+      "x": 2365,
+      "y": 53,
       "width": 89,
       "height": 38
     },
     {
-      "id": "team-flint-superis-labs",
-      "name": "Flint/ Superis Labs",
+      "id": "partner-early-edge",
+      "name": "EarlyEdge",
       "x": 893,
       "y": 133,
       "width": 160,
-      "height": 25
+      "height": 17
+    },
+    {
+      "id": "team-encifher",
+      "name": "Encifher",
+      "x": 1665,
+      "y": 133,
+      "width": 160,
+      "height": 27
     },
     {
       "id": "partner-squads",
       "name": "Squads",
-      "x": 1665,
-      "y": 133,
+      "x": 645,
+      "y": 149,
       "width": 160,
       "height": 31
     },
     {
-      "id": "partner-adevar-labs",
-      "name": "Adevar Labs",
-      "x": 645,
-      "y": 149,
-      "width": 135,
-      "height": 38
-    },
-    {
-      "id": "partner-little-unusual",
-      "name": "Little Unusual",
+      "id": "partner-deel",
+      "name": "Deel",
       "x": 1145,
       "y": 149,
-      "width": 132,
+      "width": 106,
       "height": 38
     },
     {
-      "id": "partner-jupiter",
-      "name": "Jupiter",
+      "id": "partner-superteamtalent",
+      "name": "Superteam Talent",
       "x": 1925,
       "y": 197,
-      "width": 122,
-      "height": 38
-    },
-    {
-      "id": "partner-blueshift",
-      "name": "Blueshift",
-      "x": 117,
-      "y": 229,
       "width": 160,
-      "height": 22
+      "height": 28
     },
     {
       "id": "partner-humandone",
       "name": "Humandone",
-      "x": 385,
+      "x": 117,
       "y": 229,
       "width": 160,
       "height": 21
     },
     {
-      "id": "partner-birdeye-data-services",
-      "name": "Birdeye Data Services",
+      "id": "team-lavarage",
+      "name": "Lavarage",
+      "x": 385,
+      "y": 229,
+      "width": 160,
+      "height": 22
+    },
+    {
+      "id": "partner-outlaw",
+      "name": "Outlaw",
       "x": 893,
       "y": 229,
-      "width": 156,
+      "width": 158,
       "height": 38
     },
     {
-      "id": "partner-quicknode",
-      "name": "QuickNode",
+      "id": "partner-cdsecurity",
+      "name": "CD Security",
       "x": 1669,
       "y": 229,
       "width": 160,
-      "height": 25
-    },
-    {
-      "id": "partner-magicblock",
-      "name": "MagicBlock",
-      "x": 125,
-      "y": 365,
-      "width": 160,
-      "height": 29
+      "height": 35
     },
     {
       "id": "partner-zellic",
       "name": "Zellic",
-      "x": 297,
+      "x": 125,
       "y": 365,
       "width": 136,
       "height": 38
     },
     {
-      "id": "team-crypto-fantasy-league-cfl",
-      "name": "Crypto Fantasy League (CFL)",
+      "id": "partner-reap",
+      "name": "Reap",
+      "x": 273,
+      "y": 365,
+      "width": 160,
+      "height": 35
+    },
+    {
+      "id": "partner-lifi",
+      "name": "Li.Fi",
       "x": 613,
       "y": 365,
-      "width": 102,
+      "width": 101,
       "height": 38
     },
     {
-      "id": "team-melee-markets",
-      "name": "Melee Markets",
+      "id": "team-neutral-trade",
+      "name": "Neutral Trade",
       "x": 1157,
       "y": 365,
-      "width": 130,
+      "width": 136,
       "height": 38
     },
     {
-      "id": "partner-para",
-      "name": "Para",
+      "id": "partner-the-sense",
+      "name": "The Sense",
       "x": 1641,
       "y": 365,
-      "width": 155,
-      "height": 38
-    },
-    {
-      "id": "team-decal",
-      "name": "Decal",
-      "x": 2017,
-      "y": 365,
-      "width": 111,
+      "width": 158,
       "height": 38
     },
     {
       "id": "partner-circulox",
       "name": "Circulox",
-      "x": 2309,
-      "y": 365,
-      "width": 116,
-      "height": 38
-    },
-    {
-      "id": "team-legion",
-      "name": "Legion",
-      "x": 125,
-      "y": 405,
-      "width": 160,
-      "height": 32
-    },
-    {
-      "id": "partner-helius",
-      "name": "Helius",
-      "x": 301,
-      "y": 413,
-      "width": 160,
-      "height": 34
-    },
-    {
-      "id": "team-neutral-trade",
-      "name": "Neutral Trade",
-      "x": 617,
-      "y": 413,
-      "width": 119,
-      "height": 38
-    },
-    {
-      "id": "team-one-arena",
-      "name": "One Arena",
-      "x": 1133,
-      "y": 413,
-      "width": 160,
-      "height": 36
-    },
-    {
-      "id": "team-unruggable",
-      "name": "Unruggable",
-      "x": 1561,
-      "y": 413,
-      "width": 160,
-      "height": 25
-    },
-    {
-      "id": "team-joyride-exchange",
-      "name": "Joyride Exchange",
-      "x": 1757,
-      "y": 413,
-      "width": 127,
-      "height": 38
-    },
-    {
-      "id": "team-stardotfun",
-      "name": "Stardotfun",
       "x": 2017,
-      "y": 413,
-      "width": 107,
+      "y": 365,
+      "width": 123,
       "height": 38
     },
     {
-      "id": "partner-elfa-ai",
-      "name": "Elfa AI",
-      "x": 2265,
-      "y": 413,
-      "width": 118,
-      "height": 38
-    },
-    {
-      "id": "partner-lifi",
-      "name": "Li.Fi",
-      "x": 125,
-      "y": 453,
-      "width": 100,
-      "height": 38
-    },
-    {
-      "id": "partner-deel",
-      "name": "Deel",
-      "x": 1533,
-      "y": 453,
-      "width": 108,
-      "height": 38
-    },
-    {
-      "id": "team-oro",
-      "name": "Oro",
-      "x": 397,
-      "y": 461,
-      "width": 105,
-      "height": 38
-    },
-    {
-      "id": "team-titan-exchange",
-      "name": "Titan Exchange",
-      "x": 617,
-      "y": 461,
+      "id": "partner-jupiter",
+      "name": "Jupiter",
+      "x": 2305,
+      "y": 365,
       "width": 122,
+      "height": 38
+    },
+    {
+      "id": "team-credible-finance",
+      "name": "Credible Finance",
+      "x": 125,
+      "y": 413,
+      "width": 160,
+      "height": 24
+    },
+    {
+      "id": "partner-magicblock",
+      "name": "MagicBlock",
+      "x": 297,
+      "y": 413,
+      "width": 160,
+      "height": 29
+    },
+    {
+      "id": "partner-little-unusual",
+      "name": "Little Unusual",
+      "x": 613,
+      "y": 413,
+      "width": 126,
       "height": 38
     },
     {
       "id": "team-totalis",
       "name": "Totalis",
-      "x": 2021,
-      "y": 461,
-      "width": 121,
+      "x": 1133,
+      "y": 413,
+      "width": 138,
+      "height": 38
+    },
+    {
+      "id": "team-legion",
+      "name": "Legion",
+      "x": 1561,
+      "y": 413,
+      "width": 160,
+      "height": 31
+    },
+    {
+      "id": "team-all-perps",
+      "name": "All Perps",
+      "x": 1757,
+      "y": 413,
+      "width": 130,
+      "height": 38
+    },
+    {
+      "id": "partner-elfa-ai",
+      "name": "Elfa AI",
+      "x": 2017,
+      "y": 413,
+      "width": 118,
+      "height": 38
+    },
+    {
+      "id": "team-stardotfun",
+      "name": "Stardotfun",
+      "x": 2265,
+      "y": 413,
+      "width": 110,
+      "height": 38
+    },
+    {
+      "id": "team-crypto-fantasy-league-cfl",
+      "name": "Crypto Fantasy League (CFL)",
+      "x": 125,
+      "y": 453,
+      "width": 104,
+      "height": 38
+    },
+    {
+      "id": "team-decal",
+      "name": "Decal",
+      "x": 393,
+      "y": 453,
+      "width": 112,
       "height": 38
     },
     {
       "id": "partner-klipz",
       "name": "Klipz",
       "x": 613,
-      "y": 509,
-      "width": 129,
+      "y": 461,
+      "width": 128,
+      "height": 38
+    },
+    {
+      "id": "team-oro",
+      "name": "Oro",
+      "x": 1529,
+      "y": 461,
+      "width": 103,
       "height": 38
     },
     {
@@ -344,128 +312,120 @@
       "name": "Zynta",
       "x": 2181,
       "y": 517,
-      "width": 133,
-      "height": 38
-    },
-    {
-      "id": "partner-outlaw",
-      "name": "Outlaw",
-      "x": 125,
-      "y": 533,
-      "width": 158,
-      "height": 38
-    },
-    {
-      "id": "team-solomon-labs",
-      "name": "Solomon Labs",
-      "x": 293,
-      "y": 533,
-      "width": 139,
-      "height": 38
-    },
-    {
-      "id": "team-xitadel",
-      "name": "Xitadel",
-      "x": 2021,
-      "y": 549,
-      "width": 149,
+      "width": 134,
       "height": 38
     },
     {
       "id": "partner-raydium",
       "name": "Raydium",
-      "x": 2181,
-      "y": 565,
+      "x": 125,
+      "y": 533,
       "width": 139,
       "height": 38
     },
     {
-      "id": "partner-uniblock",
-      "name": "Uniblock",
-      "x": 125,
-      "y": 581,
+      "id": "team-dabba",
+      "name": "Dabba",
+      "x": 277,
+      "y": 533,
       "width": 160,
-      "height": 30
+      "height": 26
     },
     {
-      "id": "partner-altitude",
-      "name": "Altitude",
-      "x": 297,
-      "y": 581,
-      "width": 160,
-      "height": 25
-    },
-    {
-      "id": "team-cesto",
-      "name": "Cesto",
+      "id": "team-sagapad",
+      "name": "SagaPad",
       "x": 2021,
-      "y": 597,
+      "y": 549,
       "width": 136,
       "height": 38
     },
     {
-      "id": "partner-meteora",
-      "name": "Meteora",
-      "x": 1053,
-      "y": 637,
+      "id": "partner-birdeye-data-services",
+      "name": "Birdeye Data Services",
+      "x": 2173,
+      "y": 565,
+      "width": 152,
+      "height": 38
+    },
+    {
+      "id": "partner-triton",
+      "name": "Triton",
+      "x": 277,
+      "y": 573,
       "width": 160,
       "height": 37
     },
     {
-      "id": "team-trepa",
-      "name": "Trepa",
-      "x": 1225,
-      "y": 637,
-      "width": 132,
+      "id": "partner-airfoil",
+      "name": "Airfoil",
+      "x": 2021,
+      "y": 597,
+      "width": 135,
       "height": 38
     },
     {
-      "id": "partner-reap",
-      "name": "Reap",
-      "x": 613,
-      "y": 685,
+      "id": "team-flint-superis-labs",
+      "name": "Flint/ Superis Labs",
+      "x": 1053,
+      "y": 637,
       "width": 160,
-      "height": 35
+      "height": 24
+    },
+    {
+      "id": "partner-uniblock",
+      "name": "Uniblock",
+      "x": 1225,
+      "y": 637,
+      "width": 160,
+      "height": 31
     },
     {
       "id": "team-watch-fun",
       "name": "watch.fun",
-      "x": 785,
-      "y": 685,
-      "width": 144,
+      "x": 1037,
+      "y": 677,
+      "width": 146,
       "height": 38
     },
     {
       "id": "team-lootgo",
       "name": "Lootgo",
-      "x": 1037,
+      "x": 613,
       "y": 685,
-      "width": 149,
-      "height": 38
+      "width": 160,
+      "height": 28
     },
     {
-      "id": "partner-goatfish",
-      "name": "Goatfish",
+      "id": "team-unruggable",
+      "name": "Unruggable",
+      "x": 785,
+      "y": 685,
+      "width": 160,
+      "height": 25
+    },
+    {
+      "id": "team-solomon-labs",
+      "name": "Solomon Labs",
       "x": 1197,
       "y": 685,
       "width": 160,
       "height": 33
     },
     {
-      "id": "team-archer-exchange",
-      "name": "Archer Exchange",
+      "id": "partner-adevar-labs",
+      "name": "Adevar Labs",
       "x": 125,
       "y": 693,
       "width": 160,
-      "height": 24
+      "height": 31
     },
     {
-      "id": "partner-the-sense",
-      "name": "The Sense",
+      "id": "team-archer-exchange",
+      "name": "Archer Exchange",
       "x": 297,
       "y": 693,
-      "width": 155,
-      "height": 38
+      "width": 160,
+      "height": 24
     },
     {
       "id": "partner-metaplex",
@@ -476,1179 +436,579 @@
       "height": 15
     },
     {
-      "id": "team-lavarage",
-      "name": "Lavarage",
+      "id": "team-titan-exchange",
+      "name": "Titan Exchange",
       "x": 1721,
       "y": 701,
-      "width": 160,
-      "height": 22
-    },
-    {
-      "id": "partner-orca",
-      "name": "Orca",
-      "x": 125,
-      "y": 733,
-      "width": 148,
+      "width": 152,
       "height": 38
     },
     {
-      "id": "partner-sunrise",
-      "name": "Sunrise",
+      "id": "partner-helius",
+      "name": "Helius",
       "x": 613,
-      "y": 733,
-      "width": 135,
+      "y": 725,
+      "width": 160,
+      "height": 34
+    },
+    {
+      "id": "partner-solflare",
+      "name": "Solflare",
+      "x": 785,
+      "y": 725,
+      "width": 158,
       "height": 38
     },
     {
-      "id": "partner-redotpay",
-      "name": "RedotPay",
-      "x": 761,
+      "id": "team-trepa",
+      "name": "Trepa",
+      "x": 301,
       "y": 733,
       "width": 160,
-      "height": 29
-    },
-    {
-      "id": "partner-early-edge",
-      "name": "EarlyEdge",
-      "x": 1581,
-      "y": 733,
-      "width": 160,
-      "height": 17
-    },
-    {
-      "id": "team-jurassic",
-      "name": "Jurassic",
-      "x": 285,
-      "y": 741,
-      "width": 160,
-      "height": 21
+      "height": 37
     },
     {
       "id": "team-leaps-finance",
       "name": "Leaps Finance",
+      "x": 125,
+      "y": 741,
+      "width": 160,
+      "height": 31
+    },
+    {
+      "id": "team-jurassic",
+      "name": "Jurassic",
+      "x": 1613,
+      "y": 749,
+      "width": 160,
+      "height": 21
+    },
+    {
+      "id": "team-cesto",
+      "name": "Cesto",
       "x": 149,
       "y": 141,
-      "width": 104,
+      "width": 103,
       "height": 28
     },
     {
-      "id": "team-omnipair",
-      "name": "Omnipair",
+      "id": "partner-orca",
+      "name": "Orca",
       "x": 1805,
       "y": 461,
-      "width": 108,
+      "width": 109,
       "height": 28
     },
     {
-      "id": "team-spout",
-      "name": "Spout",
-      "x": 2229,
+      "id": "partner-meteora",
+      "name": "Meteora",
+      "x": 2021,
       "y": 461,
-      "width": 111,
+      "width": 120,
       "height": 28
     },
     {
-      "id": "team-sagapad",
-      "name": "SagaPad",
+      "id": "team-one-arena",
+      "name": "One Arena",
+      "x": 2225,
+      "y": 461,
+      "width": 125,
+      "height": 28
+    },
+    {
+      "id": "partner-sunrise",
+      "name": "Sunrise",
       "x": 1245,
       "y": 477,
       "width": 101,
       "height": 28
     },
     {
+      "id": "team-kormos",
+      "name": "Kormos",
+      "x": 1813,
+      "y": 501,
+      "width": 110,
+      "height": 28
+    },
+    {
+      "id": "partner-para",
+      "name": "Para",
+      "x": 2021,
+      "y": 501,
+      "width": 113,
+      "height": 28
+    },
+    {
+      "id": "team-hawkfi",
+      "name": "HawkFi",
+      "x": 613,
+      "y": 509,
+      "width": 126,
+      "height": 28
+    },
+    {
       "id": "team-derpetual",
       "name": "Derpetual",
       "x": 1509,
       "y": 533,
-      "width": 125,
-      "height": 28
-    },
-    {
-      "id": "partner-triton",
-      "name": "Triton",
-      "x": 613,
-      "y": 557,
       "width": 127,
       "height": 28
     },
     {
       "id": "partner-alchemy",
       "name": "Alchemy",
-      "x": 2021,
-      "y": 645,
-      "width": 131,
+      "x": 125,
+      "y": 581,
+      "width": 132,
       "height": 28
     },
     {
-      "id": "partner-primary-labs",
-      "name": "Primary Labs",
-      "x": 1117,
-      "y": 461,
-      "width": 96,
+      "id": "partner-goatfish",
+      "name": "Goatfish",
+      "x": 2021,
+      "y": 645,
+      "width": 137,
+      "height": 28
+    },
+    {
+      "id": "team-melee-markets",
+      "name": "Melee Markets",
+      "x": 1965,
+      "y": 77,
+      "width": 94,
       "height": 20
     },
     {
-      "id": "team-encifher",
-      "name": "Encifher",
+      "id": "team-omnipair",
+      "name": "Omnipair",
       "x": 125,
-      "y": 501,
-      "width": 115,
-      "height": 20
-    },
-    {
-      "id": "team-dabba",
-      "name": "Dabba",
-      "x": 1517,
-      "y": 501,
-      "width": 124,
-      "height": 20
-    },
-    {
-      "id": "team-sendai",
-      "name": "SendAI",
-      "x": 1813,
       "y": 501,
       "width": 113,
       "height": 20
     },
     {
-      "id": "partner-superteamtalent",
-      "name": "Superteam Talent",
-      "x": 2021,
-      "y": 509,
-      "width": 117,
+      "id": "partner-quicknode",
+      "name": "QuickNode",
+      "x": 613,
+      "y": 549,
+      "width": 126,
       "height": 20
     },
     {
-      "id": "team-credible-finance",
-      "name": "Credible Finance",
-      "x": 1509,
+      "id": "team-sendai",
+      "name": "SendAI",
+      "x": 1269,
       "y": 573,
-      "width": 127,
+      "width": 113,
       "height": 20
     },
     {
-      "id": "team-decharge",
-      "name": "Decharge",
+      "id": "partner-blueshift",
+      "name": "Blueshift",
+      "x": 1513,
+      "y": 573,
+      "width": 125,
+      "height": 20
+    },
+    {
+      "id": "partner-altitude",
+      "name": "Altitude",
+      "x": 2285,
+      "y": 701,
+      "width": 133,
+      "height": 20
+    },
+    {
+      "id": "team-xitadel",
+      "name": "Xitadel",
       "x": 2181,
       "y": 93,
       "width": 98,
       "height": 14
     },
     {
-      "id": "partner-solflare",
-      "name": "Solflare",
-      "x": 2353,
-      "y": 93,
-      "width": 58,
-      "height": 14
-    },
-    {
-      "id": "partner-aws",
-      "name": "AWS",
-      "x": 2421,
-      "y": 93,
-      "width": 23,
-      "height": 14
-    },
-    {
-      "id": "team-hawkfi",
-      "name": "HawkFi",
-      "x": 101,
-      "y": 101,
-      "width": 62,
-      "height": 14
-    },
-    {
-      "id": "partner-cdsecurity",
-      "name": "CD Security",
-      "x": 357,
-      "y": 101,
-      "width": 14,
-      "height": 14
-    },
-    {
-      "id": "partner-v12",
-      "name": "v12",
-      "x": 381,
-      "y": 101,
-      "width": 33,
-      "height": 14
-    },
-    {
-      "id": "team-kormos",
-      "name": "Kormos",
-      "x": 513,
-      "y": 101,
-      "width": 55,
-      "height": 14
-    },
-    {
-      "id": "partner-airfoil",
-      "name": "Airfoil",
-      "x": 645,
-      "y": 101,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-adevar-labs",
-      "name": "Adevar Labs",
-      "x": 785,
-      "y": 101,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-little-unusual",
-      "name": "Little Unusual",
+      "id": "team-spout",
+      "name": "Spout",
       "x": 893,
-      "y": 101,
-      "width": 48,
+      "y": 165,
+      "width": 99,
       "height": 14
     },
     {
-      "id": "partner-jupiter",
-      "name": "Jupiter",
-      "x": 1145,
-      "y": 101,
-      "width": 45,
-      "height": 14
-    },
-    {
-      "id": "partner-birdeye-data-services",
-      "name": "Birdeye Data Services",
-      "x": 1297,
-      "y": 101,
-      "width": 57,
-      "height": 14
-    },
-    {
-      "id": "partner-para",
-      "name": "Para",
-      "x": 1477,
-      "y": 101,
-      "width": 57,
-      "height": 14
-    },
-    {
-      "id": "team-one-arena",
-      "name": "One Arena",
-      "x": 1665,
-      "y": 101,
-      "width": 62,
+      "id": "team-decharge",
+      "name": "Decharge",
+      "x": 1117,
+      "y": 461,
+      "width": 98,
       "height": 14
     },
     {
       "id": "partner-exo-technologies",
       "name": "Exo Technologies",
-      "x": 1957,
-      "y": 109,
-      "width": 30,
-      "height": 14
-    },
-    {
-      "id": "partner-zellic",
-      "name": "Zellic",
-      "x": 2029,
-      "y": 109,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-vulsight",
-      "name": "Vulsight",
-      "x": 2181,
-      "y": 117,
-      "width": 15,
-      "height": 14
-    },
-    {
-      "id": "partner-pando-outsourcing",
-      "name": "Pando Infinity",
-      "x": 2209,
-      "y": 117,
-      "width": 14,
-      "height": 14
-    },
-    {
-      "id": "team-crypto-fantasy-league-cfl",
-      "name": "Crypto Fantasy League (CFL)",
-      "x": 2257,
-      "y": 117,
-      "width": 38,
-      "height": 14
-    },
-    {
-      "id": "team-arbital",
-      "name": "Arbital",
-      "x": 2345,
-      "y": 117,
-      "width": 29,
-      "height": 14
-    },
-    {
-      "id": "partner-outlaw",
-      "name": "Outlaw",
-      "x": 2393,
-      "y": 117,
-      "width": 58,
+      "x": 1109,
+      "y": 485,
+      "width": 31,
       "height": 14
     },
     {
       "id": "partner-aws",
       "name": "AWS",
-      "x": 109,
-      "y": 125,
-      "width": 23,
+      "x": 1153,
+      "y": 485,
+      "width": 24,
       "height": 14
     },
     {
-      "id": "team-melee-markets",
-      "name": "Melee Markets",
-      "x": 353,
-      "y": 125,
-      "width": 48,
+      "id": "partner-vulsight",
+      "name": "Vulsight",
+      "x": 1189,
+      "y": 485,
+      "width": 15,
       "height": 14
     },
     {
-      "id": "team-decal",
-      "name": "Decal",
-      "x": 517,
-      "y": 125,
-      "width": 41,
-      "height": 14
-    },
-    {
-      "id": "partner-circulox",
-      "name": "Circulox",
-      "x": 641,
-      "y": 125,
-      "width": 43,
-      "height": 14
-    },
-    {
-      "id": "partner-meteora",
-      "name": "Meteora",
-      "x": 785,
-      "y": 125,
-      "width": 61,
-      "height": 14
-    },
-    {
-      "id": "team-joyride-exchange",
-      "name": "Joyride Exchange",
-      "x": 1145,
-      "y": 125,
-      "width": 47,
-      "height": 14
-    },
-    {
-      "id": "team-solomon-labs",
-      "name": "Solomon Labs",
-      "x": 1293,
-      "y": 125,
-      "width": 51,
-      "height": 14
-    },
-    {
-      "id": "team-zynta",
-      "name": "Zynta",
-      "x": 1477,
-      "y": 125,
-      "width": 49,
-      "height": 14
-    },
-    {
-      "id": "team-neutral-trade",
-      "name": "Neutral Trade",
-      "x": 1949,
-      "y": 133,
-      "width": 44,
-      "height": 14
-    },
-    {
-      "id": "partner-klipz",
-      "name": "Klipz",
-      "x": 2037,
-      "y": 133,
-      "width": 48,
-      "height": 14
-    },
-    {
-      "id": "team-xitadel",
-      "name": "Xitadel",
-      "x": 2181,
-      "y": 141,
-      "width": 55,
-      "height": 14
-    },
-    {
-      "id": "partner-lifi",
-      "name": "Li.Fi",
-      "x": 2265,
-      "y": 141,
-      "width": 37,
-      "height": 14
-    },
-    {
-      "id": "team-rekt",
-      "name": "Rekt",
-      "x": 2337,
-      "y": 141,
-      "width": 33,
-      "height": 14
-    },
-    {
-      "id": "team-stardotfun",
-      "name": "Stardotfun",
-      "x": 2397,
-      "y": 141,
-      "width": 40,
-      "height": 14
-    },
-    {
-      "id": "partner-raydium",
-      "name": "Raydium",
-      "x": 357,
-      "y": 149,
-      "width": 51,
-      "height": 14
-    },
-    {
-      "id": "team-cesto",
-      "name": "Cesto",
-      "x": 517,
-      "y": 149,
-      "width": 50,
+      "id": "team-energy-substantiation",
+      "name": "Energy Substantiation",
+      "x": 389,
+      "y": 501,
+      "width": 65,
       "height": 14
     },
     {
       "id": "partner-deel",
       "name": "Deel",
-      "x": 793,
-      "y": 149,
-      "width": 40,
-      "height": 14
-    },
-    {
-      "id": "team-trepa",
-      "name": "Trepa",
-      "x": 1293,
-      "y": 149,
-      "width": 49,
-      "height": 14
-    },
-    {
-      "id": "partner-reap",
-      "name": "Reap",
-      "x": 1473,
-      "y": 149,
-      "width": 64,
-      "height": 14
-    },
-    {
-      "id": "partner-cdsecurity",
-      "name": "CD Security",
-      "x": 269,
-      "y": 157,
-      "width": 14,
-      "height": 14
-    },
-    {
-      "id": "partner-elfa-ai",
-      "name": "Elfa AI",
-      "x": 1941,
-      "y": 157,
-      "width": 43,
-      "height": 14
-    },
-    {
-      "id": "team-oro",
-      "name": "Oro",
-      "x": 2045,
-      "y": 157,
+      "x": 465,
+      "y": 501,
       "width": 39,
       "height": 14
     },
     {
-      "id": "team-watch-fun",
-      "name": "watch.fun",
-      "x": 2181,
-      "y": 165,
-      "width": 53,
-      "height": 14
-    },
-    {
-      "id": "partner-v12",
-      "name": "v12",
-      "x": 2269,
-      "y": 165,
-      "width": 33,
-      "height": 14
-    },
-    {
-      "id": "partner-vulsight",
-      "name": "Vulsight",
-      "x": 2337,
-      "y": 165,
-      "width": 15,
-      "height": 14
-    },
-    {
-      "id": "team-lootgo",
-      "name": "Lootgo",
-      "x": 2397,
-      "y": 165,
-      "width": 55,
-      "height": 14
-    },
-    {
-      "id": "partner-the-sense",
-      "name": "The Sense",
-      "x": 357,
-      "y": 173,
-      "width": 57,
-      "height": 14
-    },
-    {
-      "id": "partner-orca",
-      "name": "Orca",
-      "x": 513,
-      "y": 173,
-      "width": 54,
-      "height": 14
-    },
-    {
-      "id": "partner-pando-outsourcing",
-      "name": "Pando Infinity",
-      "x": 793,
-      "y": 173,
-      "width": 14,
-      "height": 14
-    },
-    {
-      "id": "partner-sunrise",
-      "name": "Sunrise",
-      "x": 897,
-      "y": 173,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-exo-technologies",
-      "name": "Exo Technologies",
-      "x": 1293,
-      "y": 173,
-      "width": 30,
-      "height": 14
-    },
-    {
-      "id": "team-titan-exchange",
-      "name": "Titan Exchange",
-      "x": 1477,
-      "y": 173,
-      "width": 45,
-      "height": 14
-    },
-    {
-      "id": "partner-squads",
-      "name": "Squads",
-      "x": 229,
-      "y": 181,
-      "width": 71,
-      "height": 14
-    },
-    {
-      "id": "team-spout",
-      "name": "Spout",
-      "x": 1665,
-      "y": 181,
-      "width": 55,
-      "height": 14
-    },
-    {
-      "id": "team-crypto-fantasy-league-cfl",
-      "name": "Crypto Fantasy League (CFL)",
-      "x": 2061,
-      "y": 181,
-      "width": 38,
-      "height": 14
-    },
-    {
-      "id": "team-totalis",
-      "name": "Totalis",
-      "x": 2181,
-      "y": 189,
-      "width": 44,
-      "height": 14
-    },
-    {
-      "id": "partner-magicblock",
-      "name": "MagicBlock",
-      "x": 2277,
-      "y": 189,
-      "width": 78,
-      "height": 14
-    },
-    {
-      "id": "team-omnipair",
-      "name": "Omnipair",
-      "x": 2397,
-      "y": 189,
-      "width": 54,
-      "height": 14
-    },
-    {
-      "id": "team-leaps-finance",
-      "name": "Leaps Finance",
-      "x": 357,
-      "y": 197,
-      "width": 52,
-      "height": 14
-    },
-    {
-      "id": "team-sagapad",
-      "name": "SagaPad",
-      "x": 517,
-      "y": 197,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "team-derpetual",
-      "name": "Derpetual",
-      "x": 641,
-      "y": 197,
-      "width": 63,
-      "height": 14
-    },
-    {
-      "id": "partner-alchemy",
-      "name": "Alchemy",
-      "x": 893,
-      "y": 197,
-      "width": 65,
-      "height": 14
-    },
-    {
-      "id": "partner-solflare",
-      "name": "Solflare",
-      "x": 1145,
-      "y": 197,
-      "width": 58,
-      "height": 14
-    },
-    {
-      "id": "team-kormos",
-      "name": "Kormos",
-      "x": 1269,
-      "y": 197,
-      "width": 55,
-      "height": 14
-    },
-    {
-      "id": "partner-triton",
-      "name": "Triton",
-      "x": 1473,
-      "y": 197,
-      "width": 63,
-      "height": 14
-    },
-    {
-      "id": "partner-airfoil",
-      "name": "Airfoil",
-      "x": 101,
-      "y": 205,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-adevar-labs",
-      "name": "Adevar Labs",
-      "x": 241,
-      "y": 205,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-little-unusual",
-      "name": "Little Unusual",
-      "x": 1669,
-      "y": 205,
-      "width": 48,
-      "height": 14
-    },
-    {
-      "id": "partner-jupiter",
-      "name": "Jupiter",
-      "x": 2057,
-      "y": 205,
-      "width": 45,
-      "height": 14
-    },
-    {
-      "id": "partner-birdeye-data-services",
-      "name": "Birdeye Data Services",
-      "x": 2181,
-      "y": 213,
-      "width": 57,
-      "height": 14
-    },
-    {
-      "id": "partner-helius",
-      "name": "Helius",
-      "x": 2281,
-      "y": 213,
+      "id": "partner-primary-labs",
+      "name": "Primary Labs",
+      "x": 1101,
+      "y": 509,
       "width": 67,
-      "height": 14
-    },
-    {
-      "id": "team-hawkfi",
-      "name": "HawkFi",
-      "x": 2393,
-      "y": 213,
-      "width": 62,
-      "height": 14
-    },
-    {
-      "id": "partner-para",
-      "name": "Para",
-      "x": 645,
-      "y": 221,
-      "width": 57,
-      "height": 14
-    },
-    {
-      "id": "team-one-arena",
-      "name": "One Arena",
-      "x": 1145,
-      "y": 221,
-      "width": 62,
-      "height": 14
-    },
-    {
-      "id": "partner-zellic",
-      "name": "Zellic",
-      "x": 1281,
-      "y": 221,
-      "width": 50,
-      "height": 14
-    },
-    {
-      "id": "partner-outlaw",
-      "name": "Outlaw",
-      "x": 1477,
-      "y": 221,
-      "width": 58,
       "height": 14
     },
     {
       "id": "team-arbital",
       "name": "Arbital",
-      "x": 1061,
-      "y": 229,
-      "width": 29,
-      "height": 14
-    },
-    {
-      "id": "partner-cdsecurity",
-      "name": "CD Security",
-      "x": 1845,
-      "y": 229,
-      "width": 14,
-      "height": 14
-    },
-    {
-      "id": "team-melee-markets",
-      "name": "Melee Markets",
-      "x": 2069,
-      "y": 229,
-      "width": 48,
-      "height": 14
-    },
-    {
-      "id": "team-decal",
-      "name": "Decal",
-      "x": 2181,
-      "y": 237,
-      "width": 41,
-      "height": 14
-    },
-    {
-      "id": "partner-circulox",
-      "name": "Circulox",
-      "x": 2289,
-      "y": 237,
-      "width": 43,
-      "height": 14
-    },
-    {
-      "id": "partner-meteora",
-      "name": "Meteora",
-      "x": 2393,
-      "y": 237,
-      "width": 61,
+      "x": 1181,
+      "y": 509,
+      "width": 17,
       "height": 14
     },
     {
       "id": "team-joyride-exchange",
       "name": "Joyride Exchange",
-      "x": 645,
-      "y": 245,
+      "x": 1513,
+      "y": 509,
       "width": 47,
       "height": 14
     },
     {
-      "id": "team-solomon-labs",
-      "name": "Solomon Labs",
-      "x": 1145,
-      "y": 245,
-      "width": 51,
+      "id": "partner-outlaw",
+      "name": "Outlaw",
+      "x": 1573,
+      "y": 509,
+      "width": 58,
       "height": 14
     },
     {
-      "id": "team-zynta",
-      "name": "Zynta",
-      "x": 1289,
-      "y": 245,
-      "width": 49,
-      "height": 14
-    },
-    {
-      "id": "team-neutral-trade",
-      "name": "Neutral Trade",
-      "x": 1477,
-      "y": 245,
-      "width": 44,
-      "height": 14
-    },
-    {
-      "id": "team-xitadel",
-      "name": "Xitadel",
-      "x": 1901,
-      "y": 245,
-      "width": 55,
-      "height": 14
-    },
-    {
-      "id": "partner-aws",
-      "name": "AWS",
-      "x": 1061,
-      "y": 253,
-      "width": 23,
+      "id": "partner-redotpay",
+      "name": "RedotPay",
+      "x": 1253,
+      "y": 517,
+      "width": 76,
       "height": 14
     },
     {
       "id": "partner-vulsight",
       "name": "Vulsight",
-      "x": 1841,
-      "y": 253,
+      "x": 1341,
+      "y": 517,
       "width": 15,
       "height": 14
     },
     {
-      "id": "partner-klipz",
-      "name": "Klipz",
-      "x": 2069,
-      "y": 253,
-      "width": 48,
+      "id": "partner-v12",
+      "name": "v12",
+      "x": 453,
+      "y": 525,
+      "width": 32,
       "height": 14
     },
     {
-      "id": "partner-exo-technologies",
-      "name": "Exo Technologies",
-      "x": 189,
-      "y": 261,
-      "width": 30,
+      "id": "team-encifher",
+      "name": "Encifher",
+      "x": 1093,
+      "y": 533,
+      "width": 84,
+      "height": 14
+    },
+    {
+      "id": "partner-squads",
+      "name": "Squads",
+      "x": 1261,
+      "y": 541,
+      "width": 72,
+      "height": 14
+    },
+    {
+      "id": "partner-aws",
+      "name": "AWS",
+      "x": 1345,
+      "y": 541,
+      "width": 24,
+      "height": 14
+    },
+    {
+      "id": "partner-superteamtalent",
+      "name": "Superteam Talent",
+      "x": 1085,
+      "y": 557,
+      "width": 81,
       "height": 14
     },
     {
       "id": "team-arbital",
       "name": "Arbital",
       "x": 453,
-      "y": 261,
-      "width": 29,
-      "height": 14
-    },
-    {
-      "id": "partner-pando-outsourcing",
-      "name": "Pando Infinity",
-      "x": 725,
-      "y": 365,
-      "width": 14,
-      "height": 14
-    },
-    {
-      "id": "team-rekt",
-      "name": "Rekt",
-      "x": 1813,
-      "y": 381,
-      "width": 33,
-      "height": 14
-    },
-    {
-      "id": "partner-lifi",
-      "name": "Li.Fi",
-      "x": 445,
-      "y": 389,
-      "width": 37,
-      "height": 14
-    },
-    {
-      "id": "team-stardotfun",
-      "name": "Stardotfun",
-      "x": 1589,
-      "y": 389,
-      "width": 40,
-      "height": 14
-    },
-    {
-      "id": "partner-v12",
-      "name": "v12",
-      "x": 477,
-      "y": 421,
-      "width": 33,
-      "height": 14
-    },
-    {
-      "id": "team-flint-superis-labs",
-      "name": "Flint/ Superis Labs",
-      "x": 1109,
-      "y": 493,
-      "width": 88,
-      "height": 14
-    },
-    {
-      "id": "partner-quicknode",
-      "name": "QuickNode",
-      "x": 389,
-      "y": 509,
-      "width": 88,
-      "height": 14
-    },
-    {
-      "id": "partner-blueshift",
-      "name": "Blueshift",
-      "x": 1101,
-      "y": 517,
-      "width": 101,
-      "height": 14
-    },
-    {
-      "id": "team-legion",
-      "name": "Legion",
-      "x": 1253,
-      "y": 517,
-      "width": 71,
-      "height": 14
-    },
-    {
-      "id": "team-rekt",
-      "name": "Rekt",
-      "x": 445,
-      "y": 533,
-      "width": 33,
-      "height": 14
-    },
-    {
-      "id": "team-unruggable",
-      "name": "Unruggable",
-      "x": 1093,
-      "y": 541,
-      "width": 90,
-      "height": 14
-    },
-    {
-      "id": "partner-uniblock",
-      "name": "Uniblock",
-      "x": 1257,
-      "y": 541,
-      "width": 75,
-      "height": 14
-    },
-    {
-      "id": "partner-altitude",
-      "name": "Altitude",
-      "x": 1085,
-      "y": 565,
-      "width": 91,
+      "y": 581,
+      "width": 17,
       "height": 14
     },
     {
       "id": "partner-humandone",
       "name": "Humandone",
-      "x": 1269,
-      "y": 565,
+      "x": 617,
+      "y": 581,
       "width": 108,
       "height": 14
     },
     {
-      "id": "partner-goatfish",
-      "name": "Goatfish",
-      "x": 1069,
-      "y": 589,
-      "width": 68,
+      "id": "partner-cdsecurity",
+      "name": "CD Security",
+      "x": 1073,
+      "y": 581,
+      "width": 63,
       "height": 14
     },
     {
-      "id": "team-archer-exchange",
-      "name": "Archer Exchange",
-      "x": 1277,
-      "y": 589,
-      "width": 95,
+      "id": "team-rekt",
+      "name": "Rekt",
+      "x": 1149,
+      "y": 581,
+      "width": 33,
+      "height": 14
+    },
+    {
+      "id": "partner-vulsight",
+      "name": "Vulsight",
+      "x": 485,
+      "y": 597,
+      "width": 15,
+      "height": 14
+    },
+    {
+      "id": "team-arbital",
+      "name": "Arbital",
+      "x": 453,
+      "y": 605,
+      "width": 17,
+      "height": 14
+    },
+    {
+      "id": "partner-zellic",
+      "name": "Zellic",
+      "x": 617,
+      "y": 605,
+      "width": 50,
+      "height": 14
+    },
+    {
+      "id": "partner-reap",
+      "name": "Reap",
+      "x": 677,
+      "y": 605,
+      "width": 64,
       "height": 14
     },
     {
       "id": "team-lavarage",
       "name": "Lavarage",
-      "x": 613,
-      "y": 597,
-      "width": 102,
-      "height": 14
-    },
-    {
-      "id": "team-crypto-fantasy-league-cfl",
-      "name": "Crypto Fantasy League (CFL)",
-      "x": 469,
+      "x": 1065,
       "y": 605,
-      "width": 38,
+      "width": 104,
       "height": 14
     },
     {
-      "id": "partner-redotpay",
-      "name": "RedotPay",
-      "x": 1517,
+      "id": "team-neutral-trade",
+      "name": "Neutral Trade",
+      "x": 1277,
       "y": 605,
-      "width": 77,
-      "height": 14
-    },
-    {
-      "id": "team-jurassic",
-      "name": "Jurassic",
-      "x": 1061,
-      "y": 613,
-      "width": 107,
-      "height": 14
-    },
-    {
-      "id": "team-encifher",
-      "name": "Encifher",
-      "x": 1285,
-      "y": 613,
-      "width": 80,
-      "height": 14
-    },
-    {
-      "id": "partner-elfa-ai",
-      "name": "Elfa AI",
-      "x": 2169,
-      "y": 613,
-      "width": 43,
-      "height": 14
-    },
-    {
-      "id": "team-credible-finance",
-      "name": "Credible Finance",
-      "x": 2233,
-      "y": 613,
-      "width": 89,
-      "height": 14
-    },
-    {
-      "id": "partner-primary-labs",
-      "name": "Primary Labs",
-      "x": 125,
-      "y": 621,
-      "width": 67,
-      "height": 14
-    },
-    {
-      "id": "partner-deel",
-      "name": "Deel",
-      "x": 205,
-      "y": 621,
-      "width": 40,
-      "height": 14
-    },
-    {
-      "id": "partner-raydium",
-      "name": "Raydium",
-      "x": 401,
-      "y": 621,
-      "width": 51,
-      "height": 14
-    },
-    {
-      "id": "team-dabba",
-      "name": "Dabba",
-      "x": 617,
-      "y": 621,
-      "width": 87,
-      "height": 14
-    },
-    {
-      "id": "team-decharge",
-      "name": "Decharge",
-      "x": 1813,
-      "y": 621,
-      "width": 98,
-      "height": 14
-    },
-    {
-      "id": "team-cesto",
-      "name": "Cesto",
-      "x": 469,
-      "y": 629,
       "width": 50,
       "height": 14
     },
     {
-      "id": "partner-superteamtalent",
-      "name": "Superteam Talent",
-      "x": 1521,
-      "y": 629,
-      "width": 82,
+      "id": "partner-the-sense",
+      "name": "The Sense",
+      "x": 1337,
+      "y": 605,
+      "width": 58,
       "height": 14
     },
     {
       "id": "partner-lifi",
       "name": "Li.Fi",
-      "x": 2333,
-      "y": 629,
+      "x": 1517,
+      "y": 605,
       "width": 37,
       "height": 14
     },
     {
-      "id": "partner-squads",
-      "name": "Squads",
-      "x": 2245,
-      "y": 637,
-      "width": 71,
+      "id": "partner-circulox",
+      "name": "Circulox",
+      "x": 1565,
+      "y": 605,
+      "width": 45,
       "height": 14
     },
     {
-      "id": "team-sendai",
-      "name": "SendAI",
-      "x": 125,
-      "y": 645,
-      "width": 79,
-      "height": 14
-    },
-    {
-      "id": "team-trepa",
-      "name": "Trepa",
-      "x": 401,
-      "y": 645,
-      "width": 49,
+      "id": "team-stardotfun",
+      "name": "Stardotfun",
+      "x": 2173,
+      "y": 613,
+      "width": 41,
       "height": 14
     },
     {
       "id": "partner-early-edge",
       "name": "EarlyEdge",
-      "x": 613,
-      "y": 645,
+      "x": 2233,
+      "y": 613,
       "width": 130,
+      "height": 14
+    },
+    {
+      "id": "team-credible-finance",
+      "name": "Credible Finance",
+      "x": 125,
+      "y": 621,
+      "width": 92,
+      "height": 14
+    },
+    {
+      "id": "team-crypto-fantasy-league-cfl",
+      "name": "Crypto Fantasy League (CFL)",
+      "x": 405,
+      "y": 621,
+      "width": 38,
+      "height": 14
+    },
+    {
+      "id": "partner-exo-technologies",
+      "name": "Exo Technologies",
+      "x": 485,
+      "y": 621,
+      "width": 31,
+      "height": 14
+    },
+    {
+      "id": "team-totalis",
+      "name": "Totalis",
+      "x": 1817,
+      "y": 621,
+      "width": 51,
+      "height": 14
+    },
+    {
+      "id": "partner-jupiter",
+      "name": "Jupiter",
+      "x": 1881,
+      "y": 621,
+      "width": 45,
+      "height": 14
+    },
+    {
+      "id": "partner-magicblock",
+      "name": "MagicBlock",
+      "x": 613,
+      "y": 629,
+      "width": 77,
+      "height": 14
+    },
+    {
+      "id": "team-decal",
+      "name": "Decal",
+      "x": 701,
+      "y": 629,
+      "width": 41,
+      "height": 14
+    },
+    {
+      "id": "partner-raydium",
+      "name": "Raydium",
+      "x": 1521,
+      "y": 629,
+      "width": 51,
+      "height": 14
+    },
+    {
+      "id": "partner-birdeye-data-services",
+      "name": "Birdeye Data Services",
+      "x": 1585,
+      "y": 629,
+      "width": 56,
+      "height": 14
+    },
+    {
+      "id": "team-legion",
+      "name": "Legion",
+      "x": 2245,
+      "y": 637,
+      "width": 73,
+      "height": 14
+    },
+    {
+      "id": "partner-little-unusual",
+      "name": "Little Unusual",
+      "x": 2329,
+      "y": 637,
+      "width": 46,
+      "height": 14
+    },
+    {
+      "id": "team-dabba",
+      "name": "Dabba",
+      "x": 125,
+      "y": 645,
+      "width": 87,
+      "height": 14
+    },
+    {
+      "id": "partner-aws",
+      "name": "AWS",
+      "x": 225,
+      "y": 645,
+      "width": 24,
+      "height": 14
+    },
+    {
+      "id": "partner-triton",
+      "name": "Triton",
+      "x": 405,
+      "y": 645,
+      "width": 60,
+      "height": 14
+    },
+    {
+      "id": "team-sagapad",
+      "name": "SagaPad",
+      "x": 477,
+      "y": 645,
+      "width": 50,
       "height": 14
     },
     {
@@ -1656,264 +1016,432 @@
       "name": "Flint/ Superis Labs",
       "x": 1809,
       "y": 645,
-      "width": 88,
+      "width": 93,
       "height": 14
     },
     {
-      "id": "partner-helius",
-      "name": "Helius",
-      "x": 461,
+      "id": "partner-uniblock",
+      "name": "Uniblock",
+      "x": 613,
       "y": 653,
-      "width": 67,
+      "width": 73,
       "height": 14
     },
     {
-      "id": "partner-quicknode",
-      "name": "QuickNode",
-      "x": 1525,
+      "id": "partner-elfa-ai",
+      "name": "Elfa AI",
+      "x": 697,
       "y": 653,
-      "width": 88,
+      "width": 44,
       "height": 14
     },
     {
       "id": "team-watch-fun",
       "name": "watch.fun",
-      "x": 2329,
+      "x": 1521,
       "y": 653,
-      "width": 53,
+      "width": 54,
       "height": 14
     },
     {
-      "id": "team-oro",
-      "name": "Oro",
-      "x": 1373,
-      "y": 661,
-      "width": 39,
+      "id": "team-all-perps",
+      "name": "All Perps",
+      "x": 1585,
+      "y": 653,
+      "width": 48,
       "height": 14
     },
     {
       "id": "team-lootgo",
       "name": "Lootgo",
-      "x": 2257,
+      "x": 2261,
       "y": 661,
-      "width": 55,
+      "width": 80,
       "height": 14
     },
     {
-      "id": "partner-magicblock",
-      "name": "MagicBlock",
-      "x": 125,
-      "y": 669,
-      "width": 78,
-      "height": 14
-    },
-    {
-      "id": "team-titan-exchange",
-      "name": "Titan Exchange",
-      "x": 405,
-      "y": 669,
-      "width": 45,
-      "height": 14
-    },
-    {
-      "id": "partner-blueshift",
-      "name": "Blueshift",
-      "x": 1797,
-      "y": 669,
-      "width": 101,
-      "height": 14
-    },
-    {
-      "id": "partner-the-sense",
-      "name": "The Sense",
-      "x": 469,
-      "y": 677,
-      "width": 57,
-      "height": 14
-    },
-    {
-      "id": "team-legion",
-      "name": "Legion",
-      "x": 1537,
-      "y": 677,
-      "width": 71,
-      "height": 14
-    },
-    {
-      "id": "team-decal",
-      "name": "Decal",
-      "x": 1621,
-      "y": 677,
-      "width": 41,
-      "height": 14
-    },
-    {
-      "id": "partner-reap",
-      "name": "Reap",
-      "x": 2329,
-      "y": 677,
-      "width": 64,
-      "height": 14
-    },
-    {
-      "id": "partner-sunrise",
-      "name": "Sunrise",
-      "x": 1373,
-      "y": 685,
-      "width": 50,
+      "id": "team-oro",
+      "name": "Oro",
+      "x": 2353,
+      "y": 661,
+      "width": 38,
       "height": 14
     },
     {
       "id": "team-unruggable",
       "name": "Unruggable",
-      "x": 2017,
-      "y": 685,
+      "x": 125,
+      "y": 669,
       "width": 90,
       "height": 14
     },
     {
-      "id": "team-stardotfun",
-      "name": "Stardotfun",
-      "x": 2277,
+      "id": "team-solomon-labs",
+      "name": "Solomon Labs",
+      "x": 401,
+      "y": 669,
+      "width": 67,
+      "height": 14
+    },
+    {
+      "id": "partner-airfoil",
+      "name": "Airfoil",
+      "x": 481,
+      "y": 669,
+      "width": 50,
+      "height": 14
+    },
+    {
+      "id": "partner-adevar-labs",
+      "name": "Adevar Labs",
+      "x": 1797,
+      "y": 669,
+      "width": 73,
+      "height": 14
+    },
+    {
+      "id": "partner-v12",
+      "name": "v12",
+      "x": 1881,
+      "y": 669,
+      "width": 32,
+      "height": 14
+    },
+    {
+      "id": "team-archer-exchange",
+      "name": "Archer Exchange",
+      "x": 1533,
+      "y": 677,
+      "width": 94,
+      "height": 14
+    },
+    {
+      "id": "team-zynta",
+      "name": "Zynta",
+      "x": 1373,
       "y": 685,
-      "width": 40,
+      "width": 49,
+      "height": 14
+    },
+    {
+      "id": "team-titan-exchange",
+      "name": "Titan Exchange",
+      "x": 2017,
+      "y": 685,
+      "width": 56,
+      "height": 14
+    },
+    {
+      "id": "partner-solflare",
+      "name": "Solflare",
+      "x": 2085,
+      "y": 685,
+      "width": 58,
       "height": 14
     },
     {
       "id": "partner-orca",
       "name": "Orca",
       "x": 469,
-      "y": 701,
+      "y": 693,
       "width": 54,
       "height": 14
     },
     {
-      "id": "partner-uniblock",
-      "name": "Uniblock",
-      "x": 2333,
-      "y": 701,
-      "width": 75,
-      "height": 14
-    },
-    {
-      "id": "team-spout",
-      "name": "Spout",
+      "id": "team-cesto",
+      "name": "Cesto",
       "x": 1373,
       "y": 709,
-      "width": 55,
+      "width": 51,
       "height": 14
     },
     {
-      "id": "partner-humandone",
-      "name": "Humandone",
-      "x": 2017,
+      "id": "partner-helius",
+      "name": "Helius",
+      "x": 2021,
       "y": 709,
-      "width": 108,
-      "height": 14
-    },
-    {
-      "id": "partner-altitude",
-      "name": "Altitude",
-      "x": 2301,
-      "y": 725,
-      "width": 91,
-      "height": 14
-    },
-    {
-      "id": "partner-goatfish",
-      "name": "Goatfish",
-      "x": 1021,
-      "y": 733,
-      "width": 68,
-      "height": 14
-    },
-    {
-      "id": "team-archer-exchange",
-      "name": "Archer Exchange",
-      "x": 1317,
-      "y": 733,
-      "width": 95,
-      "height": 14
-    },
-    {
-      "id": "team-lavarage",
-      "name": "Lavarage",
-      "x": 1753,
-      "y": 733,
-      "width": 102,
-      "height": 14
-    },
-    {
-      "id": "partner-redotpay",
-      "name": "RedotPay",
-      "x": 2017,
-      "y": 733,
-      "width": 77,
-      "height": 14
-    },
-    {
-      "id": "team-jurassic",
-      "name": "Jurassic",
-      "x": 2309,
-      "y": 749,
-      "width": 107,
-      "height": 14
-    },
-    {
-      "id": "team-derpetual",
-      "name": "Derpetual",
-      "x": 1013,
-      "y": 757,
-      "width": 63,
+      "width": 67,
       "height": 14
     },
     {
       "id": "partner-deel",
       "name": "Deel",
-      "x": 1089,
-      "y": 757,
-      "width": 40,
+      "x": 2101,
+      "y": 709,
+      "width": 39,
       "height": 14
     },
     {
-      "id": "team-encifher",
-      "name": "Encifher",
+      "id": "partner-lifi",
+      "name": "Li.Fi",
+      "x": 477,
+      "y": 717,
+      "width": 37,
+      "height": 14
+    },
+    {
+      "id": "team-trepa",
+      "name": "Trepa",
+      "x": 1021,
+      "y": 725,
+      "width": 61,
+      "height": 14
+    },
+    {
+      "id": "partner-circulox",
+      "name": "Circulox",
+      "x": 1093,
+      "y": 725,
+      "width": 45,
+      "height": 14
+    },
+    {
+      "id": "team-leaps-finance",
+      "name": "Leaps Finance",
+      "x": 1317,
+      "y": 733,
+      "width": 73,
+      "height": 14
+    },
+    {
+      "id": "team-crypto-fantasy-league-cfl",
+      "name": "Crypto Fantasy League (CFL)",
+      "x": 1401,
+      "y": 733,
+      "width": 38,
+      "height": 14
+    },
+    {
+      "id": "partner-altitude",
+      "name": "Altitude",
+      "x": 2017,
+      "y": 733,
+      "width": 93,
+      "height": 14
+    },
+    {
+      "id": "team-xitadel",
+      "name": "Xitadel",
+      "x": 2305,
+      "y": 733,
+      "width": 98,
+      "height": 14
+    },
+    {
+      "id": "team-jurassic",
+      "name": "Jurassic",
+      "x": 1013,
+      "y": 749,
+      "width": 108,
+      "height": 14
+    },
+    {
+      "id": "team-one-arena",
+      "name": "One Arena",
+      "x": 1789,
+      "y": 749,
+      "width": 63,
+      "height": 14
+    },
+    {
+      "id": "team-omnipair",
+      "name": "Omnipair",
       "x": 1325,
       "y": 757,
-      "width": 80,
+      "width": 79,
       "height": 14
     },
     {
-      "id": "partner-alchemy",
-      "name": "Alchemy",
-      "x": 1753,
+      "id": "partner-quicknode",
+      "name": "QuickNode",
+      "x": 2017,
       "y": 757,
+      "width": 88,
+      "height": 14
+    },
+    {
+      "id": "team-spout",
+      "name": "Spout",
+      "x": 2317,
+      "y": 757,
+      "width": 99,
+      "height": 14
+    },
+    {
+      "id": "team-rekt",
+      "name": "Rekt",
+      "x": 741,
+      "y": 53,
+      "width": 66,
+      "height": 28
+    },
+    {
+      "id": "partner-exo-technologies",
+      "name": "Exo Technologies",
+      "x": 1293,
+      "y": 85,
+      "width": 62,
+      "height": 28
+    },
+    {
+      "id": "partner-v12",
+      "name": "v12",
+      "x": 893,
+      "y": 93,
       "width": 65,
-      "height": 14
+      "height": 28
     },
     {
-      "id": "team-credible-finance",
-      "name": "Credible Finance",
-      "x": 2021,
-      "y": 757,
-      "width": 89,
-      "height": 14
+      "id": "team-rekt",
+      "name": "Rekt",
+      "x": 1473,
+      "y": 93,
+      "width": 66,
+      "height": 28
     },
     {
-      "id": "team-totalis",
-      "name": "Totalis",
-      "x": 1637,
-      "y": 765,
-      "width": 44,
-      "height": 14
+      "id": "partner-lifi",
+      "name": "Li.Fi",
+      "x": 2277,
+      "y": 189,
+      "width": 74,
+      "height": 28
     },
     {
-      "id": "team-sagapad",
-      "name": "SagaPad",
-      "x": 1693,
-      "y": 765,
-      "width": 50,
-      "height": 14
+      "id": "partner-klipz",
+      "name": "Klipz",
+      "x": 1981,
+      "y": 45,
+      "width": 68,
+      "height": 20
+    },
+    {
+      "id": "team-oro",
+      "name": "Oro",
+      "x": 237,
+      "y": 85,
+      "width": 54,
+      "height": 20
+    },
+    {
+      "id": "team-stardotfun",
+      "name": "Stardotfun",
+      "x": 1669,
+      "y": 85,
+      "width": 58,
+      "height": 20
+    },
+    {
+      "id": "partner-elfa-ai",
+      "name": "Elfa AI",
+      "x": 101,
+      "y": 93,
+      "width": 62,
+      "height": 20
+    },
+    {
+      "id": "team-decal",
+      "name": "Decal",
+      "x": 357,
+      "y": 93,
+      "width": 59,
+      "height": 20
+    },
+    {
+      "id": "partner-deel",
+      "name": "Deel",
+      "x": 517,
+      "y": 93,
+      "width": 56,
+      "height": 20
+    },
+    {
+      "id": "partner-jupiter",
+      "name": "Jupiter",
+      "x": 641,
+      "y": 93,
+      "width": 64,
+      "height": 20
+    },
+    {
+      "id": "partner-elfa-ai",
+      "name": "Elfa AI",
+      "x": 781,
+      "y": 93,
+      "width": 62,
+      "height": 20
+    },
+    {
+      "id": "team-stardotfun",
+      "name": "Stardotfun",
+      "x": 1149,
+      "y": 93,
+      "width": 58,
+      "height": 20
+    },
+    {
+      "id": "team-crypto-fantasy-league-cfl",
+      "name": "Crypto Fantasy League (CFL)",
+      "x": 2397,
+      "y": 101,
+      "width": 55,
+      "height": 20
+    },
+    {
+      "id": "team-oro",
+      "name": "Oro",
+      "x": 2181,
+      "y": 117,
+      "width": 54,
+      "height": 20
+    },
+    {
+      "id": "team-decal",
+      "name": "Decal",
+      "x": 357,
+      "y": 125,
+      "width": 59,
+      "height": 20
+    },
+    {
+      "id": "partner-sunrise",
+      "name": "Sunrise",
+      "x": 1261,
+      "y": 149,
+      "width": 72,
+      "height": 20
+    },
+    {
+      "id": "partner-little-unusual",
+      "name": "Little Unusual",
+      "x": 1473,
+      "y": 149,
+      "width": 66,
+      "height": 20
+    },
+    {
+      "id": "partner-circulox",
+      "name": "Circulox",
+      "x": 237,
+      "y": 181,
+      "width": 65,
+      "height": 20
+    },
+    {
+      "id": "partner-jupiter",
+      "name": "Jupiter",
+      "x": 1473,
+      "y": 181,
+      "width": 64,
+      "height": 20
+    },
+    {
+      "id": "partner-little-unusual",
+      "name": "Little Unusual",
+      "x": 893,
+      "y": 189,
+      "width": 66,
+      "height": 20
     }
   ]
 }

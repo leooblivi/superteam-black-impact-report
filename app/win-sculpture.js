@@ -1,7 +1,7 @@
 'use client';
 import {useEffect,useRef,useState} from 'react';
 import {sceneFor} from './win-illustration';
-import {brandAsset} from './brand-logo';
+import BrandLogo,{brandAsset} from './brand-logo';
 
 export default function WinSculpture({team,win}){
  const host=useRef(null),pointer=useRef({x:0,y:0}),[ready,setReady]=useState(false);
@@ -57,5 +57,5 @@ export default function WinSculpture({team,win}){
   observer=new IntersectionObserver(([entry])=>{visible=entry.isIntersecting;if(visible&&!started){started=true;build()}else if(visible)resume();else cancelAnimationFrame(frame)},{rootMargin:'80px'});observer.observe(el);
   return()=>{disposed=true;cancelAnimationFrame(frame);observer.disconnect();resize?.disconnect();release();renderer?.dispose();renderer?.domElement.remove();resume=()=>{}};
  },[team.id,team.logo,kind]);
- return <div ref={host} className={'win-sculpture'+(ready?' ready':'')} onPointerMove={e=>{const r=e.currentTarget.getBoundingClientRect();pointer.current={x:(e.clientX-r.left)/r.width*2-1,y:(e.clientY-r.top)/r.height*2-1}}} onPointerLeave={()=>pointer.current={x:0,y:0}} aria-hidden="true">{!ready&&<img className="sculpture-placeholder" src={team.logo||'/brand/superteam-black-mark.svg'} alt=""/>}</div>;
+ return <div ref={host} className={'win-sculpture'+(ready?' ready':'')} onPointerMove={e=>{const r=e.currentTarget.getBoundingClientRect();pointer.current={x:(e.clientX-r.left)/r.width*2-1,y:(e.clientY-r.top)/r.height*2-1}}} onPointerLeave={()=>pointer.current={x:0,y:0}} aria-hidden="true">{!ready&&<span className="sculpture-placeholder"><BrandLogo item={team} label={false}/></span>}</div>;
 }

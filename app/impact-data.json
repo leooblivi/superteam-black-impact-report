@@ -5216,15 +5216,6 @@
       "status": "Active"
     },
     {
-      "id": "pando-outsourcing",
-      "name": "Pando Infinity",
-      "category": "Dev Shop",
-      "logo": "/logos/partners/pando-outsourcing.svg",
-      "source": "https://app.notion.com/6061c1c97728484193ba2972ae34492f",
-      "logoDark": false,
-      "status": "Paused"
-    },
-    {
       "id": "jupiter",
       "name": "Jupiter",
       "category": "Data",

@@ -3,11 +3,9 @@
   "status": "complete",
   "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
   "dataSource": "collection://fd588a92-5a66-4bae-b16e-00685686ea01",
-  "catalogEntries": 42,
+  "catalogEntries": 41,
   "activeEntries": 41,
-  "pausedEntries": [
-    "Pando Outsourcing"
-  ],
+  "pausedEntries": [],
   "currency": "USD",
   "creditCapsSubtotal": 64000,
   "displayLabel": "Up to $64K in listed credits per eligible team",

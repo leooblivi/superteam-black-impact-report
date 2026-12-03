@@ -1,5 +1,6 @@
 """Compose a seamless 16-second motion film from the report's real brand masks."""
-import json,math,pathlib,shutil,subprocess
+import json,math,pathlib,shutil,subprocess,sys,os
+sys.path.insert(0,str(pathlib.Path('.logo-work/python').resolve()))
 from PIL import Image,ImageDraw,ImageFont
 
 ROOT=pathlib.Path.cwd(); W,H,FPS,DURATION=1200,1100,30,16
@@ -8,8 +9,11 @@ groups={g:[b for b in manifest.values() if b['group']==g] for g in ['cohort','pe
 for group in groups.values():group.sort(key=lambda b:b['name'].lower())
 output=ROOT/'public/motion';output.mkdir(parents=True,exist_ok=True)
 ffmpeg=shutil.which('ffmpeg')
-if not ffmpeg:raise SystemExit('ffmpeg is required')
-font_path=pathlib.Path('C:/Windows/Fonts/consola.ttf')
+if not ffmpeg:
+ import imageio_ffmpeg
+ ffmpeg=imageio_ffmpeg.get_ffmpeg_exe()
+font_path=next((p for p in [pathlib.Path(os.environ.get('REPORT_MONO_FONT','/System/Library/Fonts/SFNSMono.ttf')),pathlib.Path('C:/Windows/Fonts/consola.ttf'),pathlib.Path('/usr/share/fonts/truetype/dejavu/DejaVuSansMono.ttf')] if p.is_file()),None)
+if not font_path:raise SystemExit('Set REPORT_MONO_FONT to a local monospace font')
 font=ImageFont.truetype(str(font_path),19)
 small=ImageFont.truetype(str(font_path),15)
 sprites={}

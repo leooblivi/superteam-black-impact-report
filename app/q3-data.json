@@ -2069,14 +2069,6 @@
       "logoDark": true
     },
     {
-      "id": "pando-outsourcing",
-      "name": "Pando Outsourcing",
-      "category": "Dev Shop",
-      "logo": "/logos/partners/pando-outsourcing.svg",
-      "source": "https://www.superteamblack.com/",
-      "logoDark": false
-    },
-    {
       "id": "circulox",
       "name": "Circulox",
       "category": "Legal",

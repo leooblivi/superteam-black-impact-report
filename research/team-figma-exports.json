@@ -1,0 +1,278 @@
+{
+  "source": "Owner-supplied Teams logo.zip",
+  "imported": "2026-12-03",
+  "excluded": [
+    "Rectangle 32.svg (blank background)"
+  ],
+  "notSupplied": [
+    {
+      "id": "decharge",
+      "name": "Decharge"
+    },
+    {
+      "id": "rekt",
+      "name": "Rekt"
+    }
+  ],
+  "teams": [
+    {
+      "id": "all-perps",
+      "name": "All Perps",
+      "filename": "All Perps/supplied Ursa lockup.svg",
+      "source": "/logos/teams-figma/all-perps.svg",
+      "sha256": "201e0c1073bb79ff0c8c4731dc4912bff030d788ad66039f6b9148ae0d4503d1"
+    },
+    {
+      "id": "arbital",
+      "name": "Arbital",
+      "filename": "Arbital.svg",
+      "source": "/logos/teams-figma/arbital.svg",
+      "sha256": "3445e4bcf55b7b33e7f71055f991e9d3776586431105cef40f47271e9e532775"
+    },
+    {
+      "id": "archer-exchange",
+      "name": "Archer Exchange",
+      "filename": "Archer.svg",
+      "source": "/logos/teams-figma/archer-exchange.svg",
+      "sha256": "ccbd139c1613f265c3f8d3ab9f9b9aa0be403800dc27978689927506f688d852"
+    },
+    {
+      "id": "crypto-fantasy-league-cfl",
+      "name": "Crypto Fantasy League (CFL)",
+      "filename": "CFL.svg",
+      "source": "/logos/teams-figma/crypto-fantasy-league-cfl.svg",
+      "sha256": "d4f30b29fa4e0b0e02653a9f9bd1598d2ad760cbd58e56a247195994c331ca83"
+    },
+    {
+      "id": "cesto",
+      "name": "Cesto",
+      "filename": "Cesto.svg",
+      "source": "/logos/teams-figma/cesto.svg",
+      "sha256": "68860d5b9c57f63c5b72d53bfb9a68a629a900c10ab39a1703be254407b1a032"
+    },
+    {
+      "id": "credible-finance",
+      "name": "Credible Finance",
+      "filename": "Credible.svg",
+      "source": "/logos/teams-figma/credible-finance.svg",
+      "sha256": "363aa87bfcce9f204e05e99df8c954048e0d4e6d793a6aa7394de0eb8ab0d9a8"
+    },
+    {
+      "id": "dabba",
+      "name": "Dabba",
+      "filename": "Dabba.svg",
+      "source": "/logos/teams-figma/dabba.svg",
+      "sha256": "065f0a8c1de4634cd55fa3e00b56d6e7601d0fe8058d3d72f958ff2c6dabaece"
+    },
+    {
+      "id": "decal",
+      "name": "Decal",
+      "filename": "Decal.svg",
+      "source": "/logos/teams-figma/decal.svg",
+      "sha256": "be85d5e9b65e4457aabb448db067f391df7e763e2488a9c6a341871f5216f052"
+    },
+    {
+      "id": "derpetual",
+      "name": "Derpetual",
+      "filename": "Derpetual.svg",
+      "source": "/logos/teams-figma/derpetual.svg",
+      "sha256": "0075e30ff7a0011a83d0cd78aa0923038fa3be17e8e1a7835aa92e3065f8ee44"
+    },
+    {
+      "id": "encifher",
+      "name": "Encifher",
+      "filename": "Encifher.svg",
+      "source": "/logos/teams-figma/encifher.svg",
+      "sha256": "1cbbcd877a67eb03cf5e9e5d9992d4b68560236b52bbb4cd58a5e686169445de"
+    },
+    {
+      "id": "energy-substantiation",
+      "name": "Energy Substantiation",
+      "filename": "Energy Substantiation/white vector.svg",
+      "source": "/logos/teams-figma/energy-substantiation.svg",
+      "sha256": "716e7630c7a43b47075f3d26d803b4dbd68262b4f1a89e5c1f37178d84af2fd2"
+    },
+    {
+      "id": "flint-superis-labs",
+      "name": "Flint/ Superis Labs",
+      "filename": "Flint.svg",
+      "source": "/logos/teams-figma/flint-superis-labs.svg",
+      "sha256": "6c706639597dc798e2bb400ee495d56d371717b5f515e91a991b8bb36d0f8723"
+    },
+    {
+      "id": "unruggable",
+      "name": "Unruggable",
+      "filename": "Group 83.svg",
+      "source": "/logos/teams-figma/unruggable.svg",
+      "sha256": "28868715c0bd7c90471f3e81040d34c0d28b07ccf6f2fd495738c2b4ba046b63"
+    },
+    {
+      "id": "hawkfi",
+      "name": "HawkFi",
+      "filename": "Hawkfi.svg",
+      "source": "/logos/teams-figma/hawkfi.svg",
+      "sha256": "1097d9eebf33a05a1d367ff33a0f5fe225ede10909f4eddb28e2c72a0c7100ed"
+    },
+    {
+      "id": "joyride-exchange",
+      "name": "Joyride Exchange",
+      "filename": "Joyride.svg",
+      "source": "/logos/teams-figma/joyride-exchange.svg",
+      "sha256": "90557acd94d229ed318599bccb31a8a2ca8e07092e3f2a556992e5583a33f422"
+    },
+    {
+      "id": "jurassic",
+      "name": "Jurassic",
+      "filename": "Jurassic Fi.svg",
+      "source": "/logos/teams-figma/jurassic.svg",
+      "sha256": "6be7df8f5027e5e98dc4c74a21770db1b221f5614ccd038894477c182b142747"
+    },
+    {
+      "id": "kormos",
+      "name": "Kormos",
+      "filename": "Kormos.svg",
+      "source": "/logos/teams-figma/kormos.svg",
+      "sha256": "6c01f20a63ffa5ecf4db77015409ddcf57e6c228d545d32f74ee74552a48cbf8"
+    },
+    {
+      "id": "lavarage",
+      "name": "Lavarage",
+      "filename": "Lavarage.svg",
+      "source": "/logos/teams-figma/lavarage.svg",
+      "sha256": "089b06042f94737d2ff3bff1991108fe242fbe88d9abba2c12fecfdfdc54cd28"
+    },
+    {
+      "id": "leaps-finance",
+      "name": "Leaps Finance",
+      "filename": "Leaps.svg",
+      "source": "/logos/teams-figma/leaps-finance.svg",
+      "sha256": "25af2fa9fb80662140f0707667b1bab3031a1ecf71c6fc54a3e5aa401d2fb9dd"
+    },
+    {
+      "id": "legion",
+      "name": "Legion",
+      "filename": "Legion.svg",
+      "source": "/logos/teams-figma/legion.svg",
+      "sha256": "3e219ed6a5490b5be8f2ecb0d941c5058e43fce8183df26aa0d532d7de1797fe"
+    },
+    {
+      "id": "lootgo",
+      "name": "Lootgo",
+      "filename": "Lootgo.svg",
+      "source": "/logos/teams-figma/lootgo.svg",
+      "sha256": "e797daebb44f7251642c736c4d7b3cb6ac01a824a5630fd92c30c45a20735168"
+    },
+    {
+      "id": "melee-markets",
+      "name": "Melee Markets",
+      "filename": "Melee.svg",
+      "source": "/logos/teams-figma/melee-markets.svg",
+      "sha256": "b92fabe4637a0c7cda73fa58c2a305c17dacfd343e68675e98b7b11c849e5b19"
+    },
+    {
+      "id": "neutral-trade",
+      "name": "Neutral Trade",
+      "filename": "Neutral Trade.svg",
+      "source": "/logos/teams-figma/neutral-trade.svg",
+      "sha256": "644db6b2e22b4a4be50ad53dc58a54bd9dc3f284ca52d3eff7e93a663cc7e144"
+    },
+    {
+      "id": "omnipair",
+      "name": "Omnipair",
+      "filename": "Omnipair.svg",
+      "source": "/logos/teams-figma/omnipair.svg",
+      "sha256": "a422969e616393deffeea77ac61c9c344ce1a5a0d80dc56306bc2e96989b16c8"
+    },
+    {
+      "id": "one-arena",
+      "name": "One Arena",
+      "filename": "OneArena.svg",
+      "source": "/logos/teams-figma/one-arena.svg",
+      "sha256": "256551d51f0b1fde5d4db06b74c64902e2e88502d15500c8c3da017cf07e83e2"
+    },
+    {
+      "id": "oro",
+      "name": "Oro",
+      "filename": "Oro.svg",
+      "source": "/logos/teams-figma/oro.svg",
+      "sha256": "b562c5735036923b1b9c5f01af511911eefe7c0a0c8db21c0f5767c0e4331090"
+    },
+    {
+      "id": "sagapad",
+      "name": "SagaPad",
+      "filename": "SagaPad.svg",
+      "source": "/logos/teams-figma/sagapad.svg",
+      "sha256": "10378f00ac5f194f5521d1933c86af2de3702513faa9d1af6f2d979a90808029"
+    },
+    {
+      "id": "sendai",
+      "name": "SendAI",
+      "filename": "SendAI.svg",
+      "source": "/logos/teams-figma/sendai.svg",
+      "sha256": "1947f259423a73cc9ca775aa3048d3d2da3b897bac1922088396e038377476b4"
+    },
+    {
+      "id": "solomon-labs",
+      "name": "Solomon Labs",
+      "filename": "Solomon.svg",
+      "source": "/logos/teams-figma/solomon-labs.svg",
+      "sha256": "c2902626d084d3cfe2fd0f10992afbea777411c4125c88c1a419c040a36cbfcf"
+    },
+    {
+      "id": "spout",
+      "name": "Spout",
+      "filename": "Spout.svg",
+      "source": "/logos/teams-figma/spout.svg",
+      "sha256": "672cefa14830c4b8526e6d00c2ccdd5a30539aa34e731f4a26d7d240df24082a"
+    },
+    {
+      "id": "stardotfun",
+      "name": "Stardotfun",
+      "filename": "Stardotfun.svg",
+      "source": "/logos/teams-figma/stardotfun.svg",
+      "sha256": "f14ceedf8f355cd78916372a3e4bb0833df11e72935b78558a46ad77d4ffa5f9"
+    },
+    {
+      "id": "titan-exchange",
+      "name": "Titan Exchange",
+      "filename": "Titan.svg",
+      "source": "/logos/teams-figma/titan-exchange.svg",
+      "sha256": "cd4dcb18a547a1b7e8708dc4460342bf65da6b0af4dc785566370136f24baace"
+    },
+    {
+      "id": "totalis",
+      "name": "Totalis",
+      "filename": "Totalis.svg",
+      "source": "/logos/teams-figma/totalis.svg",
+      "sha256": "8d3a29f204d56d104bc0acfa5c4135e3e9e05b977780e56893cb2b99201fea4e"
+    },
+    {
+      "id": "trepa",
+      "name": "Trepa",
+      "filename": "Trepa.svg",
+      "source": "/logos/teams-figma/trepa.svg",
+      "sha256": "c0a4cbdcd08c3547a9870b246c44bc9800aaab447a05a9ebb1ecdad5dbd1e570"
+    },
+    {
+      "id": "xitadel",
+      "name": "Xitadel",
+      "filename": "Xitadel.svg",
+      "source": "/logos/teams-figma/xitadel.svg",
+      "sha256": "905ec2fe831c99e9f1bfb3bc1480e866530b71c1da66904e1380bcd3e5bc5659"
+    },
+    {
+      "id": "zynta",
+      "name": "Zynta",
+      "filename": "Zynta.svg",
+      "source": "/logos/teams-figma/zynta.svg",
+      "sha256": "783de1a8202a84c99804242882259d246d3485da35b169c9a503e3da665ddf8c"
+    },
+    {
+      "id": "watch-fun",
+      "name": "watch.fun",
+      "filename": "watch.fun.svg",
+      "source": "/logos/teams-figma/watch-fun.svg",
+      "sha256": "ca355a0dcaff786f919f0513d43f23b9badae6319674a45883eaf3852573a09b"
+    }
+  ]
+}

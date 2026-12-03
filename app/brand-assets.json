@@ -16,21 +16,38 @@
       32
     ]
   },
+  "team-all-perps": {
+    "id": "team-all-perps",
+    "entityId": "all-perps",
+    "name": "All Perps",
+    "group": "cohort",
+    "source": "/logos/teams-figma/all-perps.svg",
+    "light": "/logos/normalized/team-all-perps-light.svg",
+    "dark": "/logos/normalized/team-all-perps-dark.svg",
+    "ratio": 3.4324,
+    "mode": "dark-background",
+    "crop": [
+      0,
+      0,
+      1270,
+      370
+    ]
+  },
   "team-arbital": {
     "id": "team-arbital",
     "entityId": "arbital",
     "name": "Arbital",
     "group": "cohort",
-    "source": "/logos/teams/arbital.png",
+    "source": "/logos/teams-figma/arbital.svg",
     "light": "/logos/normalized/team-arbital-light.svg",
     "dark": "/logos/normalized/team-arbital-dark.svg",
-    "ratio": 2.0828,
+    "ratio": 1.1685,
     "mode": "dark-background",
     "crop": [
-      503,
-      40,
-      1031,
-      495
+      504,
+      41,
+      527,
+      451
     ]
   },
   "team-archer-exchange": {
@@ -38,16 +55,16 @@
     "entityId": "archer-exchange",
     "name": "Archer Exchange",
     "group": "cohort",
-    "source": "/logos/teams/archer-exchange.png",
+    "source": "/logos/teams-figma/archer-exchange.svg",
     "light": "/logos/normalized/team-archer-exchange-light.svg",
     "dark": "/logos/normalized/team-archer-exchange-dark.svg",
-    "ratio": 6.6981,
+    "ratio": 6.7306,
     "mode": "dark-background",
     "crop": [
-      38,
-      45,
-      355,
-      53
+      140,
+      166,
+      1299,
+      193
     ]
   },
   "team-cesto": {
@@ -55,16 +72,16 @@
     "entityId": "cesto",
     "name": "Cesto",
     "group": "cohort",
-    "source": "/logos/teams/cesto.png",
+    "source": "/logos/teams-figma/cesto.svg",
     "light": "/logos/normalized/team-cesto-light.svg",
     "dark": "/logos/normalized/team-cesto-dark.svg",
-    "ratio": 3.5,
+    "ratio": 3.5497,
     "mode": "dark-background",
     "crop": [
-      70,
-      31,
-      294,
-      84
+      256,
+      116,
+      1072,
+      302
     ]
   },
   "team-credible-finance": {
@@ -72,16 +89,16 @@
     "entityId": "credible-finance",
     "name": "Credible Finance",
     "group": "cohort",
-    "source": "/logos/teams/credible-finance.png",
+    "source": "/logos/teams-figma/credible-finance.svg",
     "light": "/logos/normalized/team-credible-finance-light.svg",
     "dark": "/logos/normalized/team-credible-finance-dark.svg",
-    "ratio": 6.2333,
+    "ratio": 6.2798,
     "mode": "dark-background",
     "crop": [
-      29,
-      42,
-      374,
-      60
+      104,
+      154,
+      1369,
+      218
     ]
   },
   "team-crypto-fantasy-league-cfl": {
@@ -89,16 +106,16 @@
     "entityId": "crypto-fantasy-league-cfl",
     "name": "Crypto Fantasy League (CFL)",
     "group": "cohort",
-    "source": "/logos/teams/crypto-fantasy-league-cfl.png",
+    "source": "/logos/teams-figma/crypto-fantasy-league-cfl.svg",
     "light": "/logos/normalized/team-crypto-fantasy-league-cfl-light.svg",
     "dark": "/logos/normalized/team-crypto-fantasy-league-cfl-dark.svg",
-    "ratio": 2.6471,
+    "ratio": 2.6444,
     "mode": "dark-background",
     "crop": [
-      82,
-      22,
-      270,
-      102
+      297,
+      80,
+      989,
+      374
     ]
   },
   "team-dabba": {
@@ -106,16 +123,16 @@
     "entityId": "dabba",
     "name": "Dabba",
     "group": "cohort",
-    "source": "/logos/teams/dabba.png",
+    "source": "/logos/teams-figma/dabba.svg",
     "light": "/logos/normalized/team-dabba-light.svg",
     "dark": "/logos/normalized/team-dabba-dark.svg",
-    "ratio": 6.1034,
+    "ratio": 5.9907,
     "mode": "dark-background",
     "crop": [
-      38,
-      44,
-      354,
-      58
+      138,
+      159,
+      1294,
+      216
     ]
   },
   "team-decal": {
@@ -123,16 +140,16 @@
     "entityId": "decal",
     "name": "Decal",
     "group": "cohort",
-    "source": "/logos/teams/decal.png",
+    "source": "/logos/teams-figma/decal.svg",
     "light": "/logos/normalized/team-decal-light.svg",
     "dark": "/logos/normalized/team-decal-dark.svg",
-    "ratio": 2.8496,
+    "ratio": 2.8655,
     "mode": "dark-background",
     "crop": [
-      48,
-      16,
-      322,
-      113
+      179,
+      62,
+      1172,
+      409
     ]
   },
   "team-decharge": {
@@ -157,16 +174,16 @@
     "entityId": "derpetual",
     "name": "Derpetual",
     "group": "cohort",
-    "source": "/logos/teams/derpetual.png",
+    "source": "/logos/teams-figma/derpetual.svg",
     "light": "/logos/normalized/team-derpetual-light.svg",
     "dark": "/logos/normalized/team-derpetual-dark.svg",
-    "ratio": 4.4222,
+    "ratio": 4.4691,
     "mode": "dark-background",
     "crop": [
-      5,
-      13,
-      199,
-      45
+      38,
+      99,
+      1448,
+      324
     ]
   },
   "team-encifher": {
@@ -174,16 +191,33 @@
     "entityId": "encifher",
     "name": "Encifher",
     "group": "cohort",
-    "source": "/logos/teams/encifher.png",
+    "source": "/logos/teams-figma/encifher.svg",
     "light": "/logos/normalized/team-encifher-light.svg",
     "dark": "/logos/normalized/team-encifher-dark.svg",
-    "ratio": 5.5882,
+    "ratio": 5.8025,
     "mode": "dark-background",
     "crop": [
-      9,
-      20,
-      190,
-      34
+      70,
+      151,
+      1381,
+      238
+    ]
+  },
+  "team-energy-substantiation": {
+    "id": "team-energy-substantiation",
+    "entityId": "energy-substantiation",
+    "name": "Energy Substantiation",
+    "group": "cohort",
+    "source": "/logos/teams-figma/energy-substantiation.svg",
+    "light": "/logos/normalized/team-energy-substantiation-light.svg",
+    "dark": "/logos/normalized/team-energy-substantiation-dark.svg",
+    "ratio": 4.6014,
+    "mode": "alpha",
+    "crop": [
+      0,
+      0,
+      1270,
+      276
     ]
   },
   "team-flint-superis-labs": {
@@ -191,16 +225,16 @@
     "entityId": "flint-superis-labs",
     "name": "Flint/ Superis Labs",
     "group": "cohort",
-    "source": "/logos/teams/flint-superis-labs.png",
+    "source": "/logos/teams-figma/flint-superis-labs.svg",
     "light": "/logos/normalized/team-flint-superis-labs-light.svg",
     "dark": "/logos/normalized/team-flint-superis-labs-dark.svg",
-    "ratio": 6.1379,
+    "ratio": 6.3713,
     "mode": "dark-background",
     "crop": [
-      16,
-      22,
-      178,
-      29
+      123,
+      166,
+      1287,
+      202
     ]
   },
   "team-hawkfi": {
@@ -208,16 +242,16 @@
     "entityId": "hawkfi",
     "name": "HawkFi",
     "group": "cohort",
-    "source": "/logos/teams/hawkfi.png",
+    "source": "/logos/teams-figma/hawkfi.svg",
     "light": "/logos/normalized/team-hawkfi-light.svg",
     "dark": "/logos/normalized/team-hawkfi-dark.svg",
-    "ratio": 4.3415,
+    "ratio": 4.3378,
     "mode": "dark-background",
     "crop": [
-      15,
-      16,
-      178,
-      41
+      111,
+      118,
+      1297,
+      299
     ]
   },
   "team-joyride-exchange": {
@@ -225,16 +259,16 @@
     "entityId": "joyride-exchange",
     "name": "Joyride Exchange",
     "group": "cohort",
-    "source": "/logos/teams/joyride-exchange.png",
+    "source": "/logos/teams-figma/joyride-exchange.svg",
     "light": "/logos/normalized/team-joyride-exchange-light.svg",
     "dark": "/logos/normalized/team-joyride-exchange-dark.svg",
-    "ratio": 3.2545,
+    "ratio": 3.2937,
     "mode": "dark-background",
     "crop": [
-      31,
-      18,
-      358,
-      110
+      117,
+      69,
+      1301,
+      395
     ]
   },
   "team-jurassic": {
@@ -242,16 +276,16 @@
     "entityId": "jurassic",
     "name": "Jurassic",
     "group": "cohort",
-    "source": "/logos/teams/jurassic.png",
+    "source": "/logos/teams-figma/jurassic.svg",
     "light": "/logos/normalized/team-jurassic-light.svg",
     "dark": "/logos/normalized/team-jurassic-dark.svg",
-    "ratio": 7.4468,
+    "ratio": 7.4302,
     "mode": "dark-background",
     "crop": [
-      38,
-      49,
-      350,
-      47
+      139,
+      178,
+      1278,
+      172
     ]
   },
   "team-kormos": {
@@ -259,16 +293,16 @@
     "entityId": "kormos",
     "name": "Kormos",
     "group": "cohort",
-    "source": "/logos/teams/kormos.png",
+    "source": "/logos/teams-figma/kormos.svg",
     "light": "/logos/normalized/team-kormos-light.svg",
     "dark": "/logos/normalized/team-kormos-dark.svg",
-    "ratio": 3.8333,
+    "ratio": 3.8017,
     "mode": "dark-background",
     "crop": [
-      25,
-      26,
-      368,
-      96
+      92,
+      94,
+      1342,
+      353
     ]
   },
   "team-lavarage": {
@@ -276,16 +310,16 @@
     "entityId": "lavarage",
     "name": "Lavarage",
     "group": "cohort",
-    "source": "/logos/teams/lavarage.png",
+    "source": "/logos/teams-figma/lavarage.svg",
     "light": "/logos/normalized/team-lavarage-light.svg",
     "dark": "/logos/normalized/team-lavarage-dark.svg",
-    "ratio": 7.1731,
+    "ratio": 7.2287,
     "mode": "dark-background",
     "crop": [
-      28,
-      45,
-      373,
-      52
+      104,
+      166,
+      1359,
+      188
     ]
   },
   "team-leaps-finance": {
@@ -293,16 +327,16 @@
     "entityId": "leaps-finance",
     "name": "Leaps Finance",
     "group": "cohort",
-    "source": "/logos/teams/leaps-finance.png",
+    "source": "/logos/teams-figma/leaps-finance.svg",
     "light": "/logos/normalized/team-leaps-finance-light.svg",
     "dark": "/logos/normalized/team-leaps-finance-dark.svg",
-    "ratio": 3.6958,
+    "ratio": 5.0038,
     "mode": "dark-background",
     "crop": [
-      137,
-      157,
-      1397,
-      378
+      140,
+      160,
+      1316,
+      263
     ]
   },
   "team-legion": {
@@ -310,16 +344,16 @@
     "entityId": "legion",
     "name": "Legion",
     "group": "cohort",
-    "source": "/logos/teams/legion.png",
+    "source": "/logos/teams-figma/legion.svg",
     "light": "/logos/normalized/team-legion-light.svg",
     "dark": "/logos/normalized/team-legion-dark.svg",
-    "ratio": 4.9143,
+    "ratio": 5.02,
     "mode": "dark-background",
     "crop": [
-      38,
-      38,
-      344,
-      70
+      140,
+      142,
+      1255,
+      250
     ]
   },
   "team-lootgo": {
@@ -327,16 +361,16 @@
     "entityId": "lootgo",
     "name": "Lootgo",
     "group": "cohort",
-    "source": "/logos/teams/lootgo.png",
+    "source": "/logos/teams-figma/lootgo.svg",
     "light": "/logos/normalized/team-lootgo-light.svg",
     "dark": "/logos/normalized/team-lootgo-dark.svg",
-    "ratio": 3.9229,
+    "ratio": 5.5485,
     "mode": "dark-background",
     "crop": [
-      110,
-      172,
-      1424,
-      363
+      113,
+      175,
+      1315,
+      237
     ]
   },
   "team-melee-markets": {
@@ -344,16 +378,16 @@
     "entityId": "melee-markets",
     "name": "Melee Markets",
     "group": "cohort",
-    "source": "/logos/teams/melee-markets.png",
+    "source": "/logos/teams-figma/melee-markets.svg",
     "light": "/logos/normalized/team-melee-markets-light.svg",
     "dark": "/logos/normalized/team-melee-markets-dark.svg",
-    "ratio": 3.4236,
+    "ratio": 4.542,
     "mode": "dark-background",
     "crop": [
-      168,
-      136,
-      1366,
-      399
+      172,
+      140,
+      1190,
+      262
     ]
   },
   "team-neutral-trade": {
@@ -361,16 +395,16 @@
     "entityId": "neutral-trade",
     "name": "Neutral Trade",
     "group": "cohort",
-    "source": "/logos/teams/neutral-trade.png",
+    "source": "/logos/teams-figma/neutral-trade.svg",
     "light": "/logos/normalized/team-neutral-trade-light.svg",
     "dark": "/logos/normalized/team-neutral-trade-dark.svg",
-    "ratio": 3.129,
+    "ratio": 3.468,
     "mode": "dark-background",
     "crop": [
-      54,
-      62,
-      1480,
-      473
+      56,
+      64,
+      1408,
+      406
     ]
   },
   "team-omnipair": {
@@ -378,16 +412,16 @@
     "entityId": "omnipair",
     "name": "Omnipair",
     "group": "cohort",
-    "source": "/logos/teams/omnipair.png",
+    "source": "/logos/teams-figma/omnipair.svg",
     "light": "/logos/normalized/team-omnipair-light.svg",
     "dark": "/logos/normalized/team-omnipair-dark.svg",
-    "ratio": 3.8466,
+    "ratio": 5.4502,
     "mode": "dark-background",
     "crop": [
-      80,
-      157,
-      1454,
-      378
+      83,
+      160,
+      1368,
+      251
     ]
   },
   "team-one-arena": {
@@ -395,16 +429,16 @@
     "entityId": "one-arena",
     "name": "One Arena",
     "group": "cohort",
-    "source": "/logos/teams/one-arena.png",
+    "source": "/logos/teams-figma/one-arena.svg",
     "light": "/logos/normalized/team-one-arena-light.svg",
     "dark": "/logos/normalized/team-one-arena-dark.svg",
-    "ratio": 4.3033,
+    "ratio": 4.3133,
     "mode": "dark-background",
     "crop": [
-      56,
-      112,
-      1433,
-      333
+      390,
+      183,
+      1432,
+      332
     ]
   },
   "team-oro": {
@@ -412,16 +446,16 @@
     "entityId": "oro",
     "name": "Oro",
     "group": "cohort",
-    "source": "/logos/teams/oro.png",
+    "source": "/logos/teams-figma/oro.svg",
     "light": "/logos/normalized/team-oro-light.svg",
     "dark": "/logos/normalized/team-oro-dark.svg",
-    "ratio": 2.7572,
+    "ratio": 2.623,
     "mode": "dark-background",
     "crop": [
-      285,
-      82,
-      1249,
-      453
+      287,
+      84,
+      960,
+      366
     ]
   },
   "team-rekt": {
@@ -446,16 +480,16 @@
     "entityId": "sagapad",
     "name": "SagaPad",
     "group": "cohort",
-    "source": "/logos/teams/sagapad.png",
+    "source": "/logos/teams-figma/sagapad.svg",
     "light": "/logos/normalized/team-sagapad-light.svg",
     "dark": "/logos/normalized/team-sagapad-dark.svg",
-    "ratio": 3.4753,
+    "ratio": 3.4818,
     "mode": "dark-background",
     "crop": [
-      94,
-      61,
-      1338,
-      385
+      229,
+      165,
+      1337,
+      384
     ]
   },
   "team-sendai": {
@@ -463,15 +497,15 @@
     "entityId": "sendai",
     "name": "SendAI",
     "group": "cohort",
-    "source": "/logos/teams/sendai.png",
+    "source": "/logos/teams-figma/sendai.svg",
     "light": "/logos/normalized/team-sendai-light.svg",
     "dark": "/logos/normalized/team-sendai-dark.svg",
-    "ratio": 5.4316,
+    "ratio": 5.4274,
     "mode": "dark-background",
     "crop": [
-      116,
-      138,
-      1271,
+      430,
+      365,
+      1270,
       234
     ]
   },
@@ -480,16 +514,16 @@
     "entityId": "solomon-labs",
     "name": "Solomon Labs",
     "group": "cohort",
-    "source": "/logos/teams/solomon-labs.png",
+    "source": "/logos/teams-figma/solomon-labs.svg",
     "light": "/logos/normalized/team-solomon-labs-light.svg",
     "dark": "/logos/normalized/team-solomon-labs-dark.svg",
-    "ratio": 3.6478,
+    "ratio": 4.6319,
     "mode": "dark-background",
     "crop": [
-      53,
-      129,
-      1481,
-      406
+      56,
+      132,
+      1422,
+      307
     ]
   },
   "team-spout": {
@@ -497,16 +531,16 @@
     "entityId": "spout",
     "name": "Spout",
     "group": "cohort",
-    "source": "/logos/teams/spout.png",
+    "source": "/logos/teams-figma/spout.svg",
     "light": "/logos/normalized/team-spout-light.svg",
     "dark": "/logos/normalized/team-spout-dark.svg",
-    "ratio": 3.9524,
+    "ratio": 6.8483,
     "mode": "dark-background",
     "crop": [
-      40,
-      157,
-      1494,
-      378
+      44,
+      161,
+      1445,
+      211
     ]
   },
   "team-stardotfun": {
@@ -514,16 +548,16 @@
     "entityId": "stardotfun",
     "name": "Stardotfun",
     "group": "cohort",
-    "source": "/logos/teams/stardotfun.png",
+    "source": "/logos/teams-figma/stardotfun.svg",
     "light": "/logos/normalized/team-stardotfun-light.svg",
     "dark": "/logos/normalized/team-stardotfun-dark.svg",
-    "ratio": 2.8292,
+    "ratio": 2.8184,
     "mode": "dark-background",
     "crop": [
-      275,
-      90,
-      1259,
-      445
+      278,
+      93,
+      978,
+      347
     ]
   },
   "team-titan-exchange": {
@@ -531,16 +565,16 @@
     "entityId": "titan-exchange",
     "name": "Titan Exchange",
     "group": "cohort",
-    "source": "/logos/teams/titan-exchange.png",
+    "source": "/logos/teams-figma/titan-exchange.svg",
     "light": "/logos/normalized/team-titan-exchange-light.svg",
     "dark": "/logos/normalized/team-titan-exchange-dark.svg",
-    "ratio": 3.1976,
+    "ratio": 3.8456,
     "mode": "dark-background",
     "crop": [
-      191,
-      115,
-      1343,
-      420
+      194,
+      118,
+      1146,
+      298
     ]
   },
   "team-totalis": {
@@ -548,16 +582,16 @@
     "entityId": "totalis",
     "name": "Totalis",
     "group": "cohort",
-    "source": "/logos/teams/totalis.png",
+    "source": "/logos/teams-figma/totalis.svg",
     "light": "/logos/normalized/team-totalis-light.svg",
     "dark": "/logos/normalized/team-totalis-dark.svg",
-    "ratio": 3.1693,
+    "ratio": 3.5197,
     "mode": "dark-background",
     "crop": [
-      111,
-      86,
-      1423,
-      449
+      114,
+      89,
+      1253,
+      356
     ]
   },
   "team-trepa": {
@@ -565,16 +599,16 @@
     "entityId": "trepa",
     "name": "Trepa",
     "group": "cohort",
-    "source": "/logos/teams/trepa.png",
+    "source": "/logos/teams-figma/trepa.svg",
     "light": "/logos/normalized/team-trepa-light.svg",
     "dark": "/logos/normalized/team-trepa-dark.svg",
-    "ratio": 3.4778,
+    "ratio": 4.2376,
     "mode": "dark-background",
     "crop": [
-      122,
-      129,
-      1412,
-      406
+      125,
+      132,
+      1284,
+      303
     ]
   },
   "team-unruggable": {
@@ -582,16 +616,16 @@
     "entityId": "unruggable",
     "name": "Unruggable",
     "group": "cohort",
-    "source": "/logos/official/unruggable.svg",
+    "source": "/logos/teams-figma/unruggable.svg",
     "light": "/logos/normalized/team-unruggable-light.svg",
     "dark": "/logos/normalized/team-unruggable-dark.svg",
-    "ratio": 6.4444,
-    "mode": "alpha",
+    "ratio": 6.1691,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      116,
-      18
+      127,
+      164,
+      1277,
+      207
     ]
   },
   "team-watch-fun": {
@@ -599,16 +633,16 @@
     "entityId": "watch-fun",
     "name": "watch.fun",
     "group": "cohort",
-    "source": "/logos/teams/watch-fun.png",
+    "source": "/logos/teams-figma/watch-fun.svg",
     "light": "/logos/normalized/team-watch-fun-light.svg",
     "dark": "/logos/normalized/team-watch-fun-dark.svg",
-    "ratio": 3.7234,
+    "ratio": 3.7209,
     "mode": "dark-background",
     "crop": [
-      35,
-      27,
-      350,
-      94
+      127,
+      98,
+      1280,
+      344
     ]
   },
   "team-xitadel": {
@@ -616,16 +650,16 @@
     "entityId": "xitadel",
     "name": "Xitadel",
     "group": "cohort",
-    "source": "/logos/teams/xitadel.png",
+    "source": "/logos/teams-figma/xitadel.svg",
     "light": "/logos/normalized/team-xitadel-light.svg",
     "dark": "/logos/normalized/team-xitadel-dark.svg",
-    "ratio": 3.9304,
+    "ratio": 6.7487,
     "mode": "dark-background",
     "crop": [
-      123,
-      176,
-      1411,
-      359
+      127,
+      180,
+      1316,
+      195
     ]
   },
   "team-zynta": {
@@ -633,16 +667,16 @@
     "entityId": "zynta",
     "name": "Zynta",
     "group": "cohort",
-    "source": "/logos/teams/zynta.png",
+    "source": "/logos/teams-figma/zynta.svg",
     "light": "/logos/normalized/team-zynta-light.svg",
     "dark": "/logos/normalized/team-zynta-dark.svg",
-    "ratio": 3.409,
-    "mode": "dark-background",
+    "ratio": 3.5263,
+    "mode": "alpha",
     "crop": [
-      117,
-      78,
-      1292,
-      379
+      0,
+      0,
+      1273,
+      361
     ]
   },
   "partner-deel": {
@@ -650,16 +684,16 @@
     "entityId": "deel",
     "name": "Deel",
     "group": "perks",
-    "source": "/logos/partners/deel.png",
+    "source": "/logos/perks-figma/deel.svg",
     "light": "/logos/normalized/partner-deel-light.svg",
     "dark": "/logos/normalized/partner-deel-dark.svg",
-    "ratio": 2.7826,
-    "mode": "alpha",
+    "ratio": 2.758,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      640,
-      230
+      248,
+      83,
+      1037,
+      376
     ]
   },
   "partner-redotpay": {
@@ -667,16 +701,16 @@
     "entityId": "redotpay",
     "name": "RedotPay",
     "group": "perks",
-    "source": "/logos/partners/redotpay.svg",
+    "source": "/logos/perks-figma/redotpay.svg",
     "light": "/logos/normalized/partner-redotpay-light.svg",
     "dark": "/logos/normalized/partner-redotpay-dark.svg",
-    "ratio": 5.4736,
-    "mode": "alpha",
+    "ratio": 5.24,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4357,
-      796
+      69,
+      152,
+      1441,
+      275
     ]
   },
   "partner-adevar-labs": {
@@ -684,16 +718,16 @@
     "entityId": "adevar-labs",
     "name": "Adevar Labs",
     "group": "perks",
-    "source": "/logos/partners/adevar-labs.svg",
+    "source": "/logos/perks-figma/adevar-labs.svg",
     "light": "/logos/normalized/partner-adevar-labs-light.svg",
     "dark": "/logos/normalized/partner-adevar-labs-dark.svg",
-    "ratio": 3.5122,
-    "mode": "alpha",
+    "ratio": 5.0076,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1728,
-      492
+      95,
+      134,
+      1322,
+      264
     ]
   },
   "partner-v12": {
@@ -701,16 +735,16 @@
     "entityId": "v12",
     "name": "v12",
     "group": "perks",
-    "source": "/logos/partners/v12.png",
+    "source": "/logos/perks-figma/v12.svg",
     "light": "/logos/normalized/partner-v12-light.svg",
     "dark": "/logos/normalized/partner-v12-dark.svg",
-    "ratio": 2.321,
-    "mode": "alpha",
+    "ratio": 2.3,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      376,
-      162
+      375,
+      93,
+      805,
+      350
     ]
   },
   "partner-raydium": {
@@ -718,16 +752,16 @@
     "entityId": "raydium",
     "name": "Raydium",
     "group": "perks",
-    "source": "/logos/partners/raydium.svg",
+    "source": "/logos/perks-figma/raydium.svg",
     "light": "/logos/normalized/partner-raydium-light.svg",
     "dark": "/logos/normalized/partner-raydium-dark.svg",
-    "ratio": 3.6313,
-    "mode": "alpha",
+    "ratio": 3.5426,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1231,
-      339
+      143,
+      89,
+      1247,
+      352
     ]
   },
   "partner-exo-technologies": {
@@ -735,16 +769,16 @@
     "entityId": "exo-technologies",
     "name": "Exo Technologies",
     "group": "perks",
-    "source": "/logos/partners/exo-technologies.svg",
+    "source": "/logos/perks-figma/exo-technologies.svg",
     "light": "/logos/normalized/partner-exo-technologies-light.svg",
     "dark": "/logos/normalized/partner-exo-technologies-dark.svg",
-    "ratio": 2.1734,
-    "mode": "alpha",
+    "ratio": 2.2052,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      2782,
-      1280
+      292,
+      50,
+      935,
+      424
     ]
   },
   "partner-uniblock": {
@@ -752,16 +786,16 @@
     "entityId": "uniblock",
     "name": "Uniblock",
     "group": "perks",
-    "source": "/logos/partners/uniblock.png",
+    "source": "/logos/perks-figma/uniblock.svg",
     "light": "/logos/normalized/partner-uniblock-light.svg",
     "dark": "/logos/normalized/partner-uniblock-dark.svg",
-    "ratio": 5.2033,
-    "mode": "alpha",
+    "ratio": 5.1449,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      640,
-      123
+      62,
+      147,
+      1420,
+      276
     ]
   },
   "partner-solflare": {
@@ -769,16 +803,16 @@
     "entityId": "solflare",
     "name": "Solflare",
     "group": "perks",
-    "source": "/logos/partners/solflare.svg",
+    "source": "/logos/perks-figma/solflare.svg",
     "light": "/logos/normalized/partner-solflare-light.svg",
     "dark": "/logos/normalized/partner-solflare-dark.svg",
-    "ratio": 4.1678,
-    "mode": "alpha",
+    "ratio": 4.0229,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1217,
-      292
+      153,
+      113,
+      1231,
+      306
     ]
   },
   "partner-altitude": {
@@ -786,16 +820,16 @@
     "entityId": "altitude",
     "name": "Altitude",
     "group": "perks",
-    "source": "/logos/partners/altitude.png",
+    "source": "/logos/perks-figma/altitude.svg",
     "light": "/logos/normalized/partner-altitude-light.svg",
     "dark": "/logos/normalized/partner-altitude-dark.svg",
-    "ratio": 6.3846,
+    "ratio": 6.3878,
     "mode": "dark-background",
     "crop": [
-      135,
-      130,
-      1079,
-      169
+      158,
+      153,
+      1252,
+      196
     ]
   },
   "partner-elfa-ai": {
@@ -803,16 +837,16 @@
     "entityId": "elfa-ai",
     "name": "Elfa AI",
     "group": "perks",
-    "source": "/logos/partners/elfa-ai.png",
+    "source": "/logos/perks-figma/elfa-ai.svg",
     "light": "/logos/normalized/partner-elfa-ai-light.svg",
     "dark": "/logos/normalized/partner-elfa-ai-dark.svg",
-    "ratio": 3.0476,
-    "mode": "alpha",
+    "ratio": 3.0134,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      512,
-      168
+      205,
+      67,
+      1124,
+      373
     ]
   },
   "partner-lifi": {
@@ -820,16 +854,16 @@
     "entityId": "lifi",
     "name": "Li.Fi",
     "group": "perks",
-    "source": "/logos/partners/li-fi.png",
+    "source": "/logos/perks-figma/lifi.svg",
     "light": "/logos/normalized/partner-lifi-light.svg",
     "dark": "/logos/normalized/partner-lifi-dark.svg",
-    "ratio": 2.6015,
+    "ratio": 2.6005,
     "mode": "dark-background",
     "crop": [
-      159,
-      56,
-      679,
-      261
+      231,
+      84,
+      970,
+      373
     ]
   },
   "partner-orca": {
@@ -837,16 +871,16 @@
     "entityId": "orca",
     "name": "Orca",
     "group": "perks",
-    "source": "/logos/partners/orca.svg",
+    "source": "/logos/perks-figma/orca.svg",
     "light": "/logos/normalized/partner-orca-light.svg",
     "dark": "/logos/normalized/partner-orca-dark.svg",
-    "ratio": 3.8907,
-    "mode": "alpha",
+    "ratio": 3.7492,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1210,
-      311
+      154,
+      104,
+      1226,
+      327
     ]
   },
   "partner-vulsight": {
@@ -854,16 +888,16 @@
     "entityId": "vulsight",
     "name": "Vulsight",
     "group": "perks",
-    "source": "/logos/partners/vulsight.png",
+    "source": "/logos/perks-figma/vulsight.svg",
     "light": "/logos/normalized/partner-vulsight-light.svg",
     "dark": "/logos/normalized/partner-vulsight-dark.svg",
-    "ratio": 1.0667,
-    "mode": "alpha",
+    "ratio": 1.0677,
+    "mode": "dark-background",
     "crop": [
-      0,
-      2,
-      640,
-      600
+      498,
+      27,
+      536,
+      502
     ]
   },
   "partner-goatfish": {
@@ -871,16 +905,16 @@
     "entityId": "goatfish",
     "name": "Goatfish",
     "group": "perks",
-    "source": "/logos/partners/goatfish.svg",
+    "source": "/logos/perks-figma/goatfish.svg",
     "light": "/logos/normalized/partner-goatfish-light.svg",
     "dark": "/logos/normalized/partner-goatfish-dark.svg",
-    "ratio": 4.8826,
-    "mode": "alpha",
+    "ratio": 4.6983,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1372,
-      281
+      74,
+      119,
+      1386,
+      295
     ]
   },
   "partner-quicknode": {
@@ -888,16 +922,16 @@
     "entityId": "quicknode",
     "name": "QuickNode",
     "group": "perks",
-    "source": "/logos/partners/quicknode.svg",
+    "source": "/logos/perks-figma/quicknode.svg",
     "light": "/logos/normalized/partner-quicknode-light.svg",
     "dark": "/logos/normalized/partner-quicknode-dark.svg",
-    "ratio": 6.322,
-    "mode": "alpha",
+    "ratio": 6.0744,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1296,
-      205
+      114,
+      159,
+      1306,
+      215
     ]
   },
   "partner-metaplex": {
@@ -905,16 +939,16 @@
     "entityId": "metaplex",
     "name": "Metaplex",
     "group": "perks",
-    "source": "/logos/partners/metaplex.svg",
+    "source": "/logos/perks-figma/metaplex.svg",
     "light": "/logos/normalized/partner-metaplex-light.svg",
     "dark": "/logos/normalized/partner-metaplex-dark.svg",
-    "ratio": 10.2537,
-    "mode": "alpha",
+    "ratio": 9.9565,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
+      77,
+      197,
       1374,
-      134
+      138
     ]
   },
   "partner-sunrise": {
@@ -922,16 +956,16 @@
     "entityId": "sunrise",
     "name": "Sunrise",
     "group": "perks",
-    "source": "/logos/partners/sunrise.png",
+    "source": "/logos/perks-figma/sunrise.svg",
     "light": "/logos/normalized/partner-sunrise-light.svg",
     "dark": "/logos/normalized/partner-sunrise-dark.svg",
-    "ratio": 3.5041,
+    "ratio": 3.513,
     "mode": "dark-background",
     "crop": [
-      73,
-      55,
-      855,
-      244
+      109,
+      82,
+      1219,
+      347
     ]
   },
   "partner-primary-labs": {
@@ -939,16 +973,16 @@
     "entityId": "primary-labs",
     "name": "Primary Labs",
     "group": "perks",
-    "source": "/logos/partners/primary-labs.png",
+    "source": "/logos/perks-figma/primary-labs.svg",
     "light": "/logos/normalized/partner-primary-labs-light.svg",
     "dark": "/logos/normalized/partner-primary-labs-dark.svg",
-    "ratio": 4.6715,
-    "mode": "alpha",
+    "ratio": 4.6335,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      640,
-      137
+      176,
+      151,
+      1163,
+      251
     ]
   },
   "partner-superteamtalent": {
@@ -956,16 +990,16 @@
     "entityId": "superteamtalent",
     "name": "Superteam Talent",
     "group": "perks",
-    "source": "/logos/partners/superteam-talent.png",
+    "source": "/logos/perks-figma/superteamtalent.svg",
     "light": "/logos/normalized/partner-superteamtalent-light.svg",
     "dark": "/logos/normalized/partner-superteamtalent-dark.svg",
-    "ratio": 5.6211,
+    "ratio": 5.6048,
     "mode": "dark-background",
     "crop": [
-      147,
-      219,
-      905,
-      161
+      83,
+      155,
+      1390,
+      248
     ]
   },
   "partner-cdsecurity": {
@@ -973,16 +1007,16 @@
     "entityId": "cdsecurity",
     "name": "CD Security",
     "group": "perks",
-    "source": "/logos/partners/cd-security.png",
+    "source": "/logos/perks-figma/cdsecurity.svg",
     "light": "/logos/normalized/partner-cdsecurity-light.svg",
     "dark": "/logos/normalized/partner-cdsecurity-dark.svg",
-    "ratio": 1.0,
-    "mode": "alpha",
+    "ratio": 4.3625,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      997,
-      997
+      93,
+      112,
+      1348,
+      309
     ]
   },
   "partner-little-unusual": {
@@ -990,16 +1024,16 @@
     "entityId": "little-unusual",
     "name": "Little Unusual",
     "group": "perks",
-    "source": "/logos/partners/little-unusual.svg",
+    "source": "/logos/perks-figma/little-unusual.svg",
     "light": "/logos/normalized/partner-little-unusual-light.svg",
     "dark": "/logos/normalized/partner-little-unusual-dark.svg",
-    "ratio": 3.4699,
-    "mode": "alpha",
+    "ratio": 3.2117,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4039,
-      1164
+      140,
+      69,
+      1259,
+      392
     ]
   },
   "partner-magicblock": {
@@ -1007,16 +1041,16 @@
     "entityId": "magicblock",
     "name": "MagicBlock",
     "group": "perks",
-    "source": "/logos/partners/magicblock.svg",
+    "source": "/logos/perks-figma/magicblock.svg",
     "light": "/logos/normalized/partner-magicblock-light.svg",
     "dark": "/logos/normalized/partner-magicblock-dark.svg",
-    "ratio": 5.5556,
-    "mode": "alpha",
+    "ratio": 5.3309,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1600,
-      288
+      44,
+      117,
+      1450,
+      272
     ]
   },
   "partner-klipz": {
@@ -1024,16 +1058,16 @@
     "entityId": "klipz",
     "name": "Klipz",
     "group": "perks",
-    "source": "/logos/partners/klipz.png",
+    "source": "/logos/perks-figma/klipz.svg",
     "light": "/logos/normalized/partner-klipz-light.svg",
     "dark": "/logos/normalized/partner-klipz-dark.svg",
-    "ratio": 3.3158,
-    "mode": "alpha",
+    "ratio": 3.2789,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      567,
-      171
+      201,
+      109,
+      1105,
+      337
     ]
   },
   "partner-outlaw": {
@@ -1041,33 +1075,16 @@
     "entityId": "outlaw",
     "name": "Outlaw",
     "group": "perks",
-    "source": "/logos/partners/outlaw.svg",
+    "source": "/logos/perks-figma/outlaw.svg",
     "light": "/logos/normalized/partner-outlaw-light.svg",
     "dark": "/logos/normalized/partner-outlaw-dark.svg",
-    "ratio": 4.1541,
-    "mode": "alpha",
+    "ratio": 4.0069,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4420,
-      1064
-    ]
-  },
-  "partner-pando-outsourcing": {
-    "id": "partner-pando-outsourcing",
-    "entityId": "pando-outsourcing",
-    "name": "Pando Infinity",
-    "group": "perks",
-    "source": "/logos/partners/pando-outsourcing.svg",
-    "light": "/logos/normalized/partner-pando-outsourcing-light.svg",
-    "dark": "/logos/normalized/partner-pando-outsourcing-dark.svg",
-    "ratio": 1.0273,
-    "mode": "alpha",
-    "crop": [
-      0,
-      0,
-      1583,
-      1541
+      167,
+      121,
+      1162,
+      290
     ]
   },
   "partner-jupiter": {
@@ -1075,16 +1092,16 @@
     "entityId": "jupiter",
     "name": "Jupiter",
     "group": "perks",
-    "source": "/logos/partners/jupiter.svg",
+    "source": "/logos/perks-figma/jupiter.svg",
     "light": "/logos/normalized/partner-jupiter-light.svg",
     "dark": "/logos/normalized/partner-jupiter-dark.svg",
-    "ratio": 3.2065,
-    "mode": "alpha",
+    "ratio": 3.1054,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      3835,
-      1196
+      156,
+      73,
+      1208,
+      389
     ]
   },
   "partner-meteora": {
@@ -1092,16 +1109,16 @@
     "entityId": "meteora",
     "name": "Meteora",
     "group": "perks",
-    "source": "/logos/partners/meteora.svg",
+    "source": "/logos/perks-figma/meteora.svg",
     "light": "/logos/normalized/partner-meteora-light.svg",
     "dark": "/logos/normalized/partner-meteora-dark.svg",
-    "ratio": 4.3204,
-    "mode": "alpha",
+    "ratio": 4.1667,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1335,
-      309
+      91,
+      104,
+      1350,
+      324
     ]
   },
   "partner-early-edge": {
@@ -1109,16 +1126,16 @@
     "entityId": "early-edge",
     "name": "EarlyEdge",
     "group": "perks",
-    "source": "/logos/partners/early-edge.svg",
+    "source": "/logos/perks-figma/early-edge.svg",
     "light": "/logos/normalized/partner-early-edge-light.svg",
     "dark": "/logos/normalized/partner-early-edge-dark.svg",
-    "ratio": 9.3041,
-    "mode": "alpha",
+    "ratio": 8.8782,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1377,
-      148
+      74,
+      189,
+      1385,
+      156
     ]
   },
   "partner-airfoil": {
@@ -1126,16 +1143,16 @@
     "entityId": "airfoil",
     "name": "Airfoil",
     "group": "perks",
-    "source": "/logos/partners/airfoil.svg",
+    "source": "/logos/perks-figma/airfoil.svg",
     "light": "/logos/normalized/partner-airfoil-light.svg",
     "dark": "/logos/normalized/partner-airfoil-dark.svg",
-    "ratio": 3.4926,
-    "mode": "alpha",
+    "ratio": 3.5729,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      709,
-      203
+      248,
+      128,
+      1029,
+      288
     ]
   },
   "partner-the-sense": {
@@ -1143,16 +1160,16 @@
     "entityId": "the-sense",
     "name": "The Sense",
     "group": "perks",
-    "source": "/logos/partners/the-sense.svg",
+    "source": "/logos/perks-figma/the-sense.svg",
     "light": "/logos/normalized/partner-the-sense-light.svg",
     "dark": "/logos/normalized/partner-the-sense-dark.svg",
-    "ratio": 4.0731,
-    "mode": "alpha",
+    "ratio": 4.0736,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4069,
-      999
+      158,
+      127,
+      1218,
+      299
     ]
   },
   "partner-zellic": {
@@ -1160,16 +1177,16 @@
     "entityId": "zellic",
     "name": "Zellic",
     "group": "perks",
-    "source": "/logos/partners/zellic.svg",
+    "source": "/logos/perks-figma/zellic.svg",
     "light": "/logos/normalized/partner-zellic-light.svg",
     "dark": "/logos/normalized/partner-zellic-dark.svg",
-    "ratio": 3.4607,
-    "mode": "alpha",
+    "ratio": 3.4688,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      308,
-      89
+      182,
+      99,
+      1169,
+      337
     ]
   },
   "partner-blueshift": {
@@ -1177,16 +1194,16 @@
     "entityId": "blueshift",
     "name": "Blueshift",
     "group": "perks",
-    "source": "/logos/partners/blueshift.svg",
+    "source": "/logos/perks-figma/blueshift.svg",
     "light": "/logos/normalized/partner-blueshift-light.svg",
     "dark": "/logos/normalized/partner-blueshift-dark.svg",
-    "ratio": 6.936,
-    "mode": "alpha",
+    "ratio": 6.0214,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      867,
-      125
+      60,
+      152,
+      1409,
+      234
     ]
   },
   "partner-triton": {
@@ -1194,16 +1211,16 @@
     "entityId": "triton",
     "name": "Triton",
     "group": "perks",
-    "source": "/logos/partners/triton.svg",
+    "source": "/logos/perks-figma/triton.svg",
     "light": "/logos/normalized/partner-triton-light.svg",
     "dark": "/logos/normalized/partner-triton-dark.svg",
-    "ratio": 4.5152,
-    "mode": "alpha",
+    "ratio": 4.2059,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4601,
-      1019
+      192,
+      135,
+      1144,
+      272
     ]
   },
   "partner-humandone": {
@@ -1211,16 +1228,16 @@
     "entityId": "humandone",
     "name": "Humandone",
     "group": "perks",
-    "source": "/logos/partners/humandone.svg",
+    "source": "/logos/perks-figma/humandone.svg",
     "light": "/logos/normalized/partner-humandone-light.svg",
     "dark": "/logos/normalized/partner-humandone-dark.svg",
-    "ratio": 7.7692,
-    "mode": "alpha",
+    "ratio": 7.483,
+    "mode": "dark-background",
     "crop": [
-      3,
-      0,
-      1313,
-      169
+      127,
+      165,
+      1317,
+      176
     ]
   },
   "partner-birdeye-data-services": {
@@ -1228,16 +1245,16 @@
     "entityId": "birdeye-data-services",
     "name": "Birdeye Data Services",
     "group": "perks",
-    "source": "/logos/partners/birdeye-data-services.svg",
+    "source": "/logos/perks-figma/birdeye-data-services.svg",
     "light": "/logos/normalized/partner-birdeye-data-services-light.svg",
     "dark": "/logos/normalized/partner-birdeye-data-services-dark.svg",
-    "ratio": 4.0957,
-    "mode": "alpha",
+    "ratio": 3.9485,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4239,
-      1035
+      198,
+      100,
+      1149,
+      291
     ]
   },
   "partner-circulox": {
@@ -1245,16 +1262,16 @@
     "entityId": "circulox",
     "name": "Circulox",
     "group": "perks",
-    "source": "/logos/partners/circulox.svg",
+    "source": "/logos/perks-figma/circulox.svg",
     "light": "/logos/normalized/partner-circulox-light.svg",
     "dark": "/logos/normalized/partner-circulox-dark.svg",
-    "ratio": 3.0652,
-    "mode": "alpha",
+    "ratio": 3.1524,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4043,
-      1319
+      102,
+      63,
+      1324,
+      420
     ]
   },
   "partner-helius": {
@@ -1262,16 +1279,16 @@
     "entityId": "helius",
     "name": "Helius",
     "group": "perks",
-    "source": "/logos/partners/helius.svg",
+    "source": "/logos/perks-figma/helius.svg",
     "light": "/logos/normalized/partner-helius-light.svg",
     "dark": "/logos/normalized/partner-helius-dark.svg",
-    "ratio": 4.75,
-    "mode": "alpha",
+    "ratio": 4.5875,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      190,
-      40
+      74,
+      114,
+      1390,
+      303
     ]
   },
   "partner-reap": {
@@ -1279,16 +1296,16 @@
     "entityId": "reap",
     "name": "Reap",
     "group": "perks",
-    "source": "/logos/partners/reap.svg",
+    "source": "/logos/perks-figma/reap.svg",
     "light": "/logos/normalized/partner-reap-light.svg",
     "dark": "/logos/normalized/partner-reap-dark.svg",
-    "ratio": 4.5601,
-    "mode": "alpha",
+    "ratio": 4.3885,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      4136,
-      907
+      117,
+      119,
+      1299,
+      296
     ]
   },
   "partner-para": {
@@ -1296,16 +1313,16 @@
     "entityId": "para",
     "name": "Para",
     "group": "perks",
-    "source": "/logos/partners/para.png",
+    "source": "/logos/perks-figma/para.svg",
     "light": "/logos/normalized/partner-para-light.svg",
     "dark": "/logos/normalized/partner-para-dark.svg",
-    "ratio": 3.9752,
-    "mode": "alpha",
+    "ratio": 3.9379,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      640,
-      161
+      129,
+      97,
+      1268,
+      322
     ]
   },
   "partner-aws": {
@@ -1313,16 +1330,16 @@
     "entityId": "aws",
     "name": "AWS",
     "group": "perks",
-    "source": "/logos/partners/aws.svg",
+    "source": "/logos/perks-figma/aws.svg",
     "light": "/logos/normalized/partner-aws-light.svg",
     "dark": "/logos/normalized/partner-aws-dark.svg",
-    "ratio": 1.6742,
-    "mode": "alpha",
+    "ratio": 1.66,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      1547,
-      924
+      434,
+      67,
+      664,
+      400
     ]
   },
   "partner-squads": {
@@ -1330,16 +1347,16 @@
     "entityId": "squads",
     "name": "Squads",
     "group": "perks",
-    "source": "/logos/partners/squads.svg",
+    "source": "/logos/perks-figma/squads.svg",
     "light": "/logos/normalized/partner-squads-light.svg",
     "dark": "/logos/normalized/partner-squads-dark.svg",
-    "ratio": 5.0932,
-    "mode": "alpha",
+    "ratio": 4.8968,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      5027,
-      987
+      79,
+      121,
+      1376,
+      281
     ]
   },
   "partner-alchemy": {
@@ -1347,16 +1364,16 @@
     "entityId": "alchemy",
     "name": "Alchemy",
     "group": "perks",
-    "source": "/logos/partners/alchemy.svg",
+    "source": "/logos/perks-figma/alchemy.svg",
     "light": "/logos/normalized/partner-alchemy-light.svg",
     "dark": "/logos/normalized/partner-alchemy-dark.svg",
-    "ratio": 4.6802,
-    "mode": "alpha",
+    "ratio": 4.5404,
+    "mode": "dark-background",
     "crop": [
-      0,
-      0,
-      5415,
-      1157
+      150,
+      131,
+      1235,
+      272
     ]
   }
 }

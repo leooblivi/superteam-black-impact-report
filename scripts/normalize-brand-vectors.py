@@ -1,15 +1,17 @@
 """Inspect source pixels; write transparent monochrome SVG rendering wrappers.
 The original assets are untouched. Cropping and color/alpha conversion live in SVG.
 """
-import base64,json,pathlib,html
+import base64,json,pathlib,html,sys
 import numpy as np
 from PIL import Image
 
 root=pathlib.Path.cwd()
 brands=json.loads((root/'.logo-work/sources.json').read_text(encoding='utf8'))
 out=root/'public/logos/normalized';out.mkdir(parents=True,exist_ok=True)
-manifest={}
+group=next((a.split('=',1)[1] for a in sys.argv[1:] if a.startswith('--group=')),None)
+manifest=json.loads((root/'app/brand-assets.json').read_text(encoding='utf8')) if group else {}
 for b in brands:
+ if group and b['group']!=group:continue
  if not b.get('analysisPath'): continue
  original=Image.open(root/b['analysisPath']);source_format=original.format;im=original.convert('RGBA')
  # Analysis only: preserve original logo artwork inside a generated vector wrapper.
@@ -20,12 +22,16 @@ for b in brands:
  ax0,ax1,ay0,ay1=xs.min(),xs.max()+1,ys.min(),ys.max()+1
  inside=a[ay0:ay1,ax0:ax1];coverage=np.mean(inside>.95)
  transparent=np.mean(a<.05)>.12 and coverage<.82
- if transparent:
+ # White lockups can contain opaque black knockouts (e.g. the star in Ursa).
+ # Preserve those holes instead of flattening every opaque pixel into ink.
+ opaque_l=l[a>.9]
+ knockouts=transparent and len(opaque_l)>0 and np.mean(opaque_l>.7)>.5 and np.any(opaque_l<.25)
+ if transparent and not knockouts:
   opacity=a;mode='alpha';gain=1.;intercept=0.;bg=0.
  else:
   sample=l[ay0:ay1,ax0:ax1];mask=a[ay0:ay1,ax0:ax1]>.5
   edges=np.concatenate([sample[:max(1,len(sample)//50)].ravel(),sample[-max(1,len(sample)//50):].ravel(),sample[:,:max(1,sample.shape[1]//50)].ravel(),sample[:,-max(1,sample.shape[1]//50):].ravel()])
-  bg=float(np.median(edges));mode='dark-background' if bg<.5 else 'light-background'
+  bg=float(np.median(opaque_l[opaque_l<.25])) if knockouts else float(np.median(edges));mode='dark-background' if bg<.5 else 'light-background'
   if mode=='dark-background':raw=l;level=max(bg,.17 if b['id']=='team-jurassic' else bg)
   else:raw=1-l;level=1-bg
   gain=1/max(.12,1-level);intercept=-level*gain

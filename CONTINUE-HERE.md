@@ -5,6 +5,12 @@ Annual edition in progress, reviewed 3 December 2026. Framework: 1 January–31 
 Live: https://superteam-black-impact-report.vercel.app/
 Repo: https://github.com/leooblivi/superteam-black-impact-report (public)
 
+## Owner-supplied perks logos — 3 December 2026
+
+Imported 41 provider SVG exports from the owner's `Teams logo 16.13.52` folder into `public/logos/perks-figma/`. Source mapping and hashes: `research/perks-figma-exports.json`. Outlaw's loose white duplicate is excluded; Pando was removed entirely at the owner’s explicit request (provider/catalog/brand data and public SVG assets). The owner then supplied `Teams logo.zip`: 37 team logos are in `public/logos/teams-figma/`, mapped in `research/team-figma-exports.json`. `Group 83` visibly reads Unruggable; `Rectangle 32` is a blank black frame and is excluded. All Perps uses the owner's supplied Ursa lockup; Energy uses the supplied white vector. Decharge/Rekt have no new export and retain their existing source assets. `prepare-brand-sources.mjs` prioritizes both supplied sets; normalization preserves original artwork, removes the black Figma frame and trims padding. Shared brand components use these assets in perks, provider lanes, cohort, podcasts, project studio and monthly logo cards. Regenerate both hero collages/motion from the refreshed masks as well; do not reintroduce Pando through a stale generated image.
+
+Regeneration: import with `node scripts/import-perks-logos.mjs <perks-export-folder>` and `node scripts/import-team-logos.mjs <teams-export-folder>`; `node scripts/prepare-brand-sources.mjs`; `python scripts/normalize-brand-vectors.py`; `node scripts/render-brand-masks.mjs`; `python scripts/render-logo-type.py`; `python scripts/render-logo-type-dense.py`; `python scripts/render-hero-motion.py`. FontTools/imageio-ffmpeg can be installed in ignored `.logo-work/python`; the motion renderer supports macOS/system fonts and bundled ffmpeg fallback.
+
 ## Latest layout update — 3 December 2026
 
 Based on `0128344` (latest main), preserving the transparent logos, hero motion, project studio and event globe. Removed the “Explore project wins” hero action and 2026 navigation link. The standalone “The year in view” section is hidden; its logo board and 12-month rail now render in The wins city's Timeline view beside City and List. Period, activity-type and text filters cover the existing timeline; all currently visible entries, source links and detail popovers are retained. Unchained remains hidden as in the approved main revision; underlying annual evidence is unchanged. Empty months stay blank. `app/year-logo-board.js` is the active timeline, not the older `app/annual-review.js`.
@@ -15,7 +21,7 @@ Based on `0128344` (latest main), preserving the transparent logos, hero motion,
 
 Use one Elfa builder/team, one Helius plan, qualifying Reap cashback, eligible Deel credits and the stated face values of Meteora/Primary Labs services. Humandone/EarlyEdge free audits remain listed without invented USD amounts. Alchemy uses exactly $25K; Triton, the extra Alchemy gas credit and Primary Labs' optional paid-advisory discount are outside the owner's selected model. Actual $1M+ redemptions remain a separate measure. Run `node scripts/verify-perk-capacity.mjs` after edits. The old credit subtotal is retained only as historical catalog research.
 
-Pending logo source: owner requested all team/provider logos from `https://www.figma.com/design/TULJKrDMvucBeDGhmIlvtD/Teams-logo`. Read-only metadata found 37 team frames and 41 provider frames (exclude stray `outlaw_full_white 1`); team frames for Decharge and Rekt are absent. Figma Starter MCP quota was exhausted after metadata and two design-context reads. Browser exports did not return a readable local artifact. No partial logo replacement has been shipped; finish from a supplied SVG/PNG export bundle or renewed supported access. Preserve the approved city artwork and 31 hit-region mappings.
+Logo source resolved: the owner supplied both Figma export bundles; see the current logo section above. Preserve the approved city artwork and 31 hit-region mappings.
 
 ## Run and validate
 
@@ -64,7 +70,7 @@ Credible in city and all three drawer milestones, Titan, Rekt, Spout public link
 pending Arbital attribution, Escape to close, and 390px mobile wrapping. Local
 built preview runs at http://localhost:3000/; annual publication is requested; verify the production commit before reporting it live.
 
-Preserve dated original links. Do not invent wins, logos, views, attendance or monetary totals. AllPerps official logo pending. Pando=PandoInfinity, perk paused. Trepa discontinued service; retain status. City includes31teams with verified wins, directory all37.
+Preserve dated original links. Do not invent wins, logos, views, attendance or monetary totals. All Perps uses the owner-supplied lockup. Trepa discontinued service; retain status. City includes31teams with verified wins, directory all37.
 
 Funding,paymentvolume,cumulative trading counters,users andholders are distinct. Do not add them into one impact total. $1M+redeemed is cumulative as of24September. $2.368M is a modeled eligibility ceiling, not allocated/redeemed value. Research preserved in research/.
 

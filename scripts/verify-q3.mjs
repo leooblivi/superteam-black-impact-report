@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 const d=JSON.parse(fs.readFileSync('app/q3-data.json','utf8'));
-assert.equal(d.teams.length,37);assert.equal(d.partners.length,37);
+assert.equal(d.teams.length,37);assert.equal(d.partners.length,36);
 assert.equal(new Set(d.teams.map(t=>t.id)).size,37);
 let count=0;
 for(const t of d.teams){assert.ok(t.description&&t.profileSource,t.name);for(const w of t.wins){assert.ok(w.date>='2026-07-01'&&w.date<='2026-09-30',w.title);assert.ok(w.source.startsWith('https://'),w.title);assert.ok(w.summary.length<500,w.title);count++}if(t.logo)assert.ok(fs.existsSync('public'+t.logo),t.logo)}
