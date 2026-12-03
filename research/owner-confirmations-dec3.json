@@ -1,9 +1,82 @@
 {
   "date": "2026-12-03",
   "source": "Report owner's explicit request in Codex chat",
-  "confirmations": [
-    {"metric": "perks_redeemed", "display": "$1.2M+", "amount": 1200000, "operator": ">", "unit": "USD", "scope": "Cumulative program redemption headline and More runway card", "basis": "owner_confirmation", "publicSource": null},
-    {"metric": "credit_capacity_per_team", "display": "Up to $120K+", "amount": 120000, "unit": "USD", "scope": "Per-team credit capacity headline, subject to provider eligibility and terms", "basis": "owner_confirmation", "publicSource": null}
+  "note": "Latest owner-provided headline figures supersede earlier presentation values. The former $120K per-team claim is under review; $260K per team has been suggested but not verified or published. The retained typical model totals $96,700 per team, including modeled savings and conditional benefits, not a pure credit cap.",
+  "historicalConfirmations": [
+    {
+      "metric": "perks_redeemed",
+      "display": "$1.2M+",
+      "amount": 1200000,
+      "operator": ">",
+      "unit": "USD",
+      "scope": "Cumulative program redemption headline and More runway card",
+      "basis": "owner_confirmation",
+      "publicSource": null
+    },
+    {
+      "metric": "credit_capacity_per_team",
+      "display": "Up to $120K+",
+      "amount": 120000,
+      "unit": "USD",
+      "scope": "Per-team credit capacity headline, subject to provider eligibility and terms",
+      "basis": "owner_confirmation",
+      "publicSource": null
+    }
   ],
-  "note": "The current per-team capacity replaces the previous public-facing $2.368M modeled ceiling. Historical catalog evidence and the dated September $1M+ announcement remain in research; the newer owner-confirmed total is not attributed to that old announcement."
+  "confirmations": [
+    {
+      "metric": "companies",
+      "display": "37",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "median_raise",
+      "display": "$1.65M",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "perks_redeemed",
+      "display": "$1M+",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "founder_countries",
+      "display": "17",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "stb_videos",
+      "display": "50+",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "support_announcements",
+      "display": "50+",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "available_perks",
+      "display": "$12M",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "partnerships",
+      "display": "34",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    },
+    {
+      "metric": "accelerator_teams",
+      "display": "18",
+      "basis": "owner_confirmation",
+      "source": "Explicit report copy supplied in this Codex chat on 3 December 2026"
+    }
+  ]
 }
