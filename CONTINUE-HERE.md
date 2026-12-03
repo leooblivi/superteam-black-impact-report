@@ -5,6 +5,14 @@ Annual edition in progress, reviewed 3 December 2026. Framework: 1 January–31 
 Live: https://superteam-black-impact-report.vercel.app/
 Repo: https://github.com/leooblivi/superteam-black-impact-report (public)
 
+## Typical perk model — 3 December 2026
+
+`app/perk-capacity-model.json`, `app/perk-capacity-math.mjs` and `app/perk-capacity.js` replace the hardcoded $2.368M credit-only card with the owner's typical model. Free credits/services/cashback total $83,700 per eligible team; owner-confirmed modeled savings are Zellic $10,000 plus Little Unusual $3,000. Total: $96,700 × a fixed 37-team baseline = $3,577,900. The baseline is intentionally separate from the current 39-team roster.
+
+Use one Elfa builder/team, one Helius plan, qualifying Reap cashback, eligible Deel credits and the stated face values of Meteora/Primary Labs services. Humandone/EarlyEdge free audits remain listed without invented USD amounts. Alchemy uses exactly $25K; Triton, the extra Alchemy gas credit and Primary Labs' optional paid-advisory discount are outside the owner's selected model. Actual $1M+ redemptions remain a separate measure. Run `node scripts/verify-perk-capacity.mjs` after edits. The old credit subtotal is retained only as historical catalog research.
+
+Pending logo source: owner requested all team/provider logos from `https://www.figma.com/design/TULJKrDMvucBeDGhmIlvtD/Teams-logo`. Read-only metadata found 37 team frames and 41 provider frames (exclude stray `outlaw_full_white 1`); team frames for Decharge and Rekt are absent. Figma Starter MCP quota was exhausted after metadata and two design-context reads. Browser exports did not return a readable local artifact. No partial logo replacement has been shipped; finish from a supplied SVG/PNG export bundle or renewed supported access. Preserve the approved city artwork and 31 hit-region mappings.
+
 ## Run and validate
 
 Node 24, pnpm 10.19.0. pnpm install --frozen-lockfile; pnpm dev (port 3000); node scripts/verify-impact.mjs; pnpm build. No environment variables required. Next.js exports out/. See DEPLOYMENT.md for the existing Vercel project; do not create another one.

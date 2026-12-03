@@ -1,0 +1,26 @@
+{
+  "reviewedOn": "2026-12-03",
+  "currency": "USD",
+  "teamCount": 37,
+  "buildersPerTeam": 1,
+  "source": "https://app.notion.com/p/33c1b9df1f24808c8c1dde73d3141481",
+  "free": [
+    {"provider":"AWS","amount":25000,"basis":"Activate credits for eligible startups.","source":"https://app.notion.com/de09aa85ac8346fd9f3be3e1dbaa9a07"},
+    {"provider":"Alchemy","amount":25000,"basis":"RPC credits; this model uses the $25K allowance only.","source":"https://app.notion.com/e2884b3974ca4713a72f94ee4065c292"},
+    {"provider":"Helius","amount":4000,"approximate":true,"basis":"One free plan: 8 months Business or 4 months Professional.","source":"https://app.notion.com/bc806e6bec5845b7ac00e345688d19e4"},
+    {"provider":"v12","amount":200,"basis":"Starter credits for AI security reviews.","source":"https://app.notion.com/1f9ead0819b84e69aca198b2a72f53f5"},
+    {"provider":"Reap","amount":3000,"basis":"Free Direct access and business account; $3K cashback assumes qualifying card activity.","source":"https://app.notion.com/d191cf154cbe4e87b39fa22eac171b66"},
+    {"provider":"Jupiter","amount":6000,"basis":"Pro-2 API: $1K/month × up to 6 months.","source":"https://app.notion.com/8c19cf83e44e4a3c88aaa32a0d29a4eb"},
+    {"provider":"Outlaw","amount":2000,"basis":"Legal-service credits, plus a free consultation.","source":"https://app.notion.com/5f6118f9279e46eeab3957d3944595f9"},
+    {"provider":"Humandone","amount":null,"basis":"Complimentary design audit and mentorship.","source":"https://app.notion.com/a6b285fda52c4f6886fc60b14718af3f"},
+    {"provider":"Elfa AI","amount":500,"unit":"builder","basis":"$500 credits per builder; one builder per team in this model.","source":"https://app.notion.com/3bf1b9df1f24807d945cfb38d8b68ea7"},
+    {"provider":"EarlyEdge","amount":null,"basis":"Complimentary growth audit / Signal Report and mentorship.","source":"https://app.notion.com/8fc781cf5ea249229da4f3da8766b6e3"},
+    {"provider":"Meteora","amount":10000,"approximate":true,"basis":"Bedrock legal consultation and standard incorporation support, plus liquidity strategy support.","source":"https://app.notion.com/8e61e874802e4758808da90e787bad3f"},
+    {"provider":"Deel","amount":5000,"basis":"SaaS-fee credits for eligible new customers; a 12-month commitment is required.","source":"https://app.notion.com/03e34a7daab14f218624a524720518cd"},
+    {"provider":"Primary Labs","amount":3000,"basis":"Complimentary TGE readiness assessment and initial consultation.","source":"https://app.notion.com/3f81b9df1f2480c0aee4fd601ac8df5e"}
+  ],
+  "discounts": [
+    {"provider":"Zellic","amount":10000,"basis":"Modeled audit savings; the $10K saving was supplied by the program owner.","source":"https://app.notion.com/99ad6d822a28499b9819d5294b1661ff","valuationBasis":"program_owner_model"},
+    {"provider":"Little Unusual","amount":3000,"basis":"Modeled creative-service savings; the $3K saving was supplied by the program owner.","source":"https://app.notion.com/45e7cbfb184a4f808543cd38cbdad417","valuationBasis":"program_owner_model"}
+  ]
+}
