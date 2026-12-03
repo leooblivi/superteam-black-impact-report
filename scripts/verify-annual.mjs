@@ -23,7 +23,7 @@ const wins=data.teams.flatMap(t=>t.wins.map(w=>({...w,teamId:t.id})));
 assert.equal(new Set(wins.map(w=>w.teamId+'|'+w.source+'|'+w.date)).size,wins.length,'Duplicate team outcome from the same dated source');
 assert.deepEqual(annual.entries.filter(e=>e.kind==='Team milestone').map(e=>e.id).sort(),wins.map(w=>w.id).sort(),'Every win must appear exactly once in the annual timeline');
 assert.ok(annual.entries.some(e=>e.kind==='Black update'&&e.date==='2026-04-23'));
-assert.equal(annual.events.length,7);assert.equal(annual.workshops.length,4);
+assert.equal(annual.events.length,8);assert.equal(annual.workshops.length,4);
 assert.ok(annual.events.some(e=>e.id==='miami'&&e.date.startsWith('2026-05')));
 assert.equal(podcast.episodes.filter(e=>e.inPeriod).length,13);
 assert.equal(podcast.episodes.filter(e=>e.date<'2026-07-01'&&e.inPeriod).length,5,'H1 cohort conversations belong in the annual edition');

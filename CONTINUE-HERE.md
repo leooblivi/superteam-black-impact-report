@@ -5,6 +5,10 @@ Annual edition in progress, reviewed 3 December 2026. Framework: 1 January–31 
 Live: https://superteam-black-impact-report.vercel.app/
 Repo: https://github.com/leooblivi/superteam-black-impact-report (public)
 
+## Consumer Day additions — 3 December 2026
+
+Owner requested Hong Kong plus Abu Dhabi, then explicitly confirmed the December 2025 Abu Dhabi edition and deployment of all work. The event globe now contains 8 visible events across 7 cities, ordered December 2025–November 2026. Both use their official Luma artwork and original-source links. Hong Kong is dated 10 February 2026 and added to the February annual timeline; Abu Dhabi is visibly labeled Breakpoint 2025 and kept outside 2026 timeline totals. Evidence: `research/consumer-day-hk-abu-dhabi.md`. Unchained stays hidden. No attendance figures were inferred from Luma registrations.
+
 ## Owner-supplied perks logos — 3 December 2026
 
 Imported 41 provider SVG exports from the owner's `Teams logo 16.13.52` folder into `public/logos/perks-figma/`. Source mapping and hashes: `research/perks-figma-exports.json`. Outlaw's loose white duplicate is excluded; Pando was removed entirely at the owner’s explicit request (provider/catalog/brand data and public SVG assets). The owner then supplied `Teams logo.zip`: 37 team logos are in `public/logos/teams-figma/`, mapped in `research/team-figma-exports.json`. `Group 83` visibly reads Unruggable; `Rectangle 32` is a blank black frame and is excluded. All Perps uses the owner's supplied Ursa lockup; Energy uses the supplied white vector. Decharge/Rekt have no new export and retain their existing source assets. `prepare-brand-sources.mjs` prioritizes both supplied sets; normalization preserves original artwork, removes the black Figma frame and trims padding. Shared brand components use these assets in perks, provider lanes, cohort, podcasts, project studio and monthly logo cards. Regenerate both hero collages/motion from the refreshed masks as well; do not reintroduce Pando through a stale generated image.

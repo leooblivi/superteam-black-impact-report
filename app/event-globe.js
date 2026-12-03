@@ -3,6 +3,8 @@ import {useEffect,useRef,useState} from 'react';
 import {RotateCcw,ChevronLeft,ChevronRight} from 'lucide-react';
 
 export const locations=[
+ {id:'abu-dhabi',name:'Abu Dhabi',lat:24.4539,lon:54.3773},
+ {id:'hongkong',name:'Hong Kong',lat:22.2828,lon:114.1746},
  {id:'miami',name:'Miami',lat:25.7617,lon:-80.1918},
  {id:'conviction',name:'Ho Chi Minh City',lat:10.8231,lon:106.6297},
  {id:'singapore',name:'Singapore',lat:1.3521,lon:103.8198},

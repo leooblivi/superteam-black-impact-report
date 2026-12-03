@@ -706,6 +706,13 @@
   ],
   "events": [
     {
+      "id": "hongkong",
+      "date": "2026-02-10",
+      "title": "Solana Consumer Day Hong Kong",
+      "source": "https://luma.com/consumerdayhk",
+      "href": "#event-hongkong"
+    },
+    {
       "id": "miami",
       "date": "2026-05-04",
       "endDate": "2026-05-05",

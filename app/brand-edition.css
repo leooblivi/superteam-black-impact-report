@@ -19,3 +19,6 @@
 .city-timeline.year-logo-board{padding:32px 5% 40px;color:#182016;border-top:0;border-bottom:0}
 .city-timeline .year-month-rail button:focus-visible,.city-timeline a:focus-visible{outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:650px){.city-timeline.year-logo-board{padding:24px 22px 30px}}
+.globe-event-photos.event-cover{grid-template-columns:1fr;max-width:400px}
+.globe-event-photos.event-cover>a{aspect-ratio:1}
+.globe-event-photos.event-cover img{height:auto;aspect-ratio:1;object-fit:contain;background:#fff}

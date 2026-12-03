@@ -105,6 +105,15 @@
   ],
   "entries": [
     {
+      "id": "hongkong",
+      "date": "2026-02-10",
+      "title": "Solana Consumer Day Hong Kong",
+      "source": "https://luma.com/consumerdayhk",
+      "href": "#event-hongkong",
+      "kind": "IRL event",
+      "summary": "Superteam hosts included Sunny, Anh Tran and Shek. Anh joined Yash for the opening at Consensus Hong Kong."
+    },
+    {
       "id": "encifher-annual-social-2023766206877208987",
       "date": "2026-02-17",
       "title": "Encifher · Launched Encrypt V2 cross-chain bridging",
@@ -715,6 +724,14 @@
       "source": "https://x.com/SuperteamBlack/status/2093302240077320375"
     },
     {
+      "id": "hawkfi-index-feature",
+      "date": "2026-08-29",
+      "title": "HawkFi founder feature",
+      "summary": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2093607495864557930"
+    },
+    {
       "id": "hawkfi-win-0",
       "date": "2026-08-29",
       "title": "HawkFi · Reported $8M+ TVL and $49M cumulative LP fees",
@@ -722,14 +739,6 @@
       "kind": "Team milestone",
       "source": "https://x.com/SuperteamBlack/status/2093607495864557930",
       "teamId": "hawkfi"
-    },
-    {
-      "id": "hawkfi-index-feature",
-      "date": "2026-08-29",
-      "title": "HawkFi founder feature",
-      "summary": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
-      "kind": "Black update",
-      "source": "https://x.com/SuperteamBlack/status/2093607495864557930"
     },
     {
       "id": "spout-win-1",
@@ -833,6 +842,14 @@
       "teamId": "lavarage"
     },
     {
+      "id": "one-arena-joined",
+      "date": "2026-09-15",
+      "title": "One Arena joined the cohort",
+      "summary": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2099679091201126460"
+    },
+    {
       "id": "one-arena-win-0",
       "date": "2026-09-15",
       "title": "One Arena · Reported $2M sales and 10K games in first three months",
@@ -840,14 +857,6 @@
       "kind": "Team milestone",
       "source": "https://x.com/SuperteamBlack/status/2099679091201126460",
       "teamId": "one-arena"
-    },
-    {
-      "id": "one-arena-joined",
-      "date": "2026-09-15",
-      "title": "One Arena joined the cohort",
-      "summary": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
-      "kind": "Black update",
-      "source": "https://x.com/SuperteamBlack/status/2099679091201126460"
     },
     {
       "id": "archer-exchange-win-1",
@@ -867,6 +876,14 @@
       "source": "https://x.com/SuperteamBlack/status/2100148059149865419"
     },
     {
+      "id": "derpetual-joined",
+      "date": "2026-09-16",
+      "title": "Derpetual joined the cohort",
+      "summary": "STB publicly welcomed Derpetual on 16 September.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2100248622868959659"
+    },
+    {
       "id": "derpetual-win-1",
       "date": "2026-09-16",
       "title": "Derpetual · Opened abstract-markets waitlist",
@@ -874,14 +891,6 @@
       "kind": "Team milestone",
       "source": "https://x.com/derpetual/status/2100238287856074966",
       "teamId": "derpetual"
-    },
-    {
-      "id": "derpetual-joined",
-      "date": "2026-09-16",
-      "title": "Derpetual joined the cohort",
-      "summary": "STB publicly welcomed Derpetual on 16 September.",
-      "kind": "Black update",
-      "source": "https://x.com/SuperteamBlack/status/2100248622868959659"
     },
     {
       "id": "jurassic-win-2",
@@ -1596,6 +1605,13 @@
     }
   ],
   "events": [
+    {
+      "id": "hongkong",
+      "date": "2026-02-10",
+      "title": "Solana Consumer Day Hong Kong",
+      "source": "https://luma.com/consumerdayhk",
+      "href": "#event-hongkong"
+    },
     {
       "id": "miami",
       "date": "2026-05-04",
