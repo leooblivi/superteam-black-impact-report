@@ -1,5 +1,14 @@
 # Local report revision — 3 December 2026
 
+## Latest polish — city alignment and corrected hero sequence
+
+Hero now uses one 12-second linear clock. Starts on cohort-logo lettering (0-30%); crossfades to plain (30-40%); synchronized wordmark/edition sheen sweeps (40-70%); immediately crossfades back (70-80%); cohort lettering remains through loop end. No post-sheen plain hold. This supersedes all earlier 14-second timing notes. Pause and reduced motion remain intact.
+
+Wins City now uses a single responsive width/rail for heading, toolbar, explorer, timeline and project strip. Filters and view controls share one row where space allows; mobile wraps them. Project strip uses equal grid cells instead of uneven fixed-width scrolling boxes. Approved city artwork/hit regions unchanged.
+
+Browser verified identical left position/1800px width for all four desktop city blocks, matching Timeline heading edges, 12 month controls and equal project cells. All three hero layers report the same 12-second duration. Last stylesheet remains record-library.css.
+
+
 ## Latest polish — synchronized plain-title sheen
 
 Plain title now uses a transparent alpha mask (`public/concepts/logo-type-plain-mask.png`) and a moving gradient instead of a flat image. The plain wordmark and ANNUAL REPORT share `hero-sheen-sync`, 14-second duration, zero delay. Sheen sweeps while the plain phase is visible; collage transition remains unchanged. Pause/resume freezes both gradients plus the title crossfade. Reduced motion keeps a static plain title. Renderer regenerates the mask with the artwork.
