@@ -1,0 +1,1528 @@
+{
+  "year": 2026,
+  "start": "2026-01-01",
+  "end": "2026-12-31",
+  "asOf": "2026-12-03",
+  "status": "year_to_date_draft",
+  "publicLaunchDate": "2026-04-23",
+  "months": [
+    {
+      "id": "2026-01",
+      "label": "Jan",
+      "teamWins": 0,
+      "programPosts": 0,
+      "perkUpdates": 0,
+      "reviewStatus": "limited_sources"
+    },
+    {
+      "id": "2026-02",
+      "label": "Feb",
+      "teamWins": 0,
+      "programPosts": 0,
+      "perkUpdates": 0,
+      "reviewStatus": "limited_sources"
+    },
+    {
+      "id": "2026-03",
+      "label": "Mar",
+      "teamWins": 0,
+      "programPosts": 0,
+      "perkUpdates": 0,
+      "reviewStatus": "limited_sources"
+    },
+    {
+      "id": "2026-04",
+      "label": "Apr",
+      "teamWins": 1,
+      "programPosts": 5,
+      "perkUpdates": 3,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-05",
+      "label": "May",
+      "teamWins": 1,
+      "programPosts": 6,
+      "perkUpdates": 3,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-06",
+      "label": "Jun",
+      "teamWins": 0,
+      "programPosts": 6,
+      "perkUpdates": 1,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-07",
+      "label": "Jul",
+      "teamWins": 8,
+      "programPosts": 9,
+      "perkUpdates": 4,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-08",
+      "label": "Aug",
+      "teamWins": 6,
+      "programPosts": 14,
+      "perkUpdates": 2,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-09",
+      "label": "Sept",
+      "teamWins": 17,
+      "programPosts": 22,
+      "perkUpdates": 2,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-10",
+      "label": "Oct",
+      "teamWins": 18,
+      "programPosts": 9,
+      "perkUpdates": 3,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-11",
+      "label": "Nov",
+      "teamWins": 14,
+      "programPosts": 5,
+      "perkUpdates": 1,
+      "reviewStatus": "partial_sources"
+    },
+    {
+      "id": "2026-12",
+      "label": "Dec",
+      "teamWins": 0,
+      "programPosts": 0,
+      "perkUpdates": 0,
+      "reviewStatus": "in_progress"
+    }
+  ],
+  "entries": [
+    {
+      "id": "Q5RhrbFvhz4",
+      "date": "2026-02-17",
+      "title": "Legion · The Index Podcast",
+      "summary": "Current-cohort interview published before Black’s public launch; included as company context.",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=Q5RhrbFvhz4"
+    },
+    {
+      "id": "Mvhc7TYqq4k",
+      "date": "2026-02-24",
+      "title": "Oro · The Index Podcast",
+      "summary": "Current-cohort interview published before Black’s public launch; included as company context.",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=Mvhc7TYqq4k"
+    },
+    {
+      "id": "tZScKCTZ2w4",
+      "date": "2026-02-27",
+      "title": "SendAI · The Index Podcast",
+      "summary": "Current-cohort interview published before Black’s public launch; included as company context.",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=tZScKCTZ2w4"
+    },
+    {
+      "id": "totalis-annual-yc-investment",
+      "date": "2026-04-13",
+      "title": "Totalis · Reported $500K YC investment settled in USDC",
+      "summary": "Totalis reported receiving Y Combinator’s $500,000 investment in USDC on Solana. Black’s role in securing this investment has not been confirmed.",
+      "kind": "Team milestone",
+      "source": "https://www.totalis.trade/blogs/yc-500k-usdc",
+      "teamId": "totalis"
+    },
+    {
+      "id": "annual-post-2047331849886961761",
+      "date": "2026-04-23",
+      "title": "Applications and partnerships open",
+      "summary": "Black shared its application and partnership pages.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2047331849886961761"
+    },
+    {
+      "id": "annual-post-2047331847584231894",
+      "date": "2026-04-23",
+      "title": "Black launches publicly",
+      "summary": "Black introduced its founder success program for Solana teams.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2047331847584231894"
+    },
+    {
+      "id": "annual-perk-2047608388465402102",
+      "partner": "Blueshift",
+      "date": "2026-04-24",
+      "source": "https://x.com/blueshift/status/2047608388465402102",
+      "claim": "Partner support for Black founders announced by Blueshift.",
+      "benefit": "Partner support for Black founders announced by Blueshift.",
+      "category": "Partner support",
+      "author": "blueshift",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F30LAAIAAAATMjA0ODc4NzY4MzY5NTI4ODcxNggAAwAAAAIAAA",
+      "announcementType": "partner_announcement",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred.",
+      "title": "Blueshift joins the support network",
+      "summary": "Partner support for Black founders announced by Blueshift.",
+      "kind": "Partner update"
+    },
+    {
+      "id": "annual-perk-2047596759459995778",
+      "partner": "Triton",
+      "date": "2026-04-24",
+      "source": "https://x.com/triton_one/status/2047596759459995778",
+      "claim": "RPC credits and direct infrastructure support as a founding perks partner.",
+      "benefit": "RPC credits and direct infrastructure support as a founding perks partner.",
+      "category": "Partner support",
+      "author": "triton_one",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F30LAAIAAAATMjA0ODc4NzY4MzY5NTI4ODcxNggAAwAAAAIAAA",
+      "announcementType": "partner_announcement",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred.",
+      "title": "Triton joins the support network",
+      "summary": "RPC credits and direct infrastructure support as a founding perks partner.",
+      "kind": "Partner update"
+    },
+    {
+      "id": "frontier-2049126783505567918",
+      "date": "2026-04-28",
+      "title": "OpSec, vibe coding and AI audits",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049126783505567918",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "summary": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "kind": "Workshop"
+    },
+    {
+      "id": "frontier-2049488959827521890",
+      "date": "2026-04-29",
+      "title": "Building onchain apps with Poof",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049488959827521890",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "summary": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "kind": "Workshop"
+    },
+    {
+      "id": "frontier-2049506743017943526",
+      "date": "2026-04-29",
+      "title": "Building with ZK compression",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049506743017943526",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "summary": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "kind": "Workshop"
+    },
+    {
+      "id": "annual-post-2049373520871002238",
+      "date": "2026-04-29",
+      "title": "REAP financial infrastructure",
+      "summary": "REAP joined the support network for Black founders.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2049373520871002238"
+    },
+    {
+      "id": "annual-post-2049908324985184632",
+      "date": "2026-04-30",
+      "title": "Miami participation announced",
+      "summary": "Black announced its participation in Accelerate and Consumer Day in Miami.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2049908324985184632"
+    },
+    {
+      "id": "miami",
+      "date": "2026-05-04",
+      "endDate": "2026-05-05",
+      "title": "Miami · Solana Accelerate",
+      "source": "https://x.com/SuperteamUSA/status/2051361318414831849",
+      "href": "#event-miami",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "frontier-2052071504360464424",
+      "date": "2026-05-06",
+      "title": "Office hours with Mert",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2052071504360464424",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "summary": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "kind": "Workshop"
+    },
+    {
+      "id": "annual-post-2054441411735679011",
+      "date": "2026-05-13",
+      "title": "Consumer Day insights bounty",
+      "summary": "Black promoted a $300 bounty for Consumer Day insights threads.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2054441411735679011"
+    },
+    {
+      "id": "annual-post-2057038399685398784",
+      "date": "2026-05-20",
+      "title": "Meteora partnership and mentors",
+      "summary": "Meteora joined with growth, liquidity and launch guidance and founder mentorship.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2057038399685398784"
+    },
+    {
+      "id": "totalis-annual-solana-launch",
+      "date": "2026-05-25",
+      "title": "Totalis · Launched parlays across prediction markets",
+      "summary": "Totalis launched a product combining prediction-market outcomes into a single trade. YC announced the launch and Black operators amplified it publicly.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ycombinator/status/2058925304115286299",
+      "teamId": "totalis"
+    },
+    {
+      "id": "annual-post-2058701127525482891",
+      "date": "2026-05-25",
+      "title": "v12 security reviews",
+      "summary": "Black announced free v12 credits for AI-assisted security reviews.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2058701127525482891"
+    },
+    {
+      "id": "annual-post-2059118344352190943",
+      "date": "2026-05-26",
+      "title": "Deel credits",
+      "summary": "Black announced $5,000 in Deel credits and free US payroll access.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2059118344352190943"
+    },
+    {
+      "id": "unchained",
+      "date": "2026-05-28",
+      "endDate": "2026-05-29",
+      "title": "Unchained Summit Vietnam",
+      "source": "https://x.com/UnchainedSummit/status/2060274323202740549",
+      "href": "#event-unchained",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "annual-post-2060242653497991442",
+      "date": "2026-05-29",
+      "title": "Solana Foundation mentors",
+      "summary": "Black recognized Solana Foundation mentors supporting its teams.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2060242653497991442"
+    },
+    {
+      "id": "annual-post-2062749117886111832",
+      "date": "2026-06-05",
+      "title": "Humandone design audits",
+      "summary": "Black announced free product and UX audits plus direct design mentorship.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2062749117886111832"
+    },
+    {
+      "id": "BjRQYMC445M",
+      "date": "2026-06-09",
+      "title": "Archer Exchange · The Index Podcast",
+      "summary": "Fully onchain markets",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=BjRQYMC445M"
+    },
+    {
+      "id": "annual-post-2064559215893749933",
+      "date": "2026-06-10",
+      "title": "Cohort welcome",
+      "summary": "Black welcomed its newly introduced teams.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2064559215893749933"
+    },
+    {
+      "id": "annual-post-2064559184868491578",
+      "date": "2026-06-10",
+      "title": "New cohort introductions",
+      "summary": "Black introduced additional teams following founder and product reviews.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2064559184868491578"
+    },
+    {
+      "id": "annual-post-2064559213624574017",
+      "date": "2026-06-10",
+      "title": "Zynta introduction",
+      "summary": "Black introduced Zynta and its stablecoin payments infrastructure.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2064559213624574017"
+    },
+    {
+      "id": "QnxB-S6fT0A",
+      "date": "2026-06-16",
+      "title": "Cesto · The Index Podcast",
+      "summary": "Thematic baskets · social investing",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=QnxB-S6fT0A"
+    },
+    {
+      "id": "annual-post-2067935689736618078",
+      "date": "2026-06-19",
+      "title": "Summit APAC announcement",
+      "summary": "Black shared the upcoming Solana Summit APAC event.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2067935689736618078"
+    },
+    {
+      "id": "annual-post-2071887213739327685",
+      "date": "2026-06-30",
+      "title": "Joyride joins",
+      "summary": "Black welcomed Joyride and described its options product and founders.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2071887213739327685"
+    },
+    {
+      "id": "para-onboarding-perks",
+      "date": "2026-07-01",
+      "title": "Para onboarding support",
+      "summary": "Para access, a migration package and direct team support became available to Black founders.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2072289339372113972"
+    },
+    {
+      "id": "exo-engineering-support",
+      "date": "2026-07-07",
+      "title": "Exo engineering and founder support",
+      "summary": "Black teams gained access to Exo founders, GTM mentorship and partner engineering rates.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2074363528782446953"
+    },
+    {
+      "id": "solflare-wallet-support",
+      "date": "2026-07-08",
+      "title": "Solflare wallet support",
+      "summary": "Solflare opened team access, mentorship, office hours and integration support for qualifying Black teams.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2074858374186033267"
+    },
+    {
+      "id": "legion-win-1",
+      "date": "2026-07-09",
+      "title": "Legion · Completed Squid sale",
+      "summary": "The July 9 sale record reports $1,121,800 accepted on Legion and 3,507 participants. The sale window closed July 3.",
+      "kind": "Team milestone",
+      "source": "https://app.legion.cc/app/invest?homie=135F707B",
+      "teamId": "legion"
+    },
+    {
+      "id": "uniblock-credits-mentorship",
+      "date": "2026-07-13",
+      "title": "Uniblock infrastructure and mentorship",
+      "summary": "Black founders gained six months of Uniblock Business Plan access, an opportunity to apply for up to $10K startup credits and founder mentorship.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2076677820848488491"
+    },
+    {
+      "id": "credible-joined",
+      "date": "2026-07-14",
+      "title": "Credible joined the cohort",
+      "summary": "STB publicly welcomed Credible, citing over $640M processed in its preceding seven months.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2077047041327595859"
+    },
+    {
+      "id": "lavarage-win-0",
+      "date": "2026-07-14",
+      "title": "Lavarage · 700+ margin markets live",
+      "summary": "The July 14 official post reported 700+ live markets, an operating-footprint snapshot.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Lavaragexyz/status/2077000303191417026",
+      "teamId": "lavarage"
+    },
+    {
+      "id": "xitadel-win-0",
+      "date": "2026-07-16",
+      "title": "Xitadel · Released Reley local Solana sandbox",
+      "summary": "Xitadel made a source-available testing tool for cloning onchain programs/accounts into LiteSVM and simulating or replaying transactions.",
+      "kind": "Team milestone",
+      "source": "https://x.com/xitadel_fi/status/2077755302804676983",
+      "teamId": "xitadel"
+    },
+    {
+      "id": "decal-win-2",
+      "date": "2026-07-17",
+      "title": "Decal · Shipped online booking and payment",
+      "summary": "Customers can book multiple services across locations in one checkout, receive booking emails and get store-credit refunds.",
+      "kind": "Team milestone",
+      "source": "https://usedecal.com/changelog/book-and-pay-online-booking-emails-and-store-credit-refunds",
+      "teamId": "decal"
+    },
+    {
+      "id": "credible-finance-win-0",
+      "date": "2026-07-19",
+      "title": "Credible Finance · Raised $4M for its payment infrastructure",
+      "summary": "The team reported a $4M capital raise to expand its Open Payment Stack and regional compliance.",
+      "kind": "Team milestone",
+      "source": "https://blog.credible.finance/blog/four-million-dollar-raise-payment-infrastructure",
+      "teamId": "credible-finance"
+    },
+    {
+      "id": "melee-markets-win-1",
+      "date": "2026-07-21",
+      "title": "Melee Markets · Introduced its PMM market engine",
+      "summary": "Melee introduced the Parimutuel Market Maker on21July. Its current first-party litepaper documents the design.",
+      "kind": "Team milestone",
+      "source": "https://x.com/meleemarkets/status/2079612449330749738",
+      "teamId": "melee-markets"
+    },
+    {
+      "id": "zynta-win-1",
+      "date": "2026-07-21",
+      "title": "Zynta · Reported $320M+ processed",
+      "summary": "The team reported over $320M processed across B2B clients using its multi-provider routing architecture. This is cumulative as of July 21, not Q3-only transaction volume.",
+      "kind": "Team milestone",
+      "source": "https://zynta.com/2026/07/21/reliability-requires-options/",
+      "teamId": "zynta"
+    },
+    {
+      "id": "encifher-win-0",
+      "date": "2026-07-23",
+      "title": "Encifher · Published production results for its privacy engine",
+      "summary": "The team's July paper reports more than 5,000 users and 50,000 confidential operations across payments, swaps and a bridge.",
+      "kind": "Team milestone",
+      "source": "https://eprint.iacr.org/2026/1504",
+      "teamId": "encifher"
+    },
+    {
+      "id": "flint-joined",
+      "date": "2026-07-27",
+      "title": "Flint joined the cohort",
+      "summary": "STB welcomed the Flint team after the launch of its prop AMM.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2081750991771496896"
+    },
+    {
+      "id": "trepa-joined",
+      "date": "2026-07-31",
+      "title": "Trepa joined the cohort",
+      "summary": "STB welcomed Trepa after its V3 launch on desktop and Solana Mobile.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2083203955551842617"
+    },
+    {
+      "id": "legion-joined",
+      "date": "2026-08-03",
+      "title": "Legion joined the cohort",
+      "summary": "STB welcomed Legion and its merit-based compliant token fundraising platform.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2084299081321709648"
+    },
+    {
+      "id": "lootgo-win-1",
+      "date": "2026-08-03",
+      "title": "Lootgo · Featured in Seeker Summer Round 3",
+      "summary": "Solana Mobile featured LootGO with two dedicated quests: opening loot boxes and deploying a Seeker booster. The official partner recap dates Round 3 to August 3.",
+      "kind": "Team milestone",
+      "source": "https://solanamobile.com/blog/suns-out-your-seeker-has-been-busy-this-summer",
+      "teamId": "lootgo"
+    },
+    {
+      "id": "JMhoyWeOxMQ",
+      "date": "2026-08-12",
+      "title": "One Arena · The Index Podcast",
+      "summary": "One Arena · games · collectibles",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=JMhoyWeOxMQ"
+    },
+    {
+      "id": "conviction",
+      "date": "2026-08-14",
+      "endDate": null,
+      "title": "Conviction · Ho Chi Minh City",
+      "source": "https://www.conviction.vn/vi/agenda",
+      "href": "#event-conviction",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "decal-win-1",
+      "date": "2026-08-19",
+      "title": "Decal · Bookings and stored value reached general availability",
+      "summary": "Bookings opened to all merchants August7; stored value and custom websites followed August19.",
+      "kind": "Team milestone",
+      "source": "https://usedecal.com/changelog",
+      "teamId": "decal"
+    },
+    {
+      "id": "arbital-win-0",
+      "date": "2026-08-21",
+      "title": "Arbital · Opened public access after seven months in private beta",
+      "summary": "Public launch on August 21 followed a private beta reporting $1.35B cumulative trading volume across 2,700 traders.",
+      "kind": "Team milestone",
+      "source": "https://x.com/arbital_xyz/status/2090624792605130987",
+      "teamId": "arbital"
+    },
+    {
+      "id": "elfa-perks",
+      "date": "2026-08-21",
+      "title": "Exclusive Elfa perks",
+      "summary": "Elfa's Q3 recap confirms exclusive perks made available to Superteam Black teams.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2090786317705814127"
+    },
+    {
+      "id": "melee-founder-film",
+      "date": "2026-08-22",
+      "title": "Melee Markets founder film",
+      "summary": "STB published a founder film about Melee’s permissionless prediction-market format.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2091052400115437810"
+    },
+    {
+      "id": "solana-misfits-series",
+      "date": "2026-08-22",
+      "title": "Solana Misfits video series",
+      "summary": "STB introduced a founder interview series covering conviction, fundraising and building on Solana.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2091051336871838141"
+    },
+    {
+      "id": "arbital-joined",
+      "date": "2026-08-25",
+      "title": "Arbital joined the cohort",
+      "summary": "STB publicly welcomed Arbital on 25 August.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2092154704021037097"
+    },
+    {
+      "id": "spout-beta-amplification",
+      "date": "2026-08-25",
+      "title": "Spout Finance beta amplified",
+      "summary": "STB highlighted Spout’s beta launch and borrowing against tokenized equity.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2092111329352126800"
+    },
+    {
+      "id": "spout-founder-film",
+      "date": "2026-08-25",
+      "title": "Spout Finance founder film",
+      "summary": "STB featured Spout’s tokenized-stock borrowing product in a founder film.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2092279580031881308"
+    },
+    {
+      "id": "archer-exchange-win-2",
+      "date": "2026-08-26",
+      "title": "Archer Exchange · Jupiter integration went live",
+      "summary": "Archer's orderbook became available through Jupiter swaps.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ArcherExchange_/status/2092613420537504195",
+      "teamId": "archer-exchange"
+    },
+    {
+      "id": "archer-jupiter-amplification",
+      "date": "2026-08-26",
+      "title": "Archer on Jupiter amplified",
+      "summary": "STB highlighted Archer’s orderbook pricing and Jupiter availability.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2092620480905884030"
+    },
+    {
+      "id": "hawkfi-joined",
+      "date": "2026-08-27",
+      "title": "HawkFi joined the cohort",
+      "summary": "STB publicly welcomed HawkFi on 27 August.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2092876542083035245"
+    },
+    {
+      "id": "IugjbpQNv04",
+      "date": "2026-08-27",
+      "title": "Neutral Trade · The Index Podcast",
+      "summary": "Market-neutral strategies · vaults",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=IugjbpQNv04"
+    },
+    {
+      "id": "49SjUpx3SaA",
+      "date": "2026-08-28",
+      "title": "HawkFi · The Index Podcast",
+      "summary": "AI agents · liquidity strategies",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=49SjUpx3SaA"
+    },
+    {
+      "id": "neutral-index-feature",
+      "date": "2026-08-28",
+      "title": "Neutral Trade founder feature",
+      "summary": "STB amplified Derek's Index feature on Neutral Trade's market-neutral strategies.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2093302240077320375"
+    },
+    {
+      "id": "hawkfi-win-0",
+      "date": "2026-08-29",
+      "title": "HawkFi · Reported $8M+ TVL and $49M cumulative LP fees",
+      "summary": "STB's August 29 founder feature reported HawkFi's operating snapshot. Fees earned by liquidity providers differ from HawkFi protocol revenue.",
+      "kind": "Team milestone",
+      "source": "https://x.com/SuperteamBlack/status/2093607495864557930",
+      "teamId": "hawkfi"
+    },
+    {
+      "id": "hawkfi-index-feature",
+      "date": "2026-08-29",
+      "title": "HawkFi founder feature",
+      "summary": "STB amplified Brad's Index feature on automated liquidity and market-making strategies.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2093607495864557930"
+    },
+    {
+      "id": "spout-win-1",
+      "date": "2026-08-29",
+      "title": "Spout · Testnet beta available",
+      "summary": "Spout's August 29 official roundup states that its beta is live on testnet, making stock-backed borrowing available for testing rather than real-money mainnet use.",
+      "kind": "Team milestone",
+      "source": "https://spout.finance/learn/weekly-rwa-roundup-tokenized-finance-moves-into-the-next-phase/",
+      "teamId": "spout"
+    },
+    {
+      "id": "orca-liquidity-support",
+      "date": "2026-08-31",
+      "title": "Direct Orca liquidity support",
+      "summary": "Black teams gained direct Orca contributor access for Whirlpools, liquidity strategy, integrations and office hours.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2094315468316422409"
+    },
+    {
+      "id": "i-VuCneWrNQ",
+      "date": "2026-08-31",
+      "title": "Titan Exchange · The Index Podcast",
+      "summary": "DART routing · zero-fee swaps",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=i-VuCneWrNQ"
+    },
+    {
+      "id": "titan-index-feature",
+      "date": "2026-09-01",
+      "title": "Titan founder feature",
+      "summary": "STB amplified Tim's Index feature explaining Titan's routing and meta-DEX thesis.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2094669936220311941"
+    },
+    {
+      "id": "zynta-win-2",
+      "date": "2026-09-01",
+      "title": "Zynta · Joined Plexo founding cohort",
+      "summary": "Zynta joined a network of 25 licensed financial institutions for institutional stablecoin clearing, bringing its African settlement corridors to qualified counterparties.",
+      "kind": "Team milestone",
+      "source": "https://zynta.com/2026/09/01/zynta-joins-plexos-founding-cohort/",
+      "teamId": "zynta"
+    },
+    {
+      "id": "vulsight-security-support",
+      "date": "2026-09-02",
+      "title": "VulSight security support",
+      "summary": "STB announced cohort access to VulSight reviews, audits and direct security-team support.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2095132969413538279"
+    },
+    {
+      "id": "summit-cohost-announcement",
+      "date": "2026-09-09",
+      "title": "Solana Summit Singapore co-hosting",
+      "summary": "STB announced co-hosting Solana Summit Singapore with Superteam Singapore and Australia.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2097515845220192566"
+    },
+    {
+      "id": "cesto-joined",
+      "date": "2026-09-10",
+      "title": "Cesto joined the cohort",
+      "summary": "STB publicly welcomed Cesto on 10 September.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2098073801246527850"
+    },
+    {
+      "id": "oro-win-0",
+      "date": "2026-09-11",
+      "title": "Oro · Passed 10K token holders",
+      "summary": "Oro reported more than 10,000 token holders on Solana.",
+      "kind": "Team milestone",
+      "source": "https://x.com/orogoldapp/status/2098441442125349243",
+      "teamId": "oro"
+    },
+    {
+      "id": "birdeye-partner-feature",
+      "date": "2026-09-12",
+      "title": "Birdeye partner story",
+      "summary": "STB published a partner story with Birdeye's Kha about building on Solana.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2098772203491955177"
+    },
+    {
+      "id": "lavarage-win-1",
+      "date": "2026-09-14",
+      "title": "Lavarage · Enabled margin trading in Sunrise tokenized stocks",
+      "summary": "By September 14, Sunrise-listed tokenized stocks could be traded on spot margin using SOL or USDC collateral.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Lavaragexyz/status/2099487674835103745",
+      "teamId": "lavarage"
+    },
+    {
+      "id": "one-arena-win-0",
+      "date": "2026-09-15",
+      "title": "One Arena · Reported $2M sales and 10K games in first three months",
+      "summary": "STB’s dated admission announcement reported One Arena had generated $2M sales and over 10,000 games since going live roughly three months earlier. Its first three months may include June; these are not July–November-only counters.",
+      "kind": "Team milestone",
+      "source": "https://x.com/SuperteamBlack/status/2099679091201126460",
+      "teamId": "one-arena"
+    },
+    {
+      "id": "one-arena-joined",
+      "date": "2026-09-15",
+      "title": "One Arena joined the cohort",
+      "summary": "STB welcomed One Arena, reporting $2M sales and10K games over its first three months.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2099679091201126460"
+    },
+    {
+      "id": "archer-exchange-win-1",
+      "date": "2026-09-16",
+      "title": "Archer Exchange · Crossed 3,000 traders and $500M volume",
+      "summary": "September team announcements reported 3,000+ users and $500M+ cumulative volume.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ArcherExchange_/status/2100244476090613775",
+      "teamId": "archer-exchange"
+    },
+    {
+      "id": "blueshift-education",
+      "date": "2026-09-16",
+      "title": "Blueshift developer education",
+      "summary": "STB highlighted its Blueshift partnership around free Solana developer education.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2100148059149865419"
+    },
+    {
+      "id": "derpetual-win-1",
+      "date": "2026-09-16",
+      "title": "Derpetual · Opened abstract-markets waitlist",
+      "summary": "Published an invitation to the early-access waitlist on September16.",
+      "kind": "Team milestone",
+      "source": "https://x.com/derpetual/status/2100238287856074966",
+      "teamId": "derpetual"
+    },
+    {
+      "id": "derpetual-joined",
+      "date": "2026-09-16",
+      "title": "Derpetual joined the cohort",
+      "summary": "STB publicly welcomed Derpetual on 16 September.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2100248622868959659"
+    },
+    {
+      "id": "jurassic-win-2",
+      "date": "2026-09-16",
+      "title": "Jurassic · TRCH1 trading went live",
+      "summary": "TRCH1, representing contractual fractional ownership of Deaton, became tradable in two treasury-owned liquidity pools on Meteora and Omnipair.",
+      "kind": "Team milestone",
+      "source": "https://x.com/JurassicFi/status/2100340166686912940",
+      "teamId": "jurassic"
+    },
+    {
+      "id": "sendai-founder-story",
+      "date": "2026-09-18",
+      "title": "SendAI founder story",
+      "summary": "STB featured Yash's work rebuilding SendAI's thesis around AI-generated financial instruments.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2100971416669786540"
+    },
+    {
+      "id": "titan-founder-story",
+      "date": "2026-09-20",
+      "title": "Titan founder story",
+      "summary": "STB and Titan's founder teamed up to tell the company's aggregation story.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2101702825537577333"
+    },
+    {
+      "id": "NdNQf-o9KJU",
+      "date": "2026-09-21",
+      "title": "Joyride Exchange · The Index Podcast",
+      "summary": "Options · onchain markets",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=NdNQf-o9KJU"
+    },
+    {
+      "id": "omnipair-win-2",
+      "date": "2026-09-21",
+      "title": "Omnipair · Reached approximately $1M in daily volume",
+      "summary": "The team reported a new V1 daily-volume high near $1M; $936K+ came from the Jurassic TRCH1 market. This is a one-day, team-reported metric, not quarterly volume.",
+      "kind": "Team milestone",
+      "source": "https://x.com/omnipair/status/2102047700254638412",
+      "teamId": "omnipair"
+    },
+    {
+      "id": "kormos-win-0",
+      "date": "2026-09-22",
+      "title": "Kormos · Completed four AI security audit runs",
+      "summary": "Kormos reported four AI reviews of about 31K lines of Rust vault code using hackhack. The audit provider corroborated iterative reviews.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Kormos_fi/status/2102425615966040511",
+      "teamId": "kormos"
+    },
+    {
+      "id": "summit-founder-invite-film",
+      "date": "2026-09-22",
+      "title": "Summit founder invitation film",
+      "summary": "STB published a founder-facing film inviting builders to its October6 Summit booth.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2102225959420322153"
+    },
+    {
+      "id": "frontier-traders-announcement",
+      "date": "2026-09-23",
+      "title": "Frontier Traders at Solana Summit",
+      "summary": "STB promoted a nine-trader Singapore tournament with a $5K pool and a path to the London final.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2102550260417511790"
+    },
+    {
+      "id": "solomon-labs-win-1",
+      "date": "2026-09-23",
+      "title": "Solomon Labs · USDv opened to the public",
+      "summary": "The reworked USDv launched publicly on Solana. Blockaid's September 24 announcement confirms the public launch and monitoring partnership.",
+      "kind": "Team milestone",
+      "source": "https://x.com/solomon_labs/status/2102807134433874418",
+      "teamId": "solomon-labs"
+    },
+    {
+      "id": "titan-exchange-win-0",
+      "date": "2026-09-23",
+      "title": "Titan Exchange · Argos V2 improved routing on 76% of trades",
+      "summary": "Titan rolled out Argos V2 and reported strictly better routes on 76% of compared trades, with remaining routes tied against V1.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Titan_Exchange/status/2102773626110189699",
+      "teamId": "titan-exchange"
+    },
+    {
+      "id": "perks-redemption-1m",
+      "date": "2026-09-24",
+      "title": "$1M+ in perks redeemed",
+      "summary": "STB reported cumulative perk redemptions above $1M by 24 September.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2103053858910113979"
+    },
+    {
+      "id": "m29qWsYhSi4",
+      "date": "2026-09-24",
+      "title": "Leaps Finance · The Index Podcast",
+      "summary": "Covered calls · upfront yield",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=m29qWsYhSi4"
+    },
+    {
+      "id": "oro-win-1",
+      "date": "2026-09-24",
+      "title": "Oro · Dividends by Oro launched",
+      "summary": "Oro opened supported tokenized-stock deposits with eligible dividends converted into GOLD.",
+      "kind": "Team milestone",
+      "source": "https://x.com/orogoldapp/status/2103131071336313139",
+      "teamId": "oro"
+    },
+    {
+      "id": "solomon-labs-win-2",
+      "date": "2026-09-24",
+      "title": "Solomon Labs · Blockaid monitoring deployed",
+      "summary": "Blockaid announced continuous monitoring across USDv issuance, privileged controls and related domains.",
+      "kind": "Team milestone",
+      "source": "https://blockaid.io/blog/blockaid-brings-onchain-monitoring-to-solomons-usdv-stablecoin",
+      "teamId": "solomon-labs"
+    },
+    {
+      "id": "one-arena-win-1",
+      "date": "2026-09-25",
+      "title": "One Arena · Pack Royale went live",
+      "summary": "Rosentica announced its multiplayer pack-battle mode. The September 25 team post is embedded with its date in a founder interview.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Rosentica/status/2103486370740355527",
+      "teamId": "one-arena"
+    },
+    {
+      "id": "star-founder-film",
+      "date": "2026-09-25",
+      "title": "STAR founder film",
+      "summary": "STB featured STAR’s live founder-pitch and fundraising format.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2103371592734847399"
+    },
+    {
+      "id": "sagapad-win-0",
+      "date": "2026-09-28",
+      "title": "SagaPad · Closed Byefun raise at $52.32K",
+      "summary": "SagaPad reported that Byefun completed its ICO with $52.32K raised. This is capital raised by a project on the launchpad, not funding raised by SagaPad itself.",
+      "kind": "Team milestone",
+      "source": "https://x.com/sagapad_icm/status/2104498036231791082",
+      "teamId": "sagapad"
+    },
+    {
+      "id": "arbital-win-1",
+      "date": "2026-09-29",
+      "title": "Arbital · Aftermath integration went live",
+      "summary": "Traders could deploy and manage automated strategies on Aftermath through Arbital from September29.",
+      "kind": "Team milestone",
+      "source": "https://x.com/arbital_xyz/status/2104869219259257261",
+      "teamId": "arbital"
+    },
+    {
+      "id": "consumer-day-announcement",
+      "date": "2026-09-29",
+      "title": "Consumer Day at Solana Summit",
+      "summary": "STB promoted Consumer Day at the October6 Solana Summit in Singapore.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2104834758673129724"
+    },
+    {
+      "id": "credible-finance-win-2",
+      "date": "2026-09-30",
+      "title": "Credible Finance · Reported $533.2M Q3 payment volume",
+      "summary": "The November recap restated Q3 payment volume of $533.2M, up 50.8% from Q2.",
+      "kind": "Team milestone",
+      "source": "https://x.com/crediblefin/status/2124460267291680841",
+      "teamId": "credible-finance"
+    },
+    {
+      "id": "frontier-london-route",
+      "date": "2026-09-30",
+      "title": "Singapore to London Frontier promotion",
+      "summary": "STB promoted Frontier’s eight-week trading competition, eight finalists and London final.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2105284502088298614"
+    },
+    {
+      "id": "neutral-trade-win-0",
+      "date": "2026-10-02",
+      "title": "Neutral Trade · Neutral Autopilot reached $4.2M TVL",
+      "summary": "The official September–October recap dates the vault’s $4.2M total value locked to 2 October.",
+      "kind": "Team milestone",
+      "source": "https://www.neutral.trade/blog/september-october-2026-update",
+      "teamId": "neutral-trade"
+    },
+    {
+      "id": "titan-exchange-win-1",
+      "date": "2026-10-05",
+      "title": "Titan Exchange · Titan Slice orders went live",
+      "summary": "Orders can be split into a rapid sequence of smaller trades in Titan Pro and Swap mode.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Titan_Exchange/status/2107124717970936008",
+      "teamId": "titan-exchange"
+    },
+    {
+      "id": "legion-win-0",
+      "date": "2026-10-06",
+      "title": "Legion · Finalized Jumper sale allocations",
+      "summary": "The October 6 sale record lists $2,979,838 accepted for Jumper, from $48,613,947 deposited across 9,542 participants. Excess deposits were not accepted capital.",
+      "kind": "Team milestone",
+      "source": "https://x.com/legiondotcc/status/2107517516767510966",
+      "teamId": "legion"
+    },
+    {
+      "id": "singapore",
+      "date": "2026-10-06",
+      "endDate": null,
+      "title": "Solana Summit Singapore",
+      "source": "https://luma.com/solana-summit-apac",
+      "href": "#event-singapore",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "token2049",
+      "date": "2026-10-07",
+      "endDate": "2026-10-08",
+      "title": "TOKEN2049 Singapore",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "href": "#event-token2049",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "token2049-startup-stage",
+      "date": "2026-10-07",
+      "title": "TOKEN2049 Startup Stage",
+      "summary": "STB shared an on-site invitation from the TOKEN2049 Startup Stage.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375"
+    },
+    {
+      "id": "jurassic-win-1",
+      "date": "2026-10-08",
+      "title": "Jurassic · Raised $660K for the first fossil",
+      "summary": "Founder Sora reported the completed $660K asset funding before the October23 acquisition. This funds Deaton ownership, not Jurassic corporate equity.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Sora_i_guess/status/2108264644372472151",
+      "teamId": "jurassic"
+    },
+    {
+      "id": "stardotfun-win-0",
+      "date": "2026-10-08",
+      "title": "Stardotfun · DualMint PLAY raise closed at $284K",
+      "summary": "Star reported $284K committed by 134 participants for DualMint PLAY, at 125% of target.",
+      "kind": "Team milestone",
+      "source": "https://x.com/stardotfun/status/2108229784077840830",
+      "teamId": "stardotfun"
+    },
+    {
+      "id": "omnipair-win-0",
+      "date": "2026-10-10",
+      "title": "Omnipair · Passed $10M cumulative volume across 79 markets",
+      "summary": "Omnipair reported $10M+ cumulative trading volume, 79 created markets and more than 550 daily traders.",
+      "kind": "Team milestone",
+      "source": "https://x.com/omnipair/status/2108974308714250585",
+      "teamId": "omnipair"
+    },
+    {
+      "id": "altitude-founder-film",
+      "date": "2026-10-14",
+      "title": "Altitude founder film",
+      "summary": "A founder video featured Deni and onchain business banking from Squads and Altitude.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2110403974012731734"
+    },
+    {
+      "id": "helius-infrastructure-perks",
+      "date": "2026-10-14",
+      "title": "Helius developer infrastructure perks",
+      "summary": "STB amplified Superteam’s Helius developer-infrastructure perk announcement; regional chapters confirmed Startup Launchpad access and direct Mert support for Black teams.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2110402471264932240"
+    },
+    {
+      "id": "O12LjKwQuqI",
+      "date": "2026-10-14",
+      "title": "Spout · The Index Podcast",
+      "summary": "Tokenized equities · trust",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=O12LjKwQuqI"
+    },
+    {
+      "id": "spout-win-0",
+      "date": "2026-10-15",
+      "title": "Spout · Raised a $2M strategic round",
+      "summary": "Spout announced a $2M strategic round with Draper Dragon, Anchorage Digital, Flow Traders and other investors, with strategic backing from Solana Labs. Its beta remained on Solana Devnet.",
+      "kind": "Team milestone",
+      "source": "https://spout.finance/learn/borrowing-against-your-stocks-doesnt-have-to-cost-interest/",
+      "teamId": "spout"
+    },
+    {
+      "id": "titan-exchange-win-2",
+      "date": "2026-10-19",
+      "title": "Titan Exchange · Integrated Exponent risk tranches",
+      "summary": "Titan enabled native minting and redemption of Senior and Junior tranches from Exponent markets.",
+      "kind": "Team milestone",
+      "source": "https://x.com/Titan_Exchange/status/2112169377307275708",
+      "teamId": "titan-exchange"
+    },
+    {
+      "id": "omnipair-win-1",
+      "date": "2026-10-20",
+      "title": "Omnipair · LPs earned more than $27K in fees",
+      "summary": "Omnipair reported cumulative liquidity-provider fees above $27K.",
+      "kind": "Team milestone",
+      "source": "https://x.com/omnipair/status/2112432387389071786",
+      "teamId": "omnipair"
+    },
+    {
+      "id": "quicknode-year-infra",
+      "date": "2026-10-20",
+      "title": "QuickNode infrastructure access",
+      "summary": "QuickNode partnership announced a year of infrastructure support for Black founders.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2112486089135194548"
+    },
+    {
+      "id": "_gtKrFj0yS0",
+      "date": "2026-10-20",
+      "title": "watch.fun · The Index Podcast",
+      "summary": "Gamified shopping · collectibles",
+      "kind": "Cohort interview",
+      "source": "https://www.youtube.com/watch?v=_gtKrFj0yS0"
+    },
+    {
+      "id": "lifi-solana-intents",
+      "date": "2026-10-21",
+      "title": "LI.FI Intents on Solana",
+      "summary": "STB highlighted perk partner LI.FI launching Intents on Solana.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2112821212024025554"
+    },
+    {
+      "id": "neutral-trade-win-1",
+      "date": "2026-10-21",
+      "title": "Neutral Trade · SOL Yield Vault went live",
+      "summary": "Neutral Trade launched its first SOL-denominated vault, run by Xanthas, accepting SOL and wSOL.",
+      "kind": "Team milestone",
+      "source": "https://www.neutral.trade/blog/september-october-2026-update#sol-yield-vault",
+      "teamId": "neutral-trade"
+    },
+    {
+      "id": "neutral-founder-film",
+      "date": "2026-10-22",
+      "title": "Neutral Trade founder film",
+      "summary": "A founder film featured Derek and Neutral Trade’s approach to risk-managed onchain investing.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2113140728117514727"
+    },
+    {
+      "id": "jurassic-win-0",
+      "date": "2026-10-23",
+      "title": "Jurassic · Acquired Deaton for $600K",
+      "summary": "The Triceratops specimen was officially acquired for $600,000 using funds from TRCH1 holders.",
+      "kind": "Team milestone",
+      "source": "https://x.com/JurassicFi/status/2113689113014485443",
+      "teamId": "jurassic"
+    },
+    {
+      "id": "talent-recruitment",
+      "date": "2026-10-26",
+      "title": "Superteam Talent recruitment access",
+      "summary": "Founders gained exclusive recruitment rates and access to ecosystem talent.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2114673878198865987"
+    },
+    {
+      "id": "melee-markets-win-0",
+      "date": "2026-10-27",
+      "title": "Melee Markets · Phase 3 beta opened custom market creation",
+      "summary": "Melee announced Phase 3: custom questions and creator markets, subject to creator whitelist access.",
+      "kind": "Team milestone",
+      "source": "https://x.com/meleemarkets/status/2115099050831695940",
+      "teamId": "melee-markets"
+    },
+    {
+      "id": "hawkfi-win-1",
+      "date": "2026-10-29",
+      "title": "HawkFi · Published updated LP terminal showcase",
+      "summary": "The October 29 official demo presented Lite and Pro modes, MEV Boost, and Precision Hybrid and Curve strategies. It establishes available features; individual release dates remain unspecified.",
+      "kind": "Team milestone",
+      "source": "https://x.com/HawkFi_/status/2115813756806811815",
+      "teamId": "hawkfi"
+    },
+    {
+      "id": "totalis-win-0",
+      "date": "2026-10-29",
+      "title": "Totalis · Combos launched on Hyperliquid HIP-4",
+      "summary": "Totalis introduced combined outcome trades across sports, crypto and macro on HIP-4.",
+      "kind": "Team milestone",
+      "source": "https://x.com/totalistrading/status/2115873803440205971",
+      "teamId": "totalis"
+    },
+    {
+      "id": "zynta-win-0",
+      "date": "2026-10-29",
+      "title": "Zynta · Partnered with Solomon for OTC working capital",
+      "summary": "Zynta announced a partnership to hold its OTC dollar liquidity buffer in USDv.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ZyntaFinance/status/2115820938155442235",
+      "teamId": "zynta"
+    },
+    {
+      "id": "decal-win-0",
+      "date": "2026-10-30",
+      "title": "Decal · Cross-currency payments shipped",
+      "summary": "October30 release added customer currency choice, quoted exchange rates and automatic conversion of stablecoin receipts into the merchant's primary currency.",
+      "kind": "Team milestone",
+      "source": "https://usedecal.com/changelog",
+      "teamId": "decal"
+    },
+    {
+      "id": "totalis-win-1",
+      "date": "2026-10-30",
+      "title": "Totalis · Liquidiction integrated Totalis combos",
+      "summary": "Cross-category combos powered by Totalis became available through Liquidiction.",
+      "kind": "Team milestone",
+      "source": "https://x.com/totalistrading/status/2116297316227563604",
+      "teamId": "totalis"
+    },
+    {
+      "id": "credible-finance-win-1",
+      "date": "2026-10-31",
+      "title": "Credible Finance · Processed $229.6M in October",
+      "summary": "October payments reached $229.6M, up 19.7% month on month; cumulative volume reached $1.5788B. October revenue was estimated at $459,200 using a 20bps take rate.",
+      "kind": "Team milestone",
+      "source": "https://x.com/crediblefin/status/2124460267291680841",
+      "teamId": "credible-finance"
+    },
+    {
+      "id": "india",
+      "date": "2026-11-02",
+      "endDate": null,
+      "title": "Solana Summit India",
+      "source": "https://www.youtube.com/watch?v=T3ytXsofY2g",
+      "href": "#event-india",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "solomon-labs-win-0",
+      "date": "2026-11-03",
+      "title": "Solomon Labs · USDv reached $8.8M circulating supply",
+      "summary": "Solomon’s founder reported $8.8M USDv circulating, $20M+ trading volume and $4.1M liquidity across USDv pools in the first-month update.",
+      "kind": "Team milestone",
+      "source": "https://x.com/oxranga/status/2117694044318937335",
+      "teamId": "solomon-labs"
+    },
+    {
+      "id": "flint-superis-labs-win-2",
+      "date": "2026-11-04",
+      "title": "Flint/ Superis Labs · Published perpetuals draft whitepaper",
+      "summary": "November4 draft specifies fully onchain orderbook/matching, cross margin, multi-asset collateral and borrow/lend.",
+      "kind": "Team milestone",
+      "source": "https://flint.trade/blog/flint-perpetual-futures-draft-whitepaper",
+      "teamId": "flint-superis-labs"
+    },
+    {
+      "id": "lootgo-win-0",
+      "date": "2026-11-05",
+      "title": "Lootgo · Continued Solana Mobile-backed Seeker rewards",
+      "summary": "LootGO announced another Seeker Booster weekly raffle result and published ten winner handles.",
+      "kind": "Team milestone",
+      "source": "https://x.com/lootgo_official/status/2118307262523670546",
+      "teamId": "lootgo"
+    },
+    {
+      "id": "totalis-win-2",
+      "date": "2026-11-09",
+      "title": "Totalis · Outcome rewards and 172 markets live",
+      "summary": "Totalis announced Outcome rewards live on its interface alongside 172 live markets.",
+      "kind": "Team milestone",
+      "source": "https://x.com/totalistrading/status/2119848639485129038",
+      "teamId": "totalis"
+    },
+    {
+      "id": "leaps-finance-win-0",
+      "date": "2026-11-12",
+      "title": "Leaps Finance · Settled 324+ options and $500K volume",
+      "summary": "By November12 Leaps reported $500K cumulative volume and $4K premiums paid, across more than324 settled options.",
+      "kind": "Team milestone",
+      "source": "https://x.com/leaps_finance/status/2120754360212922564",
+      "teamId": "leaps-finance"
+    },
+    {
+      "id": "flint-superis-labs-win-1",
+      "date": "2026-11-13",
+      "title": "Flint/ Superis Labs · Opened perpetuals devnet trading",
+      "summary": "The November 13–20 devnet competition opened the perpetuals interface to testers, with a 10,000 USDC announced prize pool and product feedback collection.",
+      "kind": "Team milestone",
+      "source": "https://flint.trade/blog/devnet-trading-competition-guide",
+      "teamId": "flint-superis-labs"
+    },
+    {
+      "id": "rekt-win-0",
+      "date": "2026-11-13",
+      "title": "Rekt · Rebuilt trading arcade launched",
+      "summary": "Founder Liam announced the rebuilt Rekt web app and trading program.",
+      "kind": "Team milestone",
+      "source": "https://x.com/liamdig/status/2121306435422409052",
+      "teamId": "rekt"
+    },
+    {
+      "id": "watch-fun-win-0",
+      "date": "2026-11-13",
+      "title": "watch.fun · Released NFT portfolio-to-watch comparison tool",
+      "summary": "Watch.fun launched a wallet tool comparing historical NFT portfolio peaks with collectible-watch values.",
+      "kind": "Team milestone",
+      "source": "https://x.com/watchdotfun/status/2121229042808725956",
+      "teamId": "watch-fun"
+    },
+    {
+      "id": "cesto-win-0",
+      "date": "2026-11-14",
+      "title": "Cesto · Co-hosted Solana Cup in London",
+      "summary": "Cesto and BONK completed the football tournament at Breakpoint; Superteam UK won. Arcium and Nomu were event partners. No attendance or product-growth figures disclosed.",
+      "kind": "Team milestone",
+      "source": "https://x.com/cesto_co/status/2121973211810435209",
+      "teamId": "cesto"
+    },
+    {
+      "id": "london",
+      "date": "2026-11-14",
+      "endDate": null,
+      "title": "London · Solana Breakpoint 26",
+      "source": "https://luma.com/zpm2ei66",
+      "href": "#event-london",
+      "kind": "IRL event",
+      "summary": "Explore the event story and photos."
+    },
+    {
+      "id": "london-gathering",
+      "date": "2026-11-15",
+      "title": "Superteam Black Gathering in London",
+      "summary": "STB shared photographs of cohort teams, mentors and partners gathering ahead of Breakpoint.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2121939747761271224"
+    },
+    {
+      "id": "derpetual-win-0",
+      "date": "2026-11-18",
+      "title": "Derpetual · Introduced Abstract Market Launcher",
+      "summary": "Team introduced Abstract Market Launcher on November18. Public access still routes through an early-access waitlist; not proof of permissionless production deployment.",
+      "kind": "Team milestone",
+      "source": "https://x.com/derpetual/status/2123129147434185136",
+      "teamId": "derpetual"
+    },
+    {
+      "id": "cd-security-web2",
+      "date": "2026-11-19",
+      "title": "CD Security adds Web2 penetration testing",
+      "summary": "STB extended CD Security support to discounted Web2 penetration testing by senior researchers.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2123553428916097522"
+    },
+    {
+      "id": "leaps-finance-win-1",
+      "date": "2026-11-19",
+      "title": "Leaps Finance · Published public product introduction",
+      "summary": "November19 introduction promoted upfront premiums from selling options on Solana; the product was already live by November12.",
+      "kind": "Team milestone",
+      "source": "https://x.com/leaps_finance/status/2123416004260720900",
+      "teamId": "leaps-finance"
+    },
+    {
+      "id": "flint-superis-labs-win-0",
+      "date": "2026-11-20",
+      "title": "Flint/ Superis Labs · 8,376 traders tested perpetuals devnet",
+      "summary": "The November 13–20 competition logged 8,376 traders, 2.07M+ trades and 862 bug or feedback reports across 12 markets. Reported $6.34B volume used test USDC.",
+      "kind": "Team milestone",
+      "source": "https://x.com/flint_trade_/article/2123769894902616410",
+      "teamId": "flint-superis-labs"
+    },
+    {
+      "id": "london-recap-film",
+      "date": "2026-11-21",
+      "title": "London gathering recap film",
+      "summary": "STB published its London recap thanking cohort teams, mentors and partners.",
+      "kind": "Black update",
+      "source": "https://x.com/SuperteamBlack/status/2124098979147427880"
+    },
+    {
+      "id": "archer-exchange-win-0",
+      "date": "2026-11-23",
+      "title": "Archer Exchange · Crossed $1B in cumulative trading volume",
+      "summary": "Archer reported more than $1B traded since launch, eight months earlier.",
+      "kind": "Team milestone",
+      "source": "https://x.com/ArcherExchange_/status/2124875582395847108",
+      "teamId": "archer-exchange"
+    },
+    {
+      "id": "dabba-win-0",
+      "date": "2026-11-24",
+      "title": "Dabba · 1.06M daily users and 212K active hotspots",
+      "summary": "Official dashboard dated November 24 reports 1.06M daily active users, 212,251 active hotspots and $205.15K in subscription revenue over the last 30 days.",
+      "kind": "Team milestone",
+      "source": "https://metrics.dabba.network/",
+      "teamId": "dabba"
+    }
+  ],
+  "events": [
+    {
+      "id": "miami",
+      "date": "2026-05-04",
+      "endDate": "2026-05-05",
+      "title": "Miami · Solana Accelerate",
+      "source": "https://x.com/SuperteamUSA/status/2051361318414831849",
+      "href": "#event-miami"
+    },
+    {
+      "id": "unchained",
+      "date": "2026-05-28",
+      "endDate": "2026-05-29",
+      "title": "Unchained Summit Vietnam",
+      "source": "https://x.com/UnchainedSummit/status/2060274323202740549",
+      "href": "#event-unchained"
+    },
+    {
+      "id": "conviction",
+      "date": "2026-08-14",
+      "endDate": null,
+      "title": "Conviction · Ho Chi Minh City",
+      "source": "https://www.conviction.vn/vi/agenda",
+      "href": "#event-conviction"
+    },
+    {
+      "id": "singapore",
+      "date": "2026-10-06",
+      "endDate": null,
+      "title": "Solana Summit Singapore",
+      "source": "https://luma.com/solana-summit-apac",
+      "href": "#event-singapore"
+    },
+    {
+      "id": "token2049",
+      "date": "2026-10-07",
+      "endDate": "2026-10-08",
+      "title": "TOKEN2049 Singapore",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "href": "#event-token2049"
+    },
+    {
+      "id": "india",
+      "date": "2026-11-02",
+      "endDate": null,
+      "title": "Solana Summit India",
+      "source": "https://www.youtube.com/watch?v=T3ytXsofY2g",
+      "href": "#event-india"
+    },
+    {
+      "id": "london",
+      "date": "2026-11-14",
+      "endDate": null,
+      "title": "London · Solana Breakpoint 26",
+      "source": "https://luma.com/zpm2ei66",
+      "href": "#event-london"
+    }
+  ],
+  "workshops": [
+    {
+      "id": "frontier-2049126783505567918",
+      "date": "2026-04-28",
+      "title": "OpSec, vibe coding and AI audits",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049126783505567918",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    },
+    {
+      "id": "frontier-2049488959827521890",
+      "date": "2026-04-29",
+      "title": "Building onchain apps with Poof",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049488959827521890",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    },
+    {
+      "id": "frontier-2049506743017943526",
+      "date": "2026-04-29",
+      "title": "Building with ZK compression",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049506743017943526",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    },
+    {
+      "id": "frontier-2052071504360464424",
+      "date": "2026-05-06",
+      "title": "Office hours with Mert",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2052071504360464424",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    }
+  ],
+  "coverageNote": "2026 year-to-date edition, reviewed 3 December. Earlier company outcomes and late-year activity are still being documented. Financial cards retain their stated reporting intervals."
+}

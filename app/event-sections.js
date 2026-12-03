@@ -43,7 +43,7 @@ export default function EventSections({photos}) {
         <p>Consumer Day and Demo Day brought founders and builders together during Solana Accelerate week. Superteam Black joined Solana, Superteam and Monke Foundry as a partner of the Superteam USA event.</p>
       </div></div>
       <div className="event-sources"><Link href="https://x.com/SuperteamUSA/status/2051361318414831849">Consumer Day livestream</Link><Link href="https://x.com/SuperteamUSA/status/2051437669121442104">Superteam USA recap</Link><Link href="https://gallery.xollective.co/solanaconsumerday2026/">Photos by Xollective by TAMZ</Link></div>
-      <p className="event-scope">A look back at May, ahead of the July–November reporting period.</p>
+      <p className="event-scope">Part of Black’s 2026 event calendar.</p>
       <PhotoGallery id="miami-photos" photos={eventPhotos.miami} label="Miami" initialCount={2} className="miami-gallery"/>
     </section>
     <section id="event-unchained" className="section event-section unchained-event">
@@ -53,7 +53,7 @@ export default function EventSections({photos}) {
         <p>Superteam joined Alchemy, Ledger and sqrDAO for a panel on the work behind a growing ecosystem: supporting developers, bringing communities together and building lasting adoption across Asia. Wei Jie Chan of TOTM Labs moderated the conversation.</p>
       </div></div>
       <div className="event-sources"><Link href="https://x.com/UnchainedSummit/status/2060274323202740549">29 May 2026 organizer recap</Link><Link href="https://cointelegraph.com/press-releases/aeternum-brings-the-second-edition-of-unchained-summit-to-vietnam-on-may-28-29">2026 event dates</Link></div>
-      <p className="event-scope">A look back before the July–November reporting period.</p>
+      <p className="event-scope">Part of the 2026 ecosystem event calendar.</p>
       <PhotoGallery id="unchained-photos" photos={eventPhotos.unchained} label="Unchained Summit" initialCount={2}/>
     </section>
     <section id="event-conviction" className="section event-section conviction-event">

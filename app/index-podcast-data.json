@@ -106,7 +106,7 @@
       "guest": "Jason Rodrigues",
       "title": "The trade is the new tweet",
       "topic": "Thematic baskets · social investing",
-      "inPeriod": false,
+      "inPeriod": true,
       "url": "https://www.youtube.com/watch?v=QnxB-S6fT0A",
       "poster": "/podcasts/QnxB-S6fT0A.jpg"
     },
@@ -118,7 +118,7 @@
       "guest": "Dhrumil",
       "title": "Solana’s next-generation order book",
       "topic": "Fully onchain markets",
-      "inPeriod": false,
+      "inPeriod": true,
       "url": "https://www.youtube.com/watch?v=BjRQYMC445M",
       "poster": "/podcasts/BjRQYMC445M.jpg"
     },
@@ -130,7 +130,7 @@
       "guest": "Yash Agarwal",
       "title": "The future of autonomous finance",
       "topic": "AI agents · Solana",
-      "inPeriod": false,
+      "inPeriod": true,
       "url": "https://www.youtube.com/watch?v=tZScKCTZ2w4",
       "poster": "/podcasts/tZScKCTZ2w4.jpg"
     },
@@ -142,7 +142,7 @@
       "guest": "Usman Saleem",
       "title": "Solana’s digital gold revolution",
       "topic": "Gold · yield · DeFi",
-      "inPeriod": false,
+      "inPeriod": true,
       "url": "https://www.youtube.com/watch?v=Mvhc7TYqq4k",
       "poster": "/podcasts/Mvhc7TYqq4k.jpg"
     },
@@ -154,7 +154,7 @@
       "guest": "Fabrizio Giabardo",
       "title": "Fair launches and merit-based access",
       "topic": "Token fundraising · allocation",
-      "inPeriod": false,
+      "inPeriod": true,
       "url": "https://www.youtube.com/watch?v=Q5RhrbFvhz4",
       "poster": "/podcasts/Q5RhrbFvhz4.jpg"
     }

@@ -1,4 +1,6 @@
 import fs from 'node:fs';
+// Annual updates preserve the curated dataset and stable milestone IDs.
+if(fs.existsSync('research/annual-additions.json')){await import('./build-annual-data.mjs');process.exit(0);}
 const read=f=>JSON.parse(fs.readFileSync(f,'utf8'));
 const base=read('app/q3-data.json');
 const roster=[...read('research/teams-a-jul-nov.json').teams,...read('research/teams-b-jul-nov.json').teams];

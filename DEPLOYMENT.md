@@ -1,9 +1,9 @@
 # Vercel deployment
 
 Live production: https://superteam-black-impact-report.vercel.app/
-GitHub: https://github.com/leooblivi/superteam-black-impact-report (private)
+GitHub: https://github.com/leooblivi/superteam-black-impact-report (public)
 
-## Current workflow — 1 December 2026
+## Current workflow — 3 December 2026
 
 The existing Vercel project is connected to the GitHub repository above. Production branch: main. Pushes to main trigger production builds; other branches receive previews. Do not create a duplicate project or publish the old Q3 baseline.
 
@@ -18,7 +18,7 @@ The existing Vercel project is connected to the GitHub repository above. Product
 - No environment variables, database or secrets are required.
 - GitHub collaborators can edit the source. Vercel dashboard access is separate; collaborators may need a linked Vercel identity or team access if Vercel requests authorization for their commits.
 
-Verify a deployment reaches READY and check the public URL after pushing. The reporting cutoff remains 25 November 2026.
+Verify a deployment reaches READY and check the public URL after pushing. The annual edition covers January–December 2026 and is a year-to-date draft reviewed 3 December. Preserve explicit coverage gaps and partial financial reporting intervals.
 
 ## Initial migration
 

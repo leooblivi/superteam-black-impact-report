@@ -1,0 +1,526 @@
+{
+  "year": 2026,
+  "start": "2026-01-01",
+  "end": "2026-12-31",
+  "asOf": "2026-12-03",
+  "status": "year_to_date_draft",
+  "publicLaunchDate": "2026-04-23",
+  "posts": [
+    {
+      "postId": "2047331847584231894",
+      "source": "https://x.com/SuperteamBlack/status/2047331847584231894",
+      "date": "2026-04-23",
+      "publishedAt": "2026-04-23T15:08:44.707000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Black launches publicly",
+      "category": "Program launch",
+      "claim": "Black introduced its founder success program for Solana teams.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F2cLAAIAAAATMjA0NzMzMTg0NzU4NDIzMTg5NAgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2047331849886961761",
+      "source": "https://x.com/SuperteamBlack/status/2047331849886961761",
+      "date": "2026-04-23",
+      "publishedAt": "2026-04-23T15:08:45.256000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Applications and partnerships open",
+      "category": "Program launch",
+      "claim": "Black shared its application and partnership pages.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F2kLAAIAAAATMjA0NzMzODc0MTI3OTM5MTc3MwgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2047572881950064915",
+      "source": "https://x.com/SuperteamBlack/status/2047572881950064915",
+      "date": "2026-04-24",
+      "publishedAt": "2026-04-24T07:06:31.778000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Founder resources",
+      "category": "Ecosystem",
+      "claim": "Black highlighted Solana founder resources.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F30LAAIAAAATMjA0ODc4NzY4MzY5NTI4ODcxNggAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2049373520871002238",
+      "source": "https://x.com/SuperteamBlack/status/2049373520871002238",
+      "date": "2026-04-29",
+      "publishedAt": "2026-04-29T06:21:37.551000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "REAP financial infrastructure",
+      "category": "Partner support",
+      "claim": "REAP joined the support network for Black founders.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2049908324985184632",
+      "source": "https://x.com/SuperteamBlack/status/2049908324985184632",
+      "date": "2026-04-30",
+      "publishedAt": "2026-04-30T17:46:44.788000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Miami participation announced",
+      "category": "Events",
+      "claim": "Black announced its participation in Accelerate and Consumer Day in Miami.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2054441411735679011",
+      "source": "https://x.com/SuperteamBlack/status/2054441411735679011",
+      "date": "2026-05-13",
+      "publishedAt": "2026-05-13T05:59:36.890000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Consumer Day insights bounty",
+      "category": "Distribution",
+      "claim": "Black promoted a $300 bounty for Consumer Day insights threads.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2056242397559042503",
+      "source": "https://x.com/SuperteamBlack/status/2056242397559042503",
+      "date": "2026-05-18",
+      "publishedAt": "2026-05-18T05:16:05.371000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Community acknowledgement",
+      "category": "Social",
+      "claim": "A community acknowledgement; no company outcome is inferred.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2057038399685398784",
+      "source": "https://x.com/SuperteamBlack/status/2057038399685398784",
+      "date": "2026-05-20",
+      "publishedAt": "2026-05-20T09:59:07.067000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Meteora partnership and mentors",
+      "category": "Partner support",
+      "claim": "Meteora joined with growth, liquidity and launch guidance and founder mentorship.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2058701127525482891",
+      "source": "https://x.com/SuperteamBlack/status/2058701127525482891",
+      "date": "2026-05-25",
+      "publishedAt": "2026-05-25T00:06:12.276000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "v12 security reviews",
+      "category": "Partner support",
+      "claim": "Black announced free v12 credits for AI-assisted security reviews.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2059118344352190943",
+      "source": "https://x.com/SuperteamBlack/status/2059118344352190943",
+      "date": "2026-05-26",
+      "publishedAt": "2026-05-26T03:44:04.519000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Deel credits",
+      "category": "Partner support",
+      "claim": "Black announced $5,000 in Deel credits and free US payroll access.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2060242653497991442",
+      "source": "https://x.com/SuperteamBlack/status/2060242653497991442",
+      "date": "2026-05-29",
+      "publishedAt": "2026-05-29T06:11:40.708000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Solana Foundation mentors",
+      "category": "Mentorship",
+      "claim": "Black recognized Solana Foundation mentors supporting its teams.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2062749117886111832",
+      "source": "https://x.com/SuperteamBlack/status/2062749117886111832",
+      "date": "2026-06-05",
+      "publishedAt": "2026-06-05T04:11:28.386000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Humandone design audits",
+      "category": "Partner support",
+      "claim": "Black announced free product and UX audits plus direct design mentorship.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2064559184868491578",
+      "source": "https://x.com/SuperteamBlack/status/2064559184868491578",
+      "date": "2026-06-10",
+      "publishedAt": "2026-06-10T04:04:01.984000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "New cohort introductions",
+      "category": "Cohort",
+      "claim": "Black introduced additional teams following founder and product reviews.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2064559213624574017",
+      "source": "https://x.com/SuperteamBlack/status/2064559213624574017",
+      "date": "2026-06-10",
+      "publishedAt": "2026-06-10T04:04:08.840000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Zynta introduction",
+      "category": "Cohort",
+      "claim": "Black introduced Zynta and its stablecoin payments infrastructure.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F7ELAAIAAAATMjA3NDkyMDYzODUxMTUwNTg2NQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2064559215893749933",
+      "source": "https://x.com/SuperteamBlack/status/2064559215893749933",
+      "date": "2026-06-10",
+      "publishedAt": "2026-06-10T04:04:09.381000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Cohort welcome",
+      "category": "Cohort",
+      "claim": "Black welcomed its newly introduced teams.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F7ELAAIAAAATMjA3NDkyMDYzODUxMTUwNTg2NQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2067935689736618078",
+      "source": "https://x.com/SuperteamBlack/status/2067935689736618078",
+      "date": "2026-06-19",
+      "publishedAt": "2026-06-19T11:41:03.477000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Summit APAC announcement",
+      "category": "Events",
+      "claim": "Black shared the upcoming Solana Summit APAC event.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F7ELAAIAAAATMjA3NDkyMDYzODUxMTUwNTg2NQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    },
+    {
+      "postId": "2071887213739327685",
+      "source": "https://x.com/SuperteamBlack/status/2071887213739327685",
+      "date": "2026-06-30",
+      "publishedAt": "2026-06-30T09:23:00.215000Z",
+      "author": "SuperteamBlack",
+      "isRepost": false,
+      "title": "Joyride joins",
+      "category": "Cohort",
+      "claim": "Black welcomed Joyride and described its options product and founders.",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F7ELAAIAAAATMjA3NDkyMDYzODUxMTUwNTg2NQgAAwAAAAIAAA",
+      "periodType": "dated_post",
+      "isPeriodTotal": false
+    }
+  ],
+  "workshops": [
+    {
+      "id": "frontier-2049126783505567918",
+      "date": "2026-04-28",
+      "title": "OpSec, vibe coding and AI audits",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049126783505567918",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    },
+    {
+      "id": "frontier-2049488959827521890",
+      "date": "2026-04-29",
+      "title": "Building onchain apps with Poof",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049488959827521890",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    },
+    {
+      "id": "frontier-2049506743017943526",
+      "date": "2026-04-29",
+      "title": "Building with ZK compression",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2049506743017943526",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    },
+    {
+      "id": "frontier-2052071504360464424",
+      "date": "2026-05-06",
+      "title": "Office hours with Mert",
+      "category": "Workshop",
+      "claim": "A Frontier workshop hosted by Superteam Black and published by Superteam.",
+      "source": "https://x.com/superteam/status/2052071504360464424",
+      "author": "superteam",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA"
+    }
+  ],
+  "perks": [
+    {
+      "id": "annual-perk-2049373520871002238",
+      "partner": "REAP",
+      "date": "2026-04-29",
+      "source": "https://x.com/SuperteamBlack/status/2049373520871002238",
+      "claim": "Financial infrastructure access for cohort teams.",
+      "benefit": "Financial infrastructure access for cohort teams.",
+      "category": "Partner support",
+      "author": "SuperteamBlack",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "announcementType": "stb_original",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    },
+    {
+      "id": "annual-perk-2057038399685398784",
+      "partner": "Meteora",
+      "date": "2026-05-20",
+      "source": "https://x.com/SuperteamBlack/status/2057038399685398784",
+      "claim": "Growth, liquidity and launch guidance with founder mentorship.",
+      "benefit": "Growth, liquidity and launch guidance with founder mentorship.",
+      "category": "Partner support",
+      "author": "SuperteamBlack",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+      "announcementType": "stb_original",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    },
+    {
+      "id": "annual-perk-2058701127525482891",
+      "partner": "v12",
+      "date": "2026-05-25",
+      "source": "https://x.com/SuperteamBlack/status/2058701127525482891",
+      "claim": "Free credits for AI-assisted security reviews.",
+      "benefit": "Free credits for AI-assisted security reviews.",
+      "category": "Partner support",
+      "author": "SuperteamBlack",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "announcementType": "stb_original",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    },
+    {
+      "id": "annual-perk-2059118344352190943",
+      "partner": "Deel",
+      "date": "2026-05-26",
+      "source": "https://x.com/SuperteamBlack/status/2059118344352190943",
+      "claim": "$5,000 in Deel credits and free US payroll access.",
+      "benefit": "$5,000 in Deel credits and free US payroll access.",
+      "category": "Partner support",
+      "author": "SuperteamBlack",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "announcementType": "stb_original",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    },
+    {
+      "id": "annual-perk-2062749117886111832",
+      "partner": "Humandone",
+      "date": "2026-06-05",
+      "source": "https://x.com/SuperteamBlack/status/2062749117886111832",
+      "claim": "Free product and UX audits with design mentorship.",
+      "benefit": "Free product and UX audits with design mentorship.",
+      "category": "Partner support",
+      "author": "SuperteamBlack",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+      "announcementType": "stb_original",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    },
+    {
+      "id": "annual-perk-2047596759459995778",
+      "partner": "Triton",
+      "date": "2026-04-24",
+      "source": "https://x.com/triton_one/status/2047596759459995778",
+      "claim": "RPC credits and direct infrastructure support as a founding perks partner.",
+      "benefit": "RPC credits and direct infrastructure support as a founding perks partner.",
+      "category": "Partner support",
+      "author": "triton_one",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F30LAAIAAAATMjA0ODc4NzY4MzY5NTI4ODcxNggAAwAAAAIAAA",
+      "announcementType": "partner_announcement",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    },
+    {
+      "id": "annual-perk-2047608388465402102",
+      "partner": "Blueshift",
+      "date": "2026-04-24",
+      "source": "https://x.com/blueshift/status/2047608388465402102",
+      "claim": "Partner support for Black founders announced by Blueshift.",
+      "benefit": "Partner support for Black founders announced by Blueshift.",
+      "category": "Partner support",
+      "author": "blueshift",
+      "observedVia": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F30LAAIAAAATMjA0ODc4NzY4MzY5NTI4ODcxNggAAwAAAAIAAA",
+      "announcementType": "partner_announcement",
+      "caveat": "Availability announced; no redemption or completed engagement is inferred."
+    }
+  ],
+  "teamWins": [
+    {
+      "teamId": "totalis",
+      "id": "totalis-annual-yc-investment",
+      "date": "2026-04-13",
+      "publishedDate": "2026-04-13",
+      "datePrecision": "publication",
+      "category": "Funding",
+      "title": "Reported $500K YC investment settled in USDC",
+      "summary": "Totalis reported receiving Y Combinator’s $500,000 investment in USDC on Solana. Black’s role in securing this investment has not been confirmed.",
+      "source": "https://www.totalis.trade/blogs/yc-500k-usdc",
+      "evidence": "https://x.com/totalistrading/status/2043812703408664865",
+      "sourceAccess": "Funding is dated by the company article’s original 13 April publication; the article also contains a later November product update.",
+      "metrics": [
+        {
+          "id": "totalis-yc-capital-2026-04-13",
+          "teamId": "totalis",
+          "teamName": "Totalis",
+          "entity": "Totalis",
+          "metricType": "capital_raised",
+          "amount": 500000,
+          "unit": "USD",
+          "periodType": "event",
+          "asOf": "2026-04-13",
+          "source": "https://www.totalis.trade/blogs/yc-500k-usdc",
+          "datePrecision": "publication",
+          "deduplicationKey": "totalis-yc-2026"
+        }
+      ],
+      "status": "documented"
+    },
+    {
+      "teamId": "totalis",
+      "id": "totalis-annual-solana-launch",
+      "date": "2026-05-25",
+      "publishedDate": "2026-05-25",
+      "category": "Product",
+      "title": "Launched parlays across prediction markets",
+      "summary": "Totalis launched a product combining prediction-market outcomes into a single trade. YC announced the launch and Black operators amplified it publicly.",
+      "source": "https://x.com/ycombinator/status/2058925304115286299",
+      "evidence": "https://www.ycombinator.com/companies/totalis",
+      "metrics": [],
+      "status": "documented"
+    }
+  ],
+  "events": [
+    {
+      "id": "miami",
+      "date": "2026-05-04",
+      "endDate": "2026-05-05",
+      "title": "Miami · Solana Accelerate",
+      "source": "https://x.com/SuperteamUSA/status/2051361318414831849",
+      "href": "#event-miami"
+    },
+    {
+      "id": "unchained",
+      "date": "2026-05-28",
+      "endDate": "2026-05-29",
+      "title": "Unchained Summit Vietnam",
+      "source": "https://x.com/UnchainedSummit/status/2060274323202740549",
+      "href": "#event-unchained"
+    },
+    {
+      "id": "conviction",
+      "date": "2026-08-14",
+      "endDate": null,
+      "title": "Conviction · Ho Chi Minh City",
+      "source": "https://www.conviction.vn/vi/agenda",
+      "href": "#event-conviction"
+    },
+    {
+      "id": "singapore",
+      "date": "2026-10-06",
+      "endDate": null,
+      "title": "Solana Summit Singapore",
+      "source": "https://luma.com/solana-summit-apac",
+      "href": "#event-singapore"
+    },
+    {
+      "id": "token2049",
+      "date": "2026-10-07",
+      "endDate": "2026-10-08",
+      "title": "TOKEN2049 Singapore",
+      "source": "https://x.com/SuperteamBlack/status/2107686289697030375",
+      "href": "#event-token2049"
+    },
+    {
+      "id": "india",
+      "date": "2026-11-02",
+      "endDate": null,
+      "title": "Solana Summit India",
+      "source": "https://www.youtube.com/watch?v=T3ytXsofY2g",
+      "href": "#event-india"
+    },
+    {
+      "id": "london",
+      "date": "2026-11-14",
+      "endDate": null,
+      "title": "London · Solana Breakpoint 26",
+      "source": "https://luma.com/zpm2ei66",
+      "href": "#event-london"
+    }
+  ],
+  "sourceReview": {
+    "earlyTimelinePages": [
+      {
+        "url": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F7ELAAIAAAATMjA3NDkyMDYzODUxMTUwNTg2NQgAAwAAAAIAAA",
+        "count": 12,
+        "oldest": "2026-06-10"
+      },
+      {
+        "url": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F6cLAAIAAAATMjA2NDU1OTE4NzMxNzk1MjUxMggAAwAAAAIAAA",
+        "count": 21,
+        "oldest": "2026-05-25"
+      },
+      {
+        "url": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F5ILAAIAAAATMjA1ODcwMTEyNzUyNTQ4Mjg5MQgAAwAAAAIAAA",
+        "count": 21,
+        "oldest": "2026-04-27"
+      },
+      {
+        "url": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F30LAAIAAAATMjA0ODc4NzY4MzY5NTI4ODcxNggAAwAAAAIAAA",
+        "count": 20,
+        "oldest": "2026-04-24"
+      },
+      {
+        "url": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F2kLAAIAAAATMjA0NzMzODc0MTI3OTM5MTc3MwgAAwAAAAIAAA",
+        "count": 2,
+        "oldest": null
+      },
+      {
+        "url": "https://www.nitter.gq/SuperteamBlack?cursor=DAAHCgABHX%2D1GEA%5F%5F2cLAAIAAAATMjA0NzMzMTg0NzU4NDIzMTg5NAgAAwAAAAIAAA",
+        "count": 1,
+        "oldest": null
+      }
+    ],
+    "notes": [
+      "Pagination reached the earliest available page, dated 23 April; this is not proof of no prior activity.",
+      "Original X links and decoded timestamps retained; mirror used for readable source text.",
+      "January–March company outcomes, unreported H1 activity and late November–December need further coverage.",
+      "Earlier current-cohort podcast appearances are context, not Black-produced media."
+    ]
+  }
+}

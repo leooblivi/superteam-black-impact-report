@@ -1,15 +1,27 @@
 # Continue here — Superteam Black Impact Report
 
-Revision 10, GitHub handoff prepared 1 December 2026. Report covers 1 July–25 November 2026.
+Annual edition in progress, reviewed 3 December 2026. Framework: 1 January–31 December 2026; year-to-date draft. The earlier July–November research is preserved as part of this edition.
 
 Live: https://superteam-black-impact-report.vercel.app/
-Repo: https://github.com/leooblivi/superteam-black-impact-report (private)
+Repo: https://github.com/leooblivi/superteam-black-impact-report (public)
 
 ## Run and validate
 
 Node 24, pnpm 10.19.0. pnpm install --frozen-lockfile; pnpm dev (port 3000); node scripts/verify-impact.mjs; pnpm build. No environment variables required. Next.js exports out/. See DEPLOYMENT.md for the existing Vercel project; do not create another one.
 
-## Current implementation
+## Annual edition
+
+- `app/annual-review.js`, `app/annual-data.json`, `app/annual-report.css`: 12-month overview with sourced entries, explicit gaps and an in-progress December. Hero, metadata, filters, footer, sources panel and charts use the annual scope.
+- `research/annual-additions.json`: 17 April–June Black original posts, 7 early partner announcements, 4 Frontier workshops and 2 Totalis milestones. `research/annual-report-evidence.md` records source provenance and gaps. 2026 totals currently include 65 wins, 58 metrics, 76 observed original posts, 19 dated support updates and 13 Index interviews.
+- `scripts/build-impact-data.mjs` delegates to `scripts/build-annual-data.mjs`, merging annual additions without reindexing existing win IDs. Update the additions JSON and rebuild; preserve all previously curated data. `scripts/verify-annual.mjs` checks month counts, cutoff dates and coverage labels.
+- Verified company funding is $6.5M across 3 events, including Totalis’s $500K April YC investment. Black’s fundraising contribution is separate. Payment volume remains $762.8M over July–October; trading stays cumulative snapshots. Do not call these closed full-year totals.
+- All 13 Index interviews are in the annual lineup. February appearances predate Black’s public launch and provide current-cohort company context. No archive exclusion for 2026 episodes.
+- Every team milestone, including entries in the annual timeline, has the Black contribution component. 29 have documented support context; 36 still need confirmation. Credible hiring and Titan Seeker support remain team-level confirmations.
+- User will send additional sources when available. January–March company outcomes, further H1 outcomes and late November–December remain incomplete. Empty months are source gaps, not zero activity.
+- The owner requested publication of the annual draft; deploy this implementation through main and verify the Vercel result. Existing localhost:3000 static preview serves `out/`; rebuild to refresh it.
+- Verification passed: production build, impact/attribution/annual checks, idempotent annual merge, preservation of all 63 original wins and 57 original metrics. Browser QA covered 12-month overview, February context, January source gap, May events/workshops, April city filter, 13-episode expansion, sources dialog, May perks, annual contribution cards and 390px layout. Mobile hero artwork was moved below both actions; calendar and chart stay within viewport (chart scrolls internally).
+
+## Earlier implementation reference
 
 - app/impact.js assembles the report. Hero50+STBvideos/50+supportannouncements were supplied by the owner; curated inventories contain13videos/12perkupdates.
 - app/impact-data.json:37teams,63datedwins,57metrics,59observed original STB posts. app/directories-data.json: mentors/catalog context.
@@ -22,6 +34,22 @@ Node 24, pnpm 10.19.0. pnpm install --frozen-lockfile; pnpm dev (port 3000); nod
 
 ## Evidence rules and pending items
 
+Contribution draft (3 December 2026): `app/black-contributions.json` and
+`app/black-contribution.js` add “How Black helped” to every city/team milestone.
+Owner-confirmed launch support, Titan's Seeker campaign and Credible's hire are
+labeled Program-confirmed, scoped to the team. Public amplification has source
+links. Never turn team context into causal credit for all financial/product wins.
+Spout fundraising details and other unconfirmed contributions remain pending.
+See `research/attribution-evidence.md` and `research/win-attribution-review.csv`.
+Validate with `node scripts/verify-attribution.mjs`; regenerate the review CSV with
+`node scripts/export-attribution.mjs` after changing the attribution JSON.
+Before annual expansion: 63 milestones reviewed, 28 had documented support context,
+35 awaited contribution confirmation, 15 distinct support actions. See the annual section for current counts. Production build,
+impact verification and attribution verification passed. Browser QA covered
+Credible in city and all three drawer milestones, Titan, Rekt, Spout public links,
+pending Arbital attribution, Escape to close, and 390px mobile wrapping. Local
+built preview runs at http://localhost:3000/; annual publication is requested; verify the production commit before reporting it live.
+
 Preserve dated original links. Do not invent wins, logos, views, attendance or monetary totals. AllPerps official logo pending. Pando=PandoInfinity, perk paused. Trepa discontinued service; retain status. City includes31teams with verified wins, directory all37.
 
 Funding,paymentvolume,cumulative trading counters,users andholders are distinct. Do not add them into one impact total. $1M+redeemed is cumulative as of24September. $2.368M is a modeled eligibility ceiling, not allocated/redeemed value. Research preserved in research/.
@@ -33,4 +61,4 @@ Build and verify-impact pass. Browser QA covered cityhover/click, native tweet e
 Use branches/PRs. Keep current Vercel project/domain. Never commit environment credentials or browser/authentication state. Historical handoff remains in the local checkpoint ZIPs; this file supersedes older handoff instructions.
 
 
-Git integration is now enabled: push to main to deploy through the existing Vercel project. Read DEPLOYMENT.md. The owner invited the requested collaborator; they must accept GitHub's invitation before cloning this private repo.
+Git integration is enabled: main deploys through the existing Vercel project. Read DEPLOYMENT.md. The repository is public and the existing sunnyteehee credentials have write access; do not change identities to publish.

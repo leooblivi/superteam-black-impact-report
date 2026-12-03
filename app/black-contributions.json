@@ -1,0 +1,620 @@
+{
+  "asOf": "2026-12-03",
+  "policy": "A support action is not a claim that Black caused the full financial or product outcome. Team-level actions stay explicitly scoped to the team. Availability of perks, membership and unrelated activity are not used as proof of support for a specific milestone.",
+  "actions": {
+    "rekt-launch-support": {
+      "id": "rekt-launch-support",
+      "teamId": "rekt",
+      "category": "Launch support",
+      "text": "Black helped Rekt with its launch.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "leaps-finance-launch-support": {
+      "id": "leaps-finance-launch-support",
+      "teamId": "leaps-finance",
+      "category": "Launch support",
+      "text": "Black helped Leaps Finance with its launch.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "flint-superis-labs-launch-support": {
+      "id": "flint-superis-labs-launch-support",
+      "teamId": "flint-superis-labs",
+      "category": "Launch support",
+      "text": "Black helped Flint / Superis Labs with its launch.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "one-arena-launch-support": {
+      "id": "one-arena-launch-support",
+      "teamId": "one-arena",
+      "category": "Launch support",
+      "text": "Black helped One Arena with its launch.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "jurassic-launch-support": {
+      "id": "jurassic-launch-support",
+      "teamId": "jurassic",
+      "category": "Launch support",
+      "text": "Black helped Jurassic with its launch.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "watch-fun-launch-support": {
+      "id": "watch-fun-launch-support",
+      "teamId": "watch-fun",
+      "category": "Launch support",
+      "text": "Black helped watch.fun with its launch.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "titan-seeker-support": {
+      "id": "titan-seeker-support",
+      "teamId": "titan-exchange",
+      "category": "Seeker campaign",
+      "text": "Black helped Titan launch its Seeker campaign.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "spout-beta-distribution": {
+      "id": "spout-beta-distribution",
+      "teamId": "spout",
+      "category": "Launch amplification",
+      "text": "Black shared Spout’s beta launch and explained its tokenized-stock borrowing product to the ecosystem.",
+      "basis": "public_source",
+      "scope": "team",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2092111329352126800",
+          "label": "Black’s beta launch post",
+          "date": "2026-08-25"
+        },
+        {
+          "url": "https://x.com/SuperteamBlack/status/2092279580031881308",
+          "label": "Black’s founder film",
+          "date": "2026-08-25"
+        }
+      ]
+    },
+    "archer-jupiter-distribution": {
+      "id": "archer-jupiter-distribution",
+      "teamId": "archer-exchange",
+      "category": "Launch amplification",
+      "text": "Black amplified Archer’s Jupiter integration and explained its orderbook pricing to the ecosystem.",
+      "basis": "public_source",
+      "scope": "milestone",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2092620480905884030",
+          "label": "Black’s integration post",
+          "date": "2026-08-26"
+        }
+      ]
+    },
+    "hawkfi-founder-visibility": {
+      "id": "hawkfi-founder-visibility",
+      "teamId": "hawkfi",
+      "category": "Founder visibility",
+      "text": "Black shared a founder feature on HawkFi’s automated liquidity strategies and operating snapshot.",
+      "basis": "public_source",
+      "scope": "team",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2093607495864557930",
+          "label": "Black’s founder feature",
+          "date": "2026-08-29"
+        }
+      ]
+    },
+    "neutral-founder-visibility": {
+      "id": "neutral-founder-visibility",
+      "teamId": "neutral-trade",
+      "category": "Founder visibility",
+      "text": "Black featured Derek and Neutral Trade’s approach to onchain investing in a founder film and shared his Index interview.",
+      "basis": "public_source",
+      "scope": "team",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2113140728117514727",
+          "label": "Black’s founder film",
+          "date": "2026-10-22"
+        },
+        {
+          "url": "https://x.com/SuperteamBlack/status/2093302240077320375",
+          "label": "Black’s Index feature",
+          "date": "2026-08-28"
+        }
+      ]
+    },
+    "melee-founder-visibility": {
+      "id": "melee-founder-visibility",
+      "teamId": "melee-markets",
+      "category": "Founder visibility",
+      "text": "Black published a founder film explaining Melee’s prediction-market format.",
+      "basis": "public_source",
+      "scope": "team",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2091052400115437810",
+          "label": "Black’s founder film",
+          "date": "2026-08-22"
+        }
+      ]
+    },
+    "star-founder-visibility": {
+      "id": "star-founder-visibility",
+      "teamId": "stardotfun",
+      "category": "Founder visibility",
+      "text": "Black featured STAR’s founder-pitch and fundraising format in a dedicated founder film.",
+      "basis": "public_source",
+      "scope": "team",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2103371592734847399",
+          "label": "Black’s founder film",
+          "date": "2026-09-25"
+        }
+      ]
+    },
+    "titan-founder-visibility": {
+      "id": "titan-founder-visibility",
+      "teamId": "titan-exchange",
+      "category": "Founder visibility",
+      "text": "Black worked with Titan’s founder to tell its aggregation story and shared Tim’s Index interview.",
+      "basis": "public_source",
+      "scope": "team",
+      "sources": [
+        {
+          "url": "https://x.com/SuperteamBlack/status/2101702825537577333",
+          "label": "Black’s founder story",
+          "date": "2026-09-20"
+        },
+        {
+          "url": "https://x.com/SuperteamBlack/status/2094669936220311941",
+          "label": "Black’s Index feature",
+          "date": "2026-09-01"
+        }
+      ]
+    },
+    "credible-hiring-support": {
+      "id": "credible-hiring-support",
+      "teamId": "credible-finance",
+      "category": "Hiring support",
+      "text": "Black helped Credible make a hire.",
+      "basis": "program_confirmation",
+      "scope": "team",
+      "sources": [],
+      "confirmedOn": "2026-12-03"
+    },
+    "totalis-launch-amplification": {
+      "id": "totalis-launch-amplification",
+      "teamId": "totalis",
+      "category": "Launch amplification",
+      "text": "Black operators Anh and Shek publicly shared Totalis’s Solana launch.",
+      "basis": "public_source",
+      "scope": "milestone",
+      "sources": [
+        {
+          "url": "https://x.com/SaigonButcher/status/2059059881702007013",
+          "label": "Anh’s launch post",
+          "date": "2026-05-25"
+        },
+        {
+          "url": "https://x.com/shek_dev/status/2059242527547633733",
+          "label": "Shek’s launch post",
+          "date": "2026-05-26"
+        }
+      ]
+    }
+  },
+  "wins": {
+    "arbital-win-1": {
+      "teamId": "arbital",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "arbital-win-0": {
+      "teamId": "arbital",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "archer-exchange-win-0": {
+      "teamId": "archer-exchange",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "archer-exchange-win-1": {
+      "teamId": "archer-exchange",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "archer-exchange-win-2": {
+      "teamId": "archer-exchange",
+      "actionIds": [
+        "archer-jupiter-distribution"
+      ],
+      "status": "documented"
+    },
+    "cesto-win-0": {
+      "teamId": "cesto",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "credible-finance-win-1": {
+      "teamId": "credible-finance",
+      "actionIds": [
+        "credible-hiring-support"
+      ],
+      "status": "documented",
+      "detailRequest": "Hiring support confirmed by the report owner. Role, hiring date and connection to a specific milestone remain unspecified."
+    },
+    "credible-finance-win-2": {
+      "teamId": "credible-finance",
+      "actionIds": [
+        "credible-hiring-support"
+      ],
+      "status": "documented",
+      "detailRequest": "Hiring support confirmed by the report owner. Role, hiring date and connection to a specific milestone remain unspecified."
+    },
+    "credible-finance-win-0": {
+      "teamId": "credible-finance",
+      "actionIds": [
+        "credible-hiring-support"
+      ],
+      "status": "documented",
+      "detailRequest": "Hiring support confirmed by the report owner. Role, hiring date and connection to a specific milestone remain unspecified."
+    },
+    "dabba-win-0": {
+      "teamId": "dabba",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "decal-win-0": {
+      "teamId": "decal",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "decal-win-1": {
+      "teamId": "decal",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "decal-win-2": {
+      "teamId": "decal",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "derpetual-win-0": {
+      "teamId": "derpetual",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "derpetual-win-1": {
+      "teamId": "derpetual",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "encifher-win-0": {
+      "teamId": "encifher",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "flint-superis-labs-win-0": {
+      "teamId": "flint-superis-labs",
+      "actionIds": [
+        "flint-superis-labs-launch-support"
+      ],
+      "status": "documented"
+    },
+    "flint-superis-labs-win-1": {
+      "teamId": "flint-superis-labs",
+      "actionIds": [
+        "flint-superis-labs-launch-support"
+      ],
+      "status": "documented"
+    },
+    "flint-superis-labs-win-2": {
+      "teamId": "flint-superis-labs",
+      "actionIds": [
+        "flint-superis-labs-launch-support"
+      ],
+      "status": "documented"
+    },
+    "hawkfi-win-1": {
+      "teamId": "hawkfi",
+      "actionIds": [
+        "hawkfi-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "hawkfi-win-0": {
+      "teamId": "hawkfi",
+      "actionIds": [
+        "hawkfi-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "jurassic-win-0": {
+      "teamId": "jurassic",
+      "actionIds": [
+        "jurassic-launch-support"
+      ],
+      "status": "documented"
+    },
+    "jurassic-win-1": {
+      "teamId": "jurassic",
+      "actionIds": [
+        "jurassic-launch-support"
+      ],
+      "status": "documented"
+    },
+    "jurassic-win-2": {
+      "teamId": "jurassic",
+      "actionIds": [
+        "jurassic-launch-support"
+      ],
+      "status": "documented"
+    },
+    "kormos-win-0": {
+      "teamId": "kormos",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "lavarage-win-1": {
+      "teamId": "lavarage",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "lavarage-win-0": {
+      "teamId": "lavarage",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "leaps-finance-win-1": {
+      "teamId": "leaps-finance",
+      "actionIds": [
+        "leaps-finance-launch-support"
+      ],
+      "status": "documented"
+    },
+    "leaps-finance-win-0": {
+      "teamId": "leaps-finance",
+      "actionIds": [
+        "leaps-finance-launch-support"
+      ],
+      "status": "documented"
+    },
+    "legion-win-0": {
+      "teamId": "legion",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "legion-win-1": {
+      "teamId": "legion",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "lootgo-win-0": {
+      "teamId": "lootgo",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "lootgo-win-1": {
+      "teamId": "lootgo",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "melee-markets-win-0": {
+      "teamId": "melee-markets",
+      "actionIds": [
+        "melee-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "melee-markets-win-1": {
+      "teamId": "melee-markets",
+      "actionIds": [
+        "melee-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "neutral-trade-win-1": {
+      "teamId": "neutral-trade",
+      "actionIds": [
+        "neutral-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "neutral-trade-win-0": {
+      "teamId": "neutral-trade",
+      "actionIds": [
+        "neutral-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "omnipair-win-1": {
+      "teamId": "omnipair",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "omnipair-win-0": {
+      "teamId": "omnipair",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "omnipair-win-2": {
+      "teamId": "omnipair",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "one-arena-win-1": {
+      "teamId": "one-arena",
+      "actionIds": [
+        "one-arena-launch-support"
+      ],
+      "status": "documented"
+    },
+    "one-arena-win-0": {
+      "teamId": "one-arena",
+      "actionIds": [
+        "one-arena-launch-support"
+      ],
+      "status": "documented"
+    },
+    "oro-win-1": {
+      "teamId": "oro",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "oro-win-0": {
+      "teamId": "oro",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "rekt-win-0": {
+      "teamId": "rekt",
+      "actionIds": [
+        "rekt-launch-support"
+      ],
+      "status": "documented"
+    },
+    "sagapad-win-0": {
+      "teamId": "sagapad",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "solomon-labs-win-0": {
+      "teamId": "solomon-labs",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "solomon-labs-win-2": {
+      "teamId": "solomon-labs",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "solomon-labs-win-1": {
+      "teamId": "solomon-labs",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "spout-win-0": {
+      "teamId": "spout",
+      "actionIds": [
+        "spout-beta-distribution"
+      ],
+      "status": "documented",
+      "detailRequest": "Confirm the fundraising assistance Black provided and which round it supported."
+    },
+    "spout-win-1": {
+      "teamId": "spout",
+      "actionIds": [
+        "spout-beta-distribution"
+      ],
+      "status": "documented",
+      "detailRequest": "Confirm the fundraising assistance Black provided and which round it supported."
+    },
+    "stardotfun-win-0": {
+      "teamId": "stardotfun",
+      "actionIds": [
+        "star-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "titan-exchange-win-2": {
+      "teamId": "titan-exchange",
+      "actionIds": [
+        "titan-seeker-support",
+        "titan-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "titan-exchange-win-1": {
+      "teamId": "titan-exchange",
+      "actionIds": [
+        "titan-seeker-support",
+        "titan-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "titan-exchange-win-0": {
+      "teamId": "titan-exchange",
+      "actionIds": [
+        "titan-seeker-support",
+        "titan-founder-visibility"
+      ],
+      "status": "documented"
+    },
+    "totalis-win-2": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "totalis-win-1": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "totalis-win-0": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "watch-fun-win-0": {
+      "teamId": "watch-fun",
+      "actionIds": [
+        "watch-fun-launch-support"
+      ],
+      "status": "documented"
+    },
+    "xitadel-win-0": {
+      "teamId": "xitadel",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "zynta-win-0": {
+      "teamId": "zynta",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "zynta-win-2": {
+      "teamId": "zynta",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "zynta-win-1": {
+      "teamId": "zynta",
+      "actionIds": [],
+      "status": "needs_confirmation"
+    },
+    "totalis-annual-yc-investment": {
+      "teamId": "totalis",
+      "actionIds": [],
+      "status": "needs_confirmation",
+      "detailRequest": "Investment preceded Black’s public launch. Do not infer fundraising assistance."
+    },
+    "totalis-annual-solana-launch": {
+      "teamId": "totalis",
+      "actionIds": [
+        "totalis-launch-amplification"
+      ],
+      "status": "documented"
+    }
+  }
+}
