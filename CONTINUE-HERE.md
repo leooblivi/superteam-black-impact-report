@@ -5,9 +5,9 @@ Annual edition in progress, reviewed 3 December 2026. Framework: 1 January–31 
 Live: https://superteam-black-impact-report.vercel.app/
 Repo: https://github.com/leooblivi/superteam-black-impact-report (public)
 
-## Consumer Day additions — 3 December 2026
+## Event additions — 3 December 2026
 
-Owner requested Hong Kong plus Abu Dhabi, then explicitly confirmed the December 2025 Abu Dhabi edition and deployment of all work. The event globe now contains 8 visible events across 7 cities, ordered December 2025–November 2026. Both use their official Luma artwork and original-source links. Hong Kong is dated 10 February 2026 and added to the February annual timeline; Abu Dhabi is visibly labeled Breakpoint 2025 and kept outside 2026 timeline totals. Evidence: `research/consumer-day-hk-abu-dhabi.md`. Unchained stays hidden. No attendance figures were inferred from Luma registrations.
+Owner requested Hong Kong plus Abu Dhabi, then explicitly confirmed the December 2025 Abu Dhabi edition and deployment of all work. The event globe now contains 8 visible events across 7 cities, ordered December 2025–November 2026. Hong Kong uses its official Luma artwork. The owner subsequently corrected Abu Dhabi to **Superteam Demo Day, 13 December 2025**; its card now uses the supplied Superteam/SuperteamBLKN/Shek posts and authentic Demo Day stage photos, replacing the unrelated Consumer Day listing/artwork. Hong Kong is dated 10 February 2026 and added to the February annual timeline; Abu Dhabi is visibly labeled Breakpoint 2025 and kept outside 2026 timeline totals. Evidence: `research/hong-kong-consumer-day-abu-dhabi-demo-day.md`. Unchained stays hidden. No attendance figures were inferred from Luma registrations. More runway for builders now uses the supplied provider lockups on dark perk-card panels and an eight-provider logo grid in place of the vault illustration.
 
 ## Owner-supplied perks logos — 3 December 2026
 

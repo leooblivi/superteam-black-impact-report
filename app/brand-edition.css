@@ -22,3 +22,9 @@
 .globe-event-photos.event-cover{grid-template-columns:1fr;max-width:400px}
 .globe-event-photos.event-cover>a{aspect-ratio:1}
 .globe-event-photos.event-cover img{height:auto;aspect-ratio:1;object-fit:contain;background:#fff}
+.runway-provider-art{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:#41443f;border:1px solid #41443f;margin-top:34px}
+.runway-provider-tile{display:flex;align-items:center;justify-content:center;min-width:0;min-height:65px;background:#111;color:#f2f3ed;padding:15px 18px}
+.runway-provider-tile .brand-symbol{height:31px;max-width:145px}
+.new-perks .new-perk-grid article>.perk-provider-lockup{display:flex;align-items:center;justify-content:center;background:#111;min-height:110px;margin:20px 0 16px;padding:20px}
+.new-perks .new-perk-grid .perk-provider-lockup .partner-logo{color:#f2f3ed;height:54px;min-height:54px;max-width:210px;width:100%}
+@media(max-width:650px){.runway-provider-tile{padding:12px;min-height:60px}.new-perks .new-perk-grid article>.perk-provider-lockup{min-height:100px}}
