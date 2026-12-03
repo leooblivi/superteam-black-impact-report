@@ -1,5 +1,16 @@
 # Local report revision — 3 December 2026
 
+## Release update — two-step podcast selection and hero navigation
+
+Supersedes the autoplay behavior described below. Playlist row click now selects a record and shows its sleeve/cover without creating an iframe. The large play button on the left starts playback. Switching rows removes the previous player and returns to cover mode. Browser verified Oro selection (zero iframe), explicit play (correct Mvhc7TYqq4k embed), then Legion selection (player removed).
+
+Hero removed the secondary 2026 / Annual Impact Report duration line. Added four section links: Listen to The Index (#podcast), Explore perks (#perks), Our events (#irl), Founder stories (#media). All targets verified. Alternating plain/collage title stays.
+
+Merged upstream 3560a08 timeline work: Wins City Timeline now shares month/search/activity filters. Preserved upstream files rather than replacing them with the earlier independent Updates month state. Duplicate team-name removal and provider contrast fix remain.
+
+User requested production release of this complete revision. Git integration on main deploys the existing project/domain. Backup: parent backups/podcast-hero-release-dec3.zip. Do not treat earlier local-only wording as the current release status; verify latest main SHA/deployment when continuing.
+
+
 ## Latest update — alternating logo typography and vinyl podcast library
 
 Local changes after production 0128344; NOT pushed/deployed. Includes the pending city/header/provider revisions below.
