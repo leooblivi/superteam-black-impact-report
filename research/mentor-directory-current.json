@@ -1,0 +1,412 @@
+{
+  "reviewed": "2026-12-03",
+  "source": "https://app.notion.com/p/3621b9df1f2480bca937f96a43355fab",
+  "dataSource": "collection://3117a47f-c461-4bb5-8847-ca39047805d0",
+  "sourceRows": 41,
+  "excludedCoreTeamRows": 5,
+  "mentors": [
+    {
+      "source": "https://app.notion.com/p/4131b9df1f2481d3bbdfeff2329d6269",
+      "directoryName": "Chris - CD Security",
+      "category": "Security",
+      "expertise": [
+        "Security"
+      ],
+      "x": "https://x.com/chrisdior777",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/4091b9df1f2481d789d8f5c8530c0298",
+      "directoryName": "Pranav Pandya - Superscrypt",
+      "category": "Fundraising",
+      "expertise": [
+        "Fundraising",
+        "Scaling",
+        "Strategy"
+      ],
+      "x": "https://x.com/0xPranav",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/4061b9df1f248068a585ea361fdd5c04",
+      "directoryName": "Alan - AWS",
+      "category": "Infra",
+      "expertise": [],
+      "x": "https://x.com/alanawsweb3",
+      "linkedIn": "https://www.linkedin.com/in/alan-chen-1328b3199"
+    },
+    {
+      "source": "https://app.notion.com/p/4011b9df1f248064a8f3d22dc981fcbf",
+      "directoryName": "Jose - MetaDAO",
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Fundraising"
+      ],
+      "x": "https://x.com/lbolord",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/3951b9df1f2480648b4bc50bcf3fccbb",
+      "directoryName": "Lachlan Breakey - Kosmos Ventures",
+      "category": "Fundraising",
+      "expertise": [
+        "Token launch",
+        "Strategy",
+        "Fundraising"
+      ],
+      "x": "https://x.com/BreakeyLachlan",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/ac2e7decedd845839084c2415c148370",
+      "directoryName": "Trey Christensen - Exo Technologies",
+      "category": "Infra",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Infra"
+      ],
+      "x": "https://x.com/TreyTri",
+      "linkedIn": "https://www.linkedin.com/in/treytri/"
+    },
+    {
+      "source": "https://app.notion.com/p/cae9d2e5dc70426b95c2e431539ab43a",
+      "directoryName": "Tommy Johnson - Exo Technologies",
+      "category": "Infra",
+      "expertise": [
+        "Infra",
+        "Engineering"
+      ],
+      "x": "https://x.com/tomjohn1028",
+      "linkedIn": "https://www.linkedin.com/in/andrewtommyjohnson/"
+    },
+    {
+      "source": "https://app.notion.com/p/a6263944409844aaa28b665110d30529",
+      "directoryName": "Taylor Johnson - Exo Technologies",
+      "category": "Developer Support",
+      "expertise": [
+        "Infra",
+        "Engineering",
+        "Developer"
+      ],
+      "x": "https://x.com/NFTtaylor",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/94fedc89fe3d49ec902c14ab17a7d520",
+      "directoryName": "Akshay - Seeker",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Marketing"
+      ],
+      "x": "https://x.com/0x_Diablo",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/76c2e4beb48a4e9880d1530691703105",
+      "directoryName": "Kevin - Uniblock",
+      "category": "Infra",
+      "expertise": [],
+      "x": "https://x.com/kevgcallahan",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/8e0b18bee59c49a193df07a8f60335cb",
+      "directoryName": "Aditi - Para",
+      "category": "Infra",
+      "expertise": [
+        "Infra"
+      ],
+      "x": "https://x.com/adeets_22",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/54b0c384e91c4eb18ec15dce85e425c6",
+      "directoryName": "Alex - Bonk Advisory",
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Scaling",
+        "Fundraising"
+      ],
+      "x": "https://x.com/alexhall3",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/0e64d037078a4931917f7798b0258646",
+      "directoryName": "Kieran - Bonk Advisory",
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Marketing",
+        "Fundraising"
+      ],
+      "x": "https://x.com/whatsallthiss",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/2064597cc5614569aede3658650d4820",
+      "directoryName": "Mista - MetaDAO",
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Community",
+        "Fundraising"
+      ],
+      "x": "https://x.com/0xMista",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/7806cd1906634d6e8eafa5a659d1fa48",
+      "directoryName": "Phil - Airfoil",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Design"
+      ],
+      "x": "https://x.com/philhedayatnia",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/71fed4d7ac6c451db0cd0c704f5c3528",
+      "directoryName": "Seraphim",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Strategy"
+      ],
+      "x": "https://x.com/MacroMate8",
+      "linkedIn": "https://www.linkedin.com/in/6winged/"
+    },
+    {
+      "source": "https://app.notion.com/p/2151931b8a49453aaaf2c40d5e14481e",
+      "directoryName": "Oliver - Zellic",
+      "category": "Security",
+      "expertise": [
+        "Security"
+      ],
+      "x": null,
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/d779d22cfd0f4390bbd0ea2efb5b3d6a",
+      "directoryName": "Tuomas Holmberg",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Strategy"
+      ],
+      "x": "https://x.com/TuomHolmberg",
+      "linkedIn": "https://www.linkedin.com/in/tuomas-holmberg-85480a/"
+    },
+    {
+      "source": "https://app.notion.com/p/1c97fdcb0a5c495abb4773cca0045b5f",
+      "directoryName": "Dean - Blue Shift",
+      "category": "Developer Support",
+      "expertise": [
+        "Dev shop",
+        "Language maxi"
+      ],
+      "x": "https://x.com/deanmlittle",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/e9664273a9a1400c9bd24f6b9a9eb6f1",
+      "directoryName": "Leo - Blueshift",
+      "category": "Developer Support",
+      "expertise": [
+        "Dev shop",
+        "Developer",
+        "Educator"
+      ],
+      "x": "https://x.com/L0STE_",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/c60a956af16740c49f9e11eac3ff64d3",
+      "directoryName": "Garrett — Squads / Altitude",
+      "category": "Payments",
+      "expertise": [
+        "Payment",
+        "Podcast"
+      ],
+      "x": "https://x.com/GarrettHarper_",
+      "linkedIn": "https://www.linkedin.com/in/garrett-harper-84989670/"
+    },
+    {
+      "source": "https://app.notion.com/p/f088c320ea9e4cd39e88b1a94f698c85",
+      "directoryName": "Sebastian - Adevar Labs",
+      "category": "Security",
+      "expertise": [
+        "Infra",
+        "Security"
+      ],
+      "x": "https://x.com/banescusebi",
+      "linkedIn": "https://www.linkedin.com/in/sebastianbanescu/"
+    },
+    {
+      "source": "https://app.notion.com/p/0da19d3a605e4a1595eb67ea29e188d1",
+      "directoryName": "Chase Barker",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Scaling",
+        "Engineering"
+      ],
+      "x": "https://x.com/therealchaseeb",
+      "linkedIn": "https://www.linkedin.com/in/chase-barker-8a8b5857/"
+    },
+    {
+      "source": "https://app.notion.com/p/c02d129ed20d49289b744e4856986631",
+      "directoryName": "Pranave - Meteora",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Bedrock"
+      ],
+      "x": "https://x.com/pranave",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/2a6780ba785b454c843b456ad521949a",
+      "directoryName": "Jack - The Sense",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Video",
+        "Media"
+      ],
+      "x": "https://x.com/jackfrostt1221",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/721413ef4ee2442184b306b4b7243fae",
+      "directoryName": "Malcolm - Meteora",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Community"
+      ],
+      "x": "https://x.com/0x_Malc",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/86343a371ec741658d15f07aae005e76",
+      "directoryName": "Kash Dhanda - Jupiter",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Payment",
+        "Podcast",
+        "AMA"
+      ],
+      "x": "https://x.com/kashdhanda",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/d48f3709a6a94e0d8a0a54a1af3737cf",
+      "directoryName": "Anushka - REAP",
+      "category": "Payments",
+      "expertise": [
+        "Payment",
+        "Marketing"
+      ],
+      "x": null,
+      "linkedIn": "https://www.linkedin.com/in/anushkachaudhuri/"
+    },
+    {
+      "source": "https://app.notion.com/p/ac017897dcc143cc91aa2d688036f6a5",
+      "directoryName": "Steve -  Triton One",
+      "category": "Infra",
+      "expertise": [
+        "Infra",
+        "Podcast",
+        "Scaling"
+      ],
+      "x": "https://x.com/SteveCleanBrook",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/5423b0c5207b4119918ea250111ec889",
+      "directoryName": "Mert M - Helius",
+      "category": "Infra",
+      "expertise": [
+        "Infra",
+        "Podcast"
+      ],
+      "x": "https://x.com/mert",
+      "linkedIn": "https://www.linkedin.com/in/mertmumtaz/"
+    },
+    {
+      "source": "https://app.notion.com/p/7a79984cbe8c4e9581b9f86e16726633",
+      "directoryName": "Marc L - Outlaw",
+      "category": "Legal and Market Making",
+      "expertise": [
+        "Legal",
+        "Token launch"
+      ],
+      "x": "https://x.com/S0litude_0L",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/11f1646b5b0a427bb95cdb6f617412ab",
+      "directoryName": "Valeryi - Humandone",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Design"
+      ],
+      "x": "https://x.com/vysotski_v",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/eb64ebd4b64447d0bbf7a30d1dd48c17",
+      "directoryName": "Azat - Klipz",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Design"
+      ],
+      "x": "https://x.com/azatsol",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/6aa3b87d54644ba8ab09c215bc1c532b",
+      "directoryName": "Socrates - Early Edge",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Marketing",
+        "Strategy"
+      ],
+      "x": "https://x.com/anayishere",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/336c3d3064ed4927a1521dd9004e0d5e",
+      "directoryName": "Matthew Osofisan - Solana Fndn",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Product marketing"
+      ],
+      "x": "https://x.com/yo_itsmatt",
+      "linkedIn": null
+    },
+    {
+      "source": "https://app.notion.com/p/307fefcee3bb4eb1b104efef3b1cf88d",
+      "directoryName": "Tushar - Little Unusual",
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Video",
+        "Media"
+      ],
+      "x": "https://x.com/tusharsinhaji",
+      "linkedIn": null
+    }
+  ]
+}

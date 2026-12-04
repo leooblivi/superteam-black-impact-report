@@ -1,31 +1,62 @@
 {
   "mentorSource": "https://app.notion.com/p/3621b9df1f2480bca937f96a43355fab",
-  "mentorTotal": 40,
+  "mentorTotal": 36,
   "mentors": [
     {
-      "id": "chase-barker",
-      "name": "Chase Barker",
-      "role": "Founder Ecosystem Growth",
-      "org": "Solana",
-      "source": "https://app.notion.com/p/0da19d3a605e4a1595eb67ea29e188d1?pvs=204",
-      "x": "https://x.com/therealchaseeb",
-      "portrait": "/mentor-portraits/chase-barker.img",
+      "id": "chris-dior",
+      "name": "Chris Dior",
+      "role": "Co-founder",
+      "org": "CD Security",
+      "portrait": "/mentor-portraits/chris-dior.webp",
+      "source": "https://app.notion.com/p/4131b9df1f2481d3bbdfeff2329d6269",
+      "x": "https://x.com/chrisdior777",
+      "linkedIn": null,
+      "category": "Security",
       "expertise": [
-        "Growth",
-        "Scaling",
-        "Engineering"
+        "Security"
       ]
     },
     {
-      "id": "matthew-osofisan",
-      "name": "Matthew Osofisan",
-      "role": "Head of Product Marketing",
-      "org": "Solana Foundation",
-      "source": "https://app.notion.com/p/336c3d3064ed4927a1521dd9004e0d5e?pvs=204",
-      "x": "https://x.com/yo_itsmatt",
-      "portrait": "/mentor-portraits/matthew-osofisan.img",
+      "id": "pranav-pandya",
+      "name": "Pranav Pandya",
+      "role": "Investment Principal",
+      "org": "Superscrypt",
+      "source": "https://app.notion.com/p/4091b9df1f2481d789d8f5c8530c0298",
+      "x": "https://x.com/0xPranav",
+      "portrait": "/mentor-portraits/pranav-pandya.img",
       "expertise": [
-        "Product marketing"
+        "Fundraising",
+        "Scaling",
+        "Strategy"
+      ],
+      "linkedIn": null,
+      "category": "Fundraising"
+    },
+    {
+      "id": "alan",
+      "name": "Alan",
+      "role": "Web3 Business Development",
+      "org": "AWS",
+      "source": "https://app.notion.com/p/4061b9df1f248068a585ea361fdd5c04",
+      "x": "https://x.com/alanawsweb3",
+      "portrait": "/mentor-portraits/alan.img",
+      "linkedIn": "https://www.linkedin.com/in/alan-chen-1328b3199",
+      "category": "Infra",
+      "expertise": []
+    },
+    {
+      "id": "jose",
+      "name": "Jose",
+      "role": "Head of Crypto ICOs",
+      "org": "MetaDAO",
+      "portrait": "/mentor-portraits/jose.webp",
+      "source": "https://app.notion.com/p/4011b9df1f248064a8f3d22dc981fcbf",
+      "x": "https://x.com/lbolord",
+      "linkedIn": null,
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Fundraising"
       ]
     },
     {
@@ -33,49 +64,169 @@
       "name": "Lachlan Breakey",
       "role": "Managing Partner",
       "org": "Kosmos Ventures",
-      "source": "https://app.notion.com/p/3951b9df1f2480648b4bc50bcf3fccbb?pvs=204",
+      "source": "https://app.notion.com/p/3951b9df1f2480648b4bc50bcf3fccbb",
       "x": "https://x.com/BreakeyLachlan",
       "portrait": "/mentor-portraits/lachlan-breakey.img",
       "expertise": [
         "Token launch",
         "Strategy",
         "Fundraising"
-      ]
+      ],
+      "linkedIn": null,
+      "category": "Fundraising"
     },
     {
-      "id": "alan",
-      "name": "Alan",
-      "role": "Web3 Business Development",
-      "org": "AWS",
-      "source": "https://app.notion.com/p/4061b9df1f248068a585ea361fdd5c04?pvs=204",
-      "x": "https://x.com/alanawsweb3?s=11&t=t2gbCeGq-3C6MK2lsCxmHg",
-      "portrait": "/mentor-portraits/alan.img"
-    },
-    {
-      "id": "pranav-pandya",
-      "name": "Pranav Pandya",
-      "role": "Investment Principal",
-      "org": "Superscrypt",
-      "source": "https://app.notion.com/p/4091b9df1f2481d789d8f5c8530c0298?pvs=204",
-      "x": "https://x.com/0xPranav",
-      "portrait": "/mentor-portraits/pranav-pandya.img",
+      "id": "trey-christensen",
+      "name": "Trey Christensen",
+      "role": "Head of Growth",
+      "org": "Exo Technologies",
+      "portrait": "/mentor-portraits/trey-christensen.webp",
+      "source": "https://app.notion.com/p/ac2e7decedd845839084c2415c148370",
+      "x": "https://x.com/TreyTri",
+      "linkedIn": "https://www.linkedin.com/in/treytri/",
+      "category": "Infra",
       "expertise": [
-        "Fundraising",
-        "Scaling",
-        "Strategy"
+        "Growth",
+        "Strategy",
+        "Infra"
       ]
     },
     {
-      "id": "mert",
-      "name": "Mert",
-      "role": "Co-founder & CEO",
-      "org": "Helius",
-      "source": "https://app.notion.com/p/5423b0c5207b4119918ea250111ec889?pvs=204",
-      "x": "https://x.com/mert",
-      "portrait": "/mentor-portraits/mert.img",
+      "id": "tommy-johnson",
+      "name": "Tommy Johnson",
+      "role": "Protocol Engineering",
+      "org": "Exo Technologies",
+      "portrait": "/mentor-portraits/tommy-johnson.webp",
+      "source": "https://app.notion.com/p/cae9d2e5dc70426b95c2e431539ab43a",
+      "x": "https://x.com/tomjohn1028",
+      "linkedIn": "https://www.linkedin.com/in/andrewtommyjohnson/",
+      "category": "Infra",
       "expertise": [
         "Infra",
-        "Podcast"
+        "Engineering"
+      ]
+    },
+    {
+      "id": "taylor-johnson",
+      "name": "Taylor Johnson",
+      "role": "Product Architecture",
+      "org": "Exo Technologies",
+      "portrait": "/mentor-portraits/taylor-johnson.webp",
+      "source": "https://app.notion.com/p/a6263944409844aaa28b665110d30529",
+      "x": "https://x.com/NFTtaylor",
+      "linkedIn": null,
+      "category": "Developer Support",
+      "expertise": [
+        "Infra",
+        "Engineering",
+        "Developer"
+      ]
+    },
+    {
+      "id": "akshay",
+      "name": "Akshay",
+      "role": "BD & Ecosystem Lead",
+      "org": "Solana Mobile / Seeker",
+      "portrait": "/mentor-portraits/akshay.webp",
+      "source": "https://app.notion.com/p/94fedc89fe3d49ec902c14ab17a7d520",
+      "x": "https://x.com/0x_Diablo",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Marketing"
+      ]
+    },
+    {
+      "id": "kevin-callahan",
+      "name": "Kevin Callahan",
+      "role": "Co-founder & CEO",
+      "org": "Uniblock",
+      "portrait": "/mentor-portraits/kevin-callahan.webp",
+      "source": "https://app.notion.com/p/76c2e4beb48a4e9880d1530691703105",
+      "x": "https://x.com/kevgcallahan",
+      "linkedIn": null,
+      "category": "Infra",
+      "expertise": []
+    },
+    {
+      "id": "aditi-sriram",
+      "name": "Aditi Sriram",
+      "role": "COO",
+      "org": "Para",
+      "portrait": "/mentor-portraits/aditi-sriram.webp",
+      "source": "https://app.notion.com/p/8e0b18bee59c49a193df07a8f60335cb",
+      "x": "https://x.com/adeets_22",
+      "linkedIn": null,
+      "category": "Infra",
+      "expertise": [
+        "Infra"
+      ]
+    },
+    {
+      "id": "alex-bonk-advisory",
+      "name": "Alex",
+      "role": "Founder Advisory",
+      "org": "Bonk Advisory",
+      "portrait": "/mentor-portraits/alex-bonk-advisory.webp",
+      "source": "https://app.notion.com/p/54b0c384e91c4eb18ec15dce85e425c6",
+      "x": "https://x.com/alexhall3",
+      "linkedIn": null,
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Scaling",
+        "Fundraising"
+      ]
+    },
+    {
+      "id": "kieran",
+      "name": "Kieran",
+      "role": "Startup Advisor",
+      "org": "Bonk Advisory",
+      "portrait": "/mentor-portraits/kieran.webp",
+      "source": "https://app.notion.com/p/0e64d037078a4931917f7798b0258646",
+      "x": "https://x.com/whatsallthiss",
+      "linkedIn": null,
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Marketing",
+        "Fundraising"
+      ]
+    },
+    {
+      "id": "mista",
+      "name": "Mista",
+      "role": "BD Lead",
+      "org": "MetaDAO",
+      "portrait": "/mentor-portraits/mista.webp",
+      "source": "https://app.notion.com/p/2064597cc5614569aede3658650d4820",
+      "x": "https://x.com/0xMista",
+      "linkedIn": null,
+      "category": "Fundraising",
+      "expertise": [
+        "Growth",
+        "Strategy",
+        "Community",
+        "Fundraising"
+      ]
+    },
+    {
+      "id": "phil-airfoil",
+      "name": "Phil",
+      "role": "Co-founder",
+      "org": "Airfoil",
+      "portrait": "/mentor-portraits/phil-airfoil.webp",
+      "source": "https://app.notion.com/p/7806cd1906634d6e8eafa5a659d1fa48",
+      "x": "https://x.com/philhedayatnia",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Design"
       ]
     },
     {
@@ -83,52 +234,28 @@
       "name": "Seraphim",
       "role": "Special Situations / Risk",
       "org": "Solana Foundation",
-      "source": "https://app.notion.com/p/71fed4d7ac6c451db0cd0c704f5c3528?pvs=204",
+      "source": "https://app.notion.com/p/71fed4d7ac6c451db0cd0c704f5c3528",
       "x": "https://x.com/MacroMate8",
       "portrait": "/mentor-portraits/seraphim.img",
       "expertise": [
         "Growth",
         "Strategy"
-      ]
+      ],
+      "linkedIn": "https://www.linkedin.com/in/6winged/",
+      "category": "Marketing and Growth"
     },
     {
-      "id": "malcolm",
-      "name": "Malcolm",
-      "role": "Business Development / LP Army",
-      "org": "Meteora",
-      "source": "https://app.notion.com/p/721413ef4ee2442184b306b4b7243fae?pvs=204",
-      "x": "https://x.com/0x_Malc",
-      "portrait": "/mentor-portraits/malcolm.img",
+      "id": "oliver-murray",
+      "name": "Oliver Murray",
+      "role": "Sales & Business Development",
+      "org": "Zellic",
+      "portrait": "/mentor-portraits/oliver-murray.webp",
+      "source": "https://app.notion.com/p/2151931b8a49453aaaf2c40d5e14481e",
+      "x": null,
+      "linkedIn": null,
+      "category": "Security",
       "expertise": [
-        "Growth",
-        "Community"
-      ]
-    },
-    {
-      "id": "marc-l",
-      "name": "Marc L",
-      "role": "Co-founder / Attorney",
-      "org": "Outlaw",
-      "source": "https://app.notion.com/p/7a79984cbe8c4e9581b9f86e16726633?pvs=204",
-      "x": "https://x.com/S0litude_0L",
-      "portrait": "/mentor-portraits/marc-l.img",
-      "expertise": [
-        "Legal",
-        "Token launch"
-      ]
-    },
-    {
-      "id": "kash-dhanda",
-      "name": "Kash Dhanda",
-      "role": "COO",
-      "org": "Jupiter",
-      "source": "https://app.notion.com/p/86343a371ec741658d15f07aae005e76?pvs=204",
-      "x": "https://x.com/kashdhanda",
-      "portrait": "/mentor-portraits/kash-dhanda.img",
-      "expertise": [
-        "Payment",
-        "Podcast",
-        "AMA"
+        "Security"
       ]
     },
     {
@@ -136,12 +263,29 @@
       "name": "Tuomas Holmberg",
       "role": "Founder & CEO",
       "org": "Collector Crypt",
-      "source": "https://app.notion.com/p/d779d22cfd0f4390bbd0ea2efb5b3d6a?pvs=204",
+      "source": "https://app.notion.com/p/d779d22cfd0f4390bbd0ea2efb5b3d6a",
       "x": "https://x.com/TuomHolmberg",
       "portrait": "/mentor-portraits/tuomas-holmberg.img",
       "expertise": [
         "Growth",
         "Strategy"
+      ],
+      "linkedIn": "https://www.linkedin.com/in/tuomas-holmberg-85480a/",
+      "category": "Marketing and Growth"
+    },
+    {
+      "id": "dean-blueshift",
+      "name": "Dean",
+      "role": "Founder",
+      "org": "Blueshift",
+      "portrait": "/mentor-portraits/dean-blueshift.webp",
+      "source": "https://app.notion.com/p/1c97fdcb0a5c495abb4773cca0045b5f",
+      "x": "https://x.com/deanmlittle",
+      "linkedIn": null,
+      "category": "Developer Support",
+      "expertise": [
+        "Dev shop",
+        "Language maxi"
       ]
     },
     {
@@ -149,13 +293,260 @@
       "name": "Leonardo",
       "role": "Co-founder / Anchor Contributor",
       "org": "Blueshift",
-      "source": "https://app.notion.com/p/e9664273a9a1400c9bd24f6b9a9eb6f1?pvs=204",
+      "source": "https://app.notion.com/p/e9664273a9a1400c9bd24f6b9a9eb6f1",
       "x": "https://x.com/L0STE_",
       "portrait": "/mentor-portraits/leonardo.img",
       "expertise": [
         "Dev shop",
         "Developer",
         "Educator"
+      ],
+      "linkedIn": null,
+      "category": "Developer Support"
+    },
+    {
+      "id": "garrett",
+      "name": "Garrett",
+      "role": "Head of Partnerships",
+      "org": "Squads / Altitude",
+      "portrait": "/mentor-portraits/garrett.webp",
+      "source": "https://app.notion.com/p/c60a956af16740c49f9e11eac3ff64d3",
+      "x": "https://x.com/GarrettHarper_",
+      "linkedIn": "https://www.linkedin.com/in/garrett-harper-84989670/",
+      "category": "Payments",
+      "expertise": [
+        "Payment",
+        "Podcast"
+      ]
+    },
+    {
+      "id": "sebastian",
+      "name": "Sebastian",
+      "role": "Founder & CEO",
+      "org": "Adevar Labs",
+      "portrait": "/mentor-portraits/sebastian.webp",
+      "source": "https://app.notion.com/p/f088c320ea9e4cd39e88b1a94f698c85",
+      "x": "https://x.com/banescusebi",
+      "linkedIn": "https://www.linkedin.com/in/sebastianbanescu/",
+      "category": "Security",
+      "expertise": [
+        "Infra",
+        "Security"
+      ]
+    },
+    {
+      "id": "chase-barker",
+      "name": "Chase Barker",
+      "role": "Founder Ecosystem Growth",
+      "org": "Solana",
+      "source": "https://app.notion.com/p/0da19d3a605e4a1595eb67ea29e188d1",
+      "x": "https://x.com/therealchaseeb",
+      "portrait": "/mentor-portraits/chase-barker.img",
+      "expertise": [
+        "Growth",
+        "Scaling",
+        "Engineering"
+      ],
+      "linkedIn": "https://www.linkedin.com/in/chase-barker-8a8b5857/",
+      "category": "Marketing and Growth"
+    },
+    {
+      "id": "pranave",
+      "name": "Pranave",
+      "role": "Investor Relations",
+      "org": "Meteora",
+      "portrait": "/mentor-portraits/pranave.webp",
+      "source": "https://app.notion.com/p/c02d129ed20d49289b744e4856986631",
+      "x": "https://x.com/pranave",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Bedrock"
+      ]
+    },
+    {
+      "id": "jack-the-sense",
+      "name": "Jack",
+      "role": "Creative Director & Co-founder",
+      "org": "The Sense",
+      "portrait": "/mentor-portraits/jack-the-sense.webp",
+      "source": "https://app.notion.com/p/2a6780ba785b454c843b456ad521949a",
+      "x": "https://x.com/jackfrostt1221",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Video",
+        "Media"
+      ]
+    },
+    {
+      "id": "malcolm",
+      "name": "Malcolm",
+      "role": "Business Development / LP Army",
+      "org": "Meteora",
+      "source": "https://app.notion.com/p/721413ef4ee2442184b306b4b7243fae",
+      "x": "https://x.com/0x_Malc",
+      "portrait": "/mentor-portraits/malcolm.img",
+      "expertise": [
+        "Growth",
+        "Community"
+      ],
+      "linkedIn": null,
+      "category": "Marketing and Growth"
+    },
+    {
+      "id": "kash-dhanda",
+      "name": "Kash Dhanda",
+      "role": "COO",
+      "org": "Jupiter",
+      "source": "https://app.notion.com/p/86343a371ec741658d15f07aae005e76",
+      "x": "https://x.com/kashdhanda",
+      "portrait": "/mentor-portraits/kash-dhanda.img",
+      "expertise": [
+        "Payment",
+        "Podcast",
+        "AMA"
+      ],
+      "linkedIn": null,
+      "category": "Marketing and Growth"
+    },
+    {
+      "id": "anushka-chaudhuri",
+      "name": "Anushka Chaudhuri",
+      "role": "Product & Growth Marketing Lead",
+      "org": "Reap",
+      "portrait": "/mentor-portraits/anushka-chaudhuri.webp",
+      "source": "https://app.notion.com/p/d48f3709a6a94e0d8a0a54a1af3737cf",
+      "x": null,
+      "linkedIn": "https://www.linkedin.com/in/anushkachaudhuri/",
+      "category": "Payments",
+      "expertise": [
+        "Payment",
+        "Marketing"
+      ]
+    },
+    {
+      "id": "steve-triton",
+      "name": "Steve",
+      "role": "Business Development / Chief Vibes Officer",
+      "org": "Triton One",
+      "portrait": "/mentor-portraits/steve-triton.webp",
+      "source": "https://app.notion.com/p/ac017897dcc143cc91aa2d688036f6a5",
+      "x": "https://x.com/SteveCleanBrook",
+      "linkedIn": null,
+      "category": "Infra",
+      "expertise": [
+        "Infra",
+        "Podcast",
+        "Scaling"
+      ]
+    },
+    {
+      "id": "mert",
+      "name": "Mert",
+      "role": "Co-founder & CEO",
+      "org": "Helius",
+      "source": "https://app.notion.com/p/5423b0c5207b4119918ea250111ec889",
+      "x": "https://x.com/mert",
+      "portrait": "/mentor-portraits/mert.img",
+      "expertise": [
+        "Infra",
+        "Podcast"
+      ],
+      "linkedIn": "https://www.linkedin.com/in/mertmumtaz/",
+      "category": "Infra"
+    },
+    {
+      "id": "marc-l",
+      "name": "Marc L",
+      "role": "Co-founder / Attorney",
+      "org": "Outlaw",
+      "source": "https://app.notion.com/p/7a79984cbe8c4e9581b9f86e16726633",
+      "x": "https://x.com/S0litude_0L",
+      "portrait": "/mentor-portraits/marc-l.img",
+      "expertise": [
+        "Legal",
+        "Token launch"
+      ],
+      "linkedIn": null,
+      "category": "Legal and Market Making"
+    },
+    {
+      "id": "valeryi",
+      "name": "Valeryi",
+      "role": "Founder",
+      "org": "Humandone",
+      "portrait": "/mentor-portraits/valeryi.webp",
+      "source": "https://app.notion.com/p/11f1646b5b0a427bb95cdb6f617412ab",
+      "x": "https://x.com/vysotski_v",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Design"
+      ]
+    },
+    {
+      "id": "azat",
+      "name": "Azat",
+      "role": "Founder",
+      "org": "Klipz",
+      "portrait": "/mentor-portraits/azat.webp",
+      "source": "https://app.notion.com/p/eb64ebd4b64447d0bbf7a30d1dd48c17",
+      "x": "https://x.com/azatsol",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Design"
+      ]
+    },
+    {
+      "id": "socrates",
+      "name": "Socrates",
+      "role": "Founder",
+      "org": "EarlyEdge",
+      "portrait": "/mentor-portraits/socrates.webp",
+      "source": "https://app.notion.com/p/6aa3b87d54644ba8ab09c215bc1c532b",
+      "x": "https://x.com/anayishere",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Marketing",
+        "Strategy"
+      ]
+    },
+    {
+      "id": "matthew-osofisan",
+      "name": "Matthew Osofisan",
+      "role": "Head of Product Marketing",
+      "org": "Solana Foundation",
+      "source": "https://app.notion.com/p/336c3d3064ed4927a1521dd9004e0d5e",
+      "x": "https://x.com/yo_itsmatt",
+      "portrait": "/mentor-portraits/matthew-osofisan.img",
+      "expertise": [
+        "Product marketing"
+      ],
+      "linkedIn": null,
+      "category": "Marketing and Growth"
+    },
+    {
+      "id": "tushar",
+      "name": "Tushar",
+      "role": "Co-founder",
+      "org": "Little Unusual",
+      "portrait": "/mentor-portraits/tushar.webp",
+      "source": "https://app.notion.com/p/307fefcee3bb4eb1b104efef3b1cf88d",
+      "x": "https://x.com/tusharsinhaji",
+      "linkedIn": null,
+      "category": "Marketing and Growth",
+      "expertise": [
+        "Growth",
+        "Video",
+        "Media"
       ]
     }
   ],
@@ -720,5 +1111,11 @@
       "Direct X403; STB original post evidence already preserved in stb-jul-nov.json and local mirrorHTML.",
       "ChildPowerShell rawLuma fetch failedDNS andescalatedreadwasinterrupted. Rootsubsequentlydownloadedofficialcover andvisuallyconfirmed14November6PM; localArtPath nowconfirmed."
     ]
+  },
+  "mentorReview": {
+    "reviewed": "2026-12-03",
+    "excludedCategory": "Core team",
+    "sourceRows": 41,
+    "includedMentors": 36
   }
 }

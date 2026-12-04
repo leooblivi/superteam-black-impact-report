@@ -29,7 +29,7 @@ export default function Media() {
   const [expanded, setExpanded] = useState(false);
   const filtered = videos.filter(video => channel === 'all' || video.channel === channel);
   return <section id="media" className="media-section"><div className="section">
-    <div className="section-heading"><div><span className="eyebrow">Founder stories & distribution</span><h2>Watch the work.</h2></div></div>
+    <div className="section-heading"><div><span className="eyebrow">Founder stories & distribution</span><h2>Watch their stories</h2></div></div>
     <div className="media-channel-filter" role="group" aria-label="Filter videos by publisher">{channels.filter(([key]) => key === 'all' || videos.some(video => video.channel === key)).map(([key, label]) => <button key={key} aria-pressed={channel === key} onClick={() => {setChannel(key); setExpanded(false);}}>{label}</button>)}</div>
     <div className="video-grid">{filtered.slice(0, expanded ? filtered.length : 6).map(video => <VideoCard key={video.id} video={video}/>)}</div>
     {filtered.length > 6 && <div className="section-more"><button className="button dark-outline" onClick={() => setExpanded(!expanded)}>{expanded ? <Minus size={17}/> : <Plus size={17}/>} {expanded ? 'Show fewer videos' : `Browse all ${filtered.length} videos`}</button></div>}

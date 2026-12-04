@@ -18,5 +18,6 @@ import './record-library.css';
 import './media-library.css';
 import './hero-summary.css';
 import './founder-profile.css';
+import './simplified-report.css';
 export const metadata={title:'2026 Impact Report — Superteam Black',description:'Superteam Black’s 2026 annual impact report: team milestones, founder support, workshops, podcasts and events. ',icons:{icon:'/brand/superteam-black-mark.svg'}};
 export default function RootLayout({children}){return <html lang="en"><head><link rel="preload" href="/fonts/archivo-official.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/><link rel="preload" href="/fonts/inter-official.woff2" as="font" type="font/woff2" crossOrigin="anonymous"/></head><body>{children}</body></html>}
